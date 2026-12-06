@@ -562,7 +562,7 @@
         let starredReadingIds = [];
         let userProfile = { name: "YDS Adayı", goal: "YDS / YÖKDİL 85+ Puan", isPro: true };
         let adminUnlocked = false;
-        const ADMIN_PIN = "2026";
+        const ADMIN_PIN = "7171";
 
         // =========================================================================
         // 3. CURATED YDS GRAMMAR & TACTICS (FROM AKIN DİL / YDS 2023-2026 PDFs)
@@ -1826,7 +1826,7 @@
                 document.getElementById("admin-lock-btn").textContent = "Giriş Yap";
                 return;
             }
-            const pin = prompt("Yönetici (Atakan ALIN) PIN kodunu girin (Varsayılan: 2026):");
+            const pin = prompt("Yönetici (Atakan ALIN) PIN kodunu girin:");
             if (pin === ADMIN_PIN) {
                 adminUnlocked = true;
                 document.getElementById("admin-panel-body").classList.remove("hidden");
