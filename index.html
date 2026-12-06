@@ -969,7 +969,6 @@
                     stats.learnedEn.unshift(target.en);
                 }
                 stats.wrongEn = stats.wrongEn.filter(w => w !== keyLower);
-                speakEnglish(target.en);
             } else {
                 stats.wrong++;
                 if (!stats.wrongEn.includes(keyLower)) {
