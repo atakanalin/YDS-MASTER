@@ -6,7 +6,6 @@
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="195" fill="none" stroke="#60A5FA" stroke-width="10" opacity="0.35"/>
-  <text x="256" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="118" fill="#FFFFFF">YDS</text>
-  <text x="256" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="56" fill="#93C5FD">MASTER</text>
+  <text x="256" y="262" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="900" font-size="148" letter-spacing="4" fill="#FFFFFF">YDS</text>
+  <text x="256" y="356" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="68" letter-spacing="6" fill="#93C5FD">MASTER</text>
 </svg>
