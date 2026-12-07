@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yds-master-v3-5-pro-fast-v2';
+const CACHE_NAME = 'yds-master-v3-5-pro-verified-v4';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (e) => {
