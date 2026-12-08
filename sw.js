@@ -1,5 +1,14 @@
-const CACHE_NAME = 'yds-master-v3-5-pro-verified-v4';
-const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
+const CACHE_NAME = 'yds-master-v4-0-modular-v1';
+const ASSETS = [
+  './',
+  './index.html',
+  './kelimeler.json',
+  './okuma_verileri.json',
+  './cumleler.json',
+  './konular.json',
+  './manifest.json',
+  './icon.svg'
+];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
@@ -17,8 +26,11 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  const url = new URL(e.request.url);
   const isNav = e.request.mode === 'navigate' || (e.request.headers.get('accept') || '').includes('text/html');
-  if (isNav) {
+  const isJson = url.pathname.endsWith('.json');
+
+  if (isNav || isJson) {
     e.respondWith(
       fetch(e.request)
         .then((res) => {
@@ -26,10 +38,11 @@ self.addEventListener('fetch', (e) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(e.request, copy));
           return res;
         })
-        .catch(() => caches.match(e.request).then((c) => c || caches.match('./index.html')))
+        .catch(() => caches.match(e.request).then((c) => c || (isNav ? caches.match('./index.html') : new Response('[]', { headers: { 'Content-Type': 'application/json' } }))))
     );
     return;
   }
+
   e.respondWith(
     caches.match(e.request).then((cached) => cached || fetch(e.request).catch(() => caches.match('./index.html')))
   );

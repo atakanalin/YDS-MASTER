@@ -1,7 +1,7 @@
 {
   "name": "YDS MASTER v3.5 PRO | YDS & YÖKDİL Hazırlık",
   "short_name": "YDS MASTER",
-  "description": "Atakan ALIN tarafından tasarlanan YDS & YÖKDİL Kelime (4809), Canlı Dünya Gündemi & Belgesel Haberleri, 216+ Makale, 210 Hikâye & Kitap (A1-C2), Konu Anlatımı ve Sözlük Uygulaması",
+  "description": "Atakan ALIN tarafından tasarlanan YDS & YÖKDİL Kelime, Canlı Dünya Gündemi & Belgesel Haberleri, Akademik Makaleler, Hikâye & Kitaplar (A1-C2), Konu Anlatımı ve Sözlük Uygulaması",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",

@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "G1",
+    "title": "1. Tenses, Passive & Modals (Zamanlar, Edilgen Yapı ve Kipler)",
+    "badge": "Dilbilgisi · 5 Soru",
+    "lecture": [
+      {
+        "heading": "Zaman Uyumu (Tense Agreement) Temel Kuralı",
+        "content": "YDS ve YÖKDİL zaman sorularında cümle iki temel eksene ayrılır: Past (V2, was/were, had V3, would) ve Present/Future (V1/Vs, am/is/are, have/has V3, will). Zaman bağlaçları (when, after, before, until, as soon as, by the time) içeren cümlelerde ana cümle ile yan cümle arasında zaman uyumu şarttır.",
+        "examples": [
+          "By 500 BCE, Greek city-states had established prosperous colonies across Asia Minor.",
+          "Since the industrial revolution began, global carbon emissions have risen steadily."
+        ]
+      },
+      {
+        "heading": "Kritik Zaman Zarfları ve İpuçları",
+        "content": "'By + geçmiş zaman' (by 1950, by the 18th century) mutlaka Past Perfect (had V3) ister. 'By + gelecek zaman' (by 2050) ise Future Perfect (will have V3) ister. 'Since + geçmiş nokta' veya 'over the past decade / in recent years' ifadeleri Present Perfect (have/has V3) ile kullanılır.",
+        "examples": [
+          "Over the last two decades, satellite imaging has transformed archaeological fieldwork.",
+          "By the end of this century, sea levels will have risen significantly if warming continues."
+        ]
+      },
+      {
+        "heading": "Passive Voice (Edilgen Çatı) Tespiti",
+        "content": "Geçişli (nesne alan) bir fiilden hemen sonra nesne (isim öbeği) gelmiyorsa ve bunun yerine edat (by, in, with, to, for, from) ya da zarf geliyorsa fiil yüksek olasılıkla PASSIVE (be + V3) yapıdadır.",
+        "examples": [
+          "The newly discovered manuscript was preserved in an underground vault for centuries.",
+          "Antibiotics should be prescribed cautiously to prevent antimicrobial resistance."
+        ]
+      }
+    ],
+    "tactics": [
+      "Zaman bağlacı (when, after, before, until, once, by the time) bulunan yan cümlede ASLA 'will / would / be going to' kullanılmaz.",
+      "'Since' bağlacının kendi cümlesi Simple Past (V2), ana cümlesi ise Present Perfect (have/has V3) olur.",
+      "Bilimsel gerçekler, doğa yasaları ve genel tanımlar her zaman Simple Present (V1/Vs) ile ifade edilir.",
+      "Boşluktan hemen sonra 'by + fail' veya 'in / on / at / for / to' edatı varsa önce Passive (be + V3) seçenekleri kontrol et.",
+      "'Ago, in 1923, last century, during the Middle Ages' gibi geçmişe sabitlenmiş ifadeler Present Perfect (have V3) ALMAZ; Simple Past (V2) alır.",
+      "Cümlede geçmişe ait net bir zaman ifadesi yoksa ve günümüze uzanan bir süreç anlatılıyorsa Present Perfect önceliklidir."
+    ],
+    "questions": [
+      {
+        "q": "By 500 BCE, well-established Greek city-states ---- colonies along the coast of Asia Minor, which later ---- major centers of commerce.",
+        "options": [
+          "have placed / become",
+          "had placed / became",
+          "placed / had become",
+          "were placing / have become",
+          "will have placed / became"
+        ],
+        "answer": 1,
+        "explanation": "'By 500 BCE' geçmişte belli bir noktadan öncesini anlattığı için ilk boşluk Past Perfect (had placed), devamındaki geçmiş olay ise Simple Past (became) olmalıdır."
+      },
+      {
+        "q": "Over the past three decades, rapid urbanization ---- natural wetlands into impermeable concrete surfaces across major metropolitan basins.",
+        "options": [
+          "transformed",
+          "had transformed",
+          "has transformed",
+          "is transforming",
+          "will transform"
+        ],
+        "answer": 2,
+        "explanation": "'Over the past three decades' (son otuz yılda) günümüze kadar süren bir zaman aralığı bildirdiği için Present Perfect (has transformed) gerektirir."
+      },
+      {
+        "q": "Once the new desalination facility ---- next autumn, it ---- fresh drinking water to nearly half a million coastal residents.",
+        "options": [
+          "will be completed / supplies",
+          "is completed / will supply",
+          "was completed / has supplied",
+          "had been completed / supplied",
+          "completes / will be supplied"
+        ],
+        "answer": 1,
+        "explanation": "'Once' zaman bağlacı yan cümlede 'will' almaz; tesis kendi kendini tamamlamayacağı için edilgen Simple Present (is completed), ana cümlede ise gelecek zaman (will supply) kullanılır."
+      },
+      {
+        "q": "Until the late nineteenth century, infectious diseases ---- primarily to miasma, or bad air, rather than microscopic pathogens.",
+        "options": [
+          "attribute",
+          "were attributed",
+          "have been attributed",
+          "had attributed",
+          "are attributed"
+        ],
+        "answer": 1,
+        "explanation": "'Until the late nineteenth century' geçmiş zaman bildirir ve boşluktan sonra nesne olmayıp 'to' edatı geldiği için edilgen Simple Past (were attributed) doğrudur."
+      },
+      {
+        "q": "Since marine biologists ---- hydrothermal vents in 1977, they ---- hundreds of previously unknown chemosynthetic species.",
+        "options": [
+          "have discovered / identified",
+          "discovered / have identified",
+          "had discovered / identify",
+          "discover / will identify",
+          "were discovering / had identified"
+        ],
+        "answer": 1,
+        "explanation": "'Since' kuralı gereği yan cümle Simple Past (discovered), ana cümle Present Perfect (have identified) olmalıdır."
+      },
+      {
+        "q": "By the time the rescue team ---- the remote mountain village, heavy snowfall ---- all access roads for nearly forty-eight hours.",
+        "options": [
+          "reached / had blocked",
+          "had reached / blocked",
+          "reaches / has blocked",
+          "was reaching / blocks",
+          "has reached / was blocking"
+        ],
+        "answer": 0,
+        "explanation": "'By the time + V2 (reached)' kalıbında ana cümle o andan önce gerçekleşen eylemi anlatmak için Past Perfect (had blocked) alır."
+      },
+      {
+        "q": "In modern pharmacology, candidate molecules ---- through rigorous multi-phase clinical trials before regulatory approval ----.",
+        "options": [
+          "tested / grants",
+          "must be tested / is granted",
+          "have tested / was granted",
+          "were testing / has been granted",
+          "will test / granted"
+        ],
+        "answer": 1,
+        "explanation": "Genel bilimsel süreç anlatıldığı için Present yapı ve her iki tarafta da nesne olmadığı için edilgen çatı (must be tested / is granted) gereklidir."
+      },
+      {
+        "q": "Before the printing press ---- in Europe in the mid-fifteenth century, scholarly treatises ---- laboriously by hand.",
+        "options": [
+          "invented / copied",
+          "was invented / were copied",
+          "has been invented / had copied",
+          "is invented / are copied",
+          "had invented / were being copied"
+        ],
+        "answer": 1,
+        "explanation": "15. yüzyıl ortasına ait geçmiş bir süreç anlatılır; hem matbaa hem de eserler edilgen (was invented / were copied) yapıdadır."
+      },
+      {
+        "q": "Astronomers estimate that by 2040, orbital space debris ---- to such a density that routine satellite launches ---- increasingly hazardous.",
+        "options": [
+          "accumulated / became",
+          "will have accumulated / will become",
+          "has accumulated / become",
+          "had accumulated / would become",
+          "accumulates / became"
+        ],
+        "answer": 1,
+        "explanation": "'By 2040' (gelecekte belli bir tarihe kadar) Future Perfect (will have accumulated) ve devamında Future (will become) ister."
+      },
+      {
+        "q": "While archaeologists ---- the northern courtyard of the palace, they ---- an intact bronze archive sealed beneath the floor.",
+        "options": [
+          "excavated / had uncovered",
+          "were excavating / uncovered",
+          "have excavated / uncover",
+          "excavate / were uncovering",
+          "had excavated / have uncovered"
+        ],
+        "answer": 1,
+        "explanation": "Geçmişte devam eden bir eylem (were excavating) sırasında aniden gerçekleşen başka bir geçmiş eylem (uncovered) Past Continuous + Simple Past ile verilir."
+      },
+      {
+        "q": "Photosynthesis ---- the fundamental biochemical process through which solar radiation ---- into chemical energy by green plants.",
+        "options": [
+          "was / converted",
+          "is / is converted",
+          "has been / converts",
+          "will be / was converted",
+          "is / has converted"
+        ],
+        "answer": 1,
+        "explanation": "Bilimsel tanım ve doğa yasası olduğu için Simple Present gerekir; güneş ışığı dönüştürüldüğü için ikinci kısım edilgen (is converted) olur."
+      },
+      {
+        "q": "The newly drafted cybersecurity regulations ---- strictly by all financial institutions as soon as the transition period ----.",
+        "options": [
+          "enforced / will end",
+          "must be enforced / ends",
+          "have enforced / ended",
+          "were enforced / has ended",
+          "will enforce / ends"
+        ],
+        "answer": 1,
+        "explanation": "'As soon as' yan cümlesinde Simple Present (ends) kullanılır; yönetmelikler uygulanacağı için ana cümle edilgen kip (must be enforced) ister."
+      },
+      {
+        "q": "Although the ancient canal system ---- nearly two millennia ago, portions of its stone aqueducts ---- remarkably intact today.",
+        "options": [
+          "has been built / remained",
+          "was built / remain",
+          "built / have remained",
+          "had built / are remaining",
+          "is built / remained"
+        ],
+        "answer": 1,
+        "explanation": "'Two millennia ago' kesin geçmiş olduğu için Simple Past Passive (was built); 'today' ise günümüzü anlattığı için Simple Present (remain) gerektirir."
+      },
+      {
+        "q": "Recently, neuroscientists ---- that chronic sleep deprivation ---- synaptic plasticity in the prefrontal cortex.",
+        "options": [
+          "demonstrated / had impaired",
+          "have demonstrated / impairs",
+          "demonstrate / impaired",
+          "had demonstrated / will impair",
+          "were demonstrating / has impaired"
+        ],
+        "answer": 1,
+        "explanation": "'Recently' Present Perfect (have demonstrated), bilimsel bulgunun kendisi ise genel gerçek olduğu için Simple Present (impairs) alır."
+      },
+      {
+        "q": "No sooner ---- the central bank ---- interest rates than foreign capital inflows began to stabilize the domestic currency.",
+        "options": [
+          "did / raise",
+          "had / raised",
+          "has / raised",
+          "was / raising",
+          "would / raise"
+        ],
+        "answer": 1,
+        "explanation": "'No sooner ... than' devrik kalıbı geçmişte art arda iki olayı anlatırken ilk eylemde Past Perfect devrik yapı (had + Özne + V3) kullanır."
+      }
+    ]
+  },
+  {
+    "id": "G2",
+    "title": "2. Perfect Modals (Modal + Have V3 Çıkarımları)",
+    "badge": "Modal · Kritik",
+    "lecture": [
+      {
+        "heading": "Geçmişe Yönelik Güçlü Çıkarımlar (Deduction)",
+        "content": "Geçmişte gerçekleşmiş bir olay hakkında eldeki kanıtlara (evidence, fossils, clues, records) bakarak çıkarım yaparken 'Modal + have + V3' kullanılır. 'must have V3' (%95 güçlü olumlu çıkarım: yapmış olmalı), 'can't / couldn't have V3' (%95 güçlü olumsuz çıkarım: yapmış olamaz) anlamı verir.",
+        "examples": [
+          "The thick ash layer indicates that the volcano must have erupted violently.",
+          "Early Neolithic farmers couldn't have built such monuments without coordinated labor."
+        ]
+      },
+      {
+        "heading": "Geçmiş Olasılık (Possibility) ve Kaçırılmış Fırsat",
+        "content": "'may have V3 / might have V3 / could have V3' geçmişte bir şeyin olmuş olabileceğini (%50 olasılık) ifade eder. 'could have V3' ayrıca geçmişte yapma imkânı olduğu halde yapılmamış eylemleri ('yapabilirdi ama yapmadı') anlatır.",
+        "examples": [
+          "Migratory birds may have altered their routes due to shifting wind patterns.",
+          "The municipality could have prevented the flood by upgrading drainage earlier."
+        ]
+      },
+      {
+        "heading": "Pişmanlık, Eleştiri ve Gereksiz Eylemler",
+        "content": "'should have V3 / ought to have V3' geçmişte yapılması gerekip yapılmayan ('yapmalıydı ama yapmadı') durumları; 'shouldn't have V3' yapılmaması gerekip yapılanları anlatır. 'needn't have V3' ise gerek olmadığı halde yapılan eylemleri ('yapmasına gerek yoktu ama yaptı') ifade eder.",
+        "examples": [
+          "The auditors should have verified the financial statements before signing the report.",
+          "You needn't have printed fifty copies because the meeting was moved online."
+        ]
+      }
+    ],
+    "tactics": [
+      "Cümlede 'evidence, fossil records, clues, suggests, indicates' gibi kelimeler varsa geçmişe yönelik çıkarım olan MUST HAVE V3 veya MAY/MIGHT HAVE V3 önceliklidir.",
+      "'Must have V3' yapısının olumsuz çıkarımı 'mustn't have V3' DEĞİLDİR; 'can't have V3' veya 'couldn't have V3' kullanılır!",
+      "'Should have V3' ve 'could have V3' genellikle cümlenin devamında 'but / however' ile gerçek durumun zıttını verir.",
+      "'Didn't need to V1' (gerek yoktu ve yapmadı) ile 'needn't have V3' (gerek yoktu ama yaptı) ayrımına dikkat et.",
+      "Pasif yapılarda formül 'Modal + have been + V3' olur (must have been constructed = inşa edilmiş olmalı)."
+    ],
+    "questions": [
+      {
+        "q": "Recent excavations reveal charred grain seeds inside the cave, suggesting that early hominins ---- wild cereals far earlier than previously assumed.",
+        "options": [
+          "must process",
+          "may have processed",
+          "should have processed",
+          "needn't have processed",
+          "would rather process"
+        ],
+        "answer": 1,
+        "explanation": "'Suggesting' (işaret ederek) ifadesi geçmişe yönelik olasılık çıkarımı gerektirir; bu nedenle 'may have processed' (işlemiş olabilir) doğrudur."
+      },
+      {
+        "q": "Given the complete absence of iron tools at the site, the Bronze Age builders ---- those massive granite blocks with steel chisels.",
+        "options": [
+          "must have carved",
+          "couldn't have carved",
+          "should have carved",
+          "might carve",
+          "needn't have carved"
+        ],
+        "answer": 1,
+        "explanation": "Demir aletlerin hiç bulunmaması güçlü olumsuz çıkarım gerektirir: 'couldn't have carved' (oymuş olamazlar)."
+      },
+      {
+        "q": "The regulatory board ---- the clinical safety data more thoroughly before authorizing the drug; several avoidable side effects emerged later.",
+        "options": [
+          "should have scrutinized",
+          "must have scrutinized",
+          "can't have scrutinized",
+          "needn't have scrutinized",
+          "might scrutinize"
+        ],
+        "answer": 0,
+        "explanation": "Sonradan önlenebilir yan etkiler çıktığına göre geçmişe yönelik eleştiri/gereklilik anlatan 'should have scrutinized' (daha titiz incelemeliydi) doğrudur."
+      },
+      {
+        "q": "The ancient harbor now lies three kilometers inland, which means sediment from the river ---- the coastline dramatically over the centuries.",
+        "options": [
+          "should have reshaped",
+          "must have reshaped",
+          "can't have reshaped",
+          "would have reshaped",
+          "needn't have reshaped"
+        ],
+        "answer": 1,
+        "explanation": "Limanın 3 km içeride kalması güçlü bir kanıttır; geçmişe yönelik güçlü çıkarım 'must have reshaped' (yeniden şekillendirmiş olmalı) kullanılır."
+      },
+      {
+        "q": "The expedition team ---- extra oxygen cylinders for the lower base camp, since atmospheric pressure there turned out to be completely safe.",
+        "options": [
+          "must have carried",
+          "needn't have carried",
+          "couldn't have carried",
+          "should have carried",
+          "may have carried"
+        ],
+        "answer": 1,
+        "explanation": "Gerek olmadığı halde yapılmış bir eylem anlatıldığı için 'needn't have carried' (taşımalarına gerek yoktu ama taşıdılar) doğrudur."
+      },
+      {
+        "q": "With better early-warning radar networks, coastal authorities ---- thousands of residents well before the cyclone made landfall.",
+        "options": [
+          "could have evacuated",
+          "must have evacuated",
+          "needn't have evacuated",
+          "can't have evacuated",
+          "should evacuate"
+        ],
+        "answer": 0,
+        "explanation": "Geçmişte gerçekleşmemiş bir imkân/fırsat ('tahliye edebilirlerdi ama edemediler') anlatıldığı için 'could have evacuated' kullanılır."
+      },
+      {
+        "q": "Because the medieval manuscript contains pigments native only to Afghanistan, trade routes ---- across Central Asia much earlier than documented.",
+        "options": [
+          "should have operated",
+          "must have operated",
+          "needn't have operated",
+          "couldn't have operated",
+          "would operate"
+        ],
+        "answer": 1,
+        "explanation": "Sadece Afganistan'a özgü pigmentlerin bulunması güçlü bir kanıttır; 'must have operated' (işlemiş olmalı) doğru çıkarımdır."
+      },
+      {
+        "q": "The software engineers ---- the security patch on Friday evening without testing it first; the resulting outage lasted twelve hours.",
+        "options": [
+          "shouldn't have deployed",
+          "must have deployed",
+          "couldn't have deployed",
+          "needn't deploy",
+          "may have deployed"
+        ],
+        "answer": 0,
+        "explanation": "12 saatlik kesintiye yol açtığı için yapılmaması gereken bir eylemi eleştiren 'shouldn't have deployed' (yayınlamamalıydılar) doğrudur."
+      },
+      {
+        "q": "Historians are still uncertain about the cause of the collapse; a prolonged mega-drought ---- the kingdom's agricultural surplus.",
+        "options": [
+          "might have devastated",
+          "must devastate",
+          "couldn't have devastated",
+          "should have devastated",
+          "needn't have devastated"
+        ],
+        "answer": 0,
+        "explanation": "'Still uncertain' (hâlâ belirsiz) ifadesi geçmişe yönelik olasılık bildirir: 'might have devastated' (harap etmiş olabilir)."
+      },
+      {
+        "q": "The intricate stone relief ---- by a single sculptor in just two weeks; it clearly required a large workshop of master artisans.",
+        "options": [
+          "must have been completed",
+          "can't have been completed",
+          "should have been completed",
+          "may have been completed",
+          "needn't have been completed"
+        ],
+        "answer": 1,
+        "explanation": "Büyük bir atölye gerektirdiğine göre tek bir heykeltıraş tarafından bitirilmiş olamaz; edilgen olumsuz çıkarım 'can't have been completed' doğrudur."
+      },
+      {
+        "q": "The committee ---- the proposal unanimously, yet two senior delegates unexpectedly abstained during the final vote.",
+        "options": [
+          "could have endorsed",
+          "must have endorsed",
+          "can't have endorsed",
+          "needn't have endorsed",
+          "might endorse"
+        ],
+        "answer": 0,
+        "explanation": "'Yet' (ancak) ile zıtlık kurulduğu için geçmişte mümkün olup gerçekleşmeyen durum: 'could have endorsed' (oybirliğiyle onaylayabilirdi)."
+      },
+      {
+        "q": "Seeing how fluently the diplomat addressed the assembly, she ---- intensive rhetorical training for many years.",
+        "options": [
+          "should have undergone",
+          "must have undergone",
+          "can't have undergone",
+          "needn't have undergone",
+          "could undergo"
+        ],
+        "answer": 1,
+        "explanation": "Akıcı konuşması geçmişte yoğun eğitim aldığına dair güçlü kanıttır: 'must have undergone'."
+      },
+      {
+        "q": "The laboratory technicians ---- the contaminated samples immediately instead of storing them alongside sterile cultures.",
+        "options": [
+          "ought to have discarded",
+          "couldn't have discarded",
+          "may have discarded",
+          "needn't have discarded",
+          "must discard"
+        ],
+        "answer": 0,
+        "explanation": "Geçmişte yapılması gerekip yapılmayan doğru davranış ('derhâl atmalıydılar') 'ought to have discarded' ile ifade edilir."
+      },
+      {
+        "q": "Although no written treaties survive, diplomatic gifts found in royal tombs indicate that the two empires ---- peaceful relations.",
+        "options": [
+          "may have maintained",
+          "should have maintained",
+          "couldn't maintain",
+          "needn't have maintained",
+          "would rather maintain"
+        ],
+        "answer": 0,
+        "explanation": "Yazılı antlaşma olmamasına rağmen hediyelerin bulunması geçmişe yönelik olasılık çıkarımı (may have maintained) gerektirir."
+      },
+      {
+        "q": "The bridge ---- during the 1999 tremor had engineers not retrofitted its steel suspension cables five years earlier.",
+        "options": [
+          "must have collapsed",
+          "would have collapsed",
+          "needn't have collapsed",
+          "can't have collapsed",
+          "should have collapsed"
+        ],
+        "answer": 1,
+        "explanation": "'Had engineers not retrofitted' (Type 3 devrik koşul) cümlesinin ana cümlesinde geçmişteki gerçekleşmemiş sonuç 'would have collapsed' olur."
+      }
+    ]
+  },
+  {
+    "id": "G3",
+    "title": "3. If Clauses & Inversion (Koşul Cümleleri ve Devrik Yapılar)",
+    "badge": "Koşul · İleri Düzey",
+    "lecture": [
+      {
+        "heading": "Temel If Clause Tipleri (Type 0, 1, 2, 3)",
+        "content": "Type 0 (Genel gerçek: If + Present / Present), Type 1 (Gerçekleşebilir gelecek: If + Present / will, can, may), Type 2 (Şimdi hayali: If + V2-were / would, could + V1), Type 3 (Geçmiş hayali: If + had V3 / would, could + have V3).",
+        "examples": [
+          "If ocean temperatures continue to rise, coral reefs will bleach rapidly.",
+          "If the researcher had double-checked the calibration, the error would have been avoided."
+        ]
+      },
+      {
+        "heading": "Mixed Type (Karışık Koşul) Yapıları",
+        "content": "En sık çıkan Mixed Type kalıbı 'If + had V3 (geçmiş koşul), Özne + would/could + V1 + today/now (bugünkü sonuç)' şeklindedir. Cümle sonunda 'now, today, currently, still' varsa Mixed Type kontrol edilmelidir.",
+        "examples": [
+          "If the city had invested in underground rail decades ago, commuters would not face severe gridlock today."
+        ]
+      },
+      {
+        "heading": "Inversion (Devrik Koşul) ve Gizli Koşul Bağlaçları",
+        "content": "'If' atıldığında başa sadece SHOULD (Type 1), WERE (Type 2) veya HAD (Type 3) gelebilir. Ayrıca 'Without / But for (+ Noun)', 'Provided that / As long as / On condition that', 'Unless (= if not)' ve 'In case (+ önlem)' koşul anlamı taşır.",
+        "examples": [
+          "Should the talks fail, both nations will face steep tariffs.",
+          "Were governments to subsidize solar storage, adoption would accelerate.",
+          "Had the vaccine not been developed rapidly, mortality would have been far higher."
+        ]
+      }
+    ],
+    "tactics": [
+      "Devrik yapılarda cümle başında 'Had + Özne + V3' görürsen bu kesinlikle Type 3 veya Mixed Type'tır!",
+      "'Were + Özne + to V1' yapısı Type 2 devrik koşuldur ve ana cümlede 'would / could + V1' ister.",
+      "'Without / But for + İsim' kalıbı 'olmasaydı / olmazsa' anlamı verir; ana cümlede çoğunlukla 'would V1' veya 'would have V3' bulunur.",
+      "'Unless' zaten 'if not' (olumsuz) anlamı taşıdığı için kendi cümlesinde genellikle olumlu fiil ile kullanılır.",
+      "'In case' (olur diye / tedbir) ile 'If' (eğer) karıştırılmamalıdır: önlem eylemi (carry, store, insure, back up) varsa 'in case' önceliklidir."
+    ],
+    "questions": [
+      {
+        "q": "---- the government invested in geothermal energy thirty years ago, the region would not be heavily dependent on imported natural gas today.",
+        "options": [
+          "Should",
+          "Were",
+          "Had",
+          "Unless",
+          "Did"
+        ],
+        "answer": 2,
+        "explanation": "Geçmiş koşul (invested = V3) + bugünkü sonuç (would not be ... today) Mixed Type gerektirir; devrik yapı 'Had' ile kurulur."
+      },
+      {
+        "q": "---- strict international fishing quotas are enforced immediately, several commercial tuna stocks will face irreversible collapse.",
+        "options": [
+          "Provided that",
+          "Unless",
+          "In case",
+          "As long as",
+          "Even if"
+        ],
+        "answer": 1,
+        "explanation": "Kotalar uygulanmazsa çöküş yaşanacağı için 'Unless' (-medikçe / uygulanmazsa) doğrudur."
+      },
+      {
+        "q": "---- a major geomagnetic storm to strike Earth's power grids today, satellite navigation and telecommunications would suffer widespread disruption.",
+        "options": [
+          "Had",
+          "Were",
+          "Should",
+          "If",
+          "Did"
+        ],
+        "answer": 1,
+        "explanation": "'... to strike' ve ana cümlede 'would suffer' yapısı Type 2 devrik koşul olan 'Were + Özne + to V1' kalıbını gerektirir."
+      },
+      {
+        "q": "---- the timely intervention of the central bank, the liquidity crisis would have triggered a wave of corporate bankruptcies.",
+        "options": [
+          "Provided that",
+          "But for",
+          "In case of",
+          "As long as",
+          "Supposing"
+        ],
+        "answer": 1,
+        "explanation": "Boşluktan sonra isim öbeği (the timely intervention) ve ana cümlede 'would have triggered' olduğu için 'olmasaydı' anlamındaki 'But for' doğrudur."
+      },
+      {
+        "q": "---- further clinical trials confirm these preliminary findings, the therapy could be approved for widespread hospital use within two years.",
+        "options": [
+          "Should",
+          "Had",
+          "Were",
+          "Unless",
+          "Without"
+        ],
+        "answer": 0,
+        "explanation": "Type 1 devrik koşulda 'Should + Özne + V1 (confirm)' kullanılır ve ana cümlede 'could/will + V1' gelir."
+      },
+      {
+        "q": "Data centers maintain redundant backup generators ---- an unexpected grid failure interrupts the primary electricity supply.",
+        "options": [
+          "unless",
+          "in case",
+          "provided that",
+          "but for",
+          "only if"
+        ],
+        "answer": 1,
+        "explanation": "Yedek jeneratör bulundurmak bir önlemdir; önlem bildiren 'in case' (olur diye) doğru bağlaçtır."
+      },
+      {
+        "q": "If the early explorers ---- accurate marine chronometers, they ---- longitude reliably across the open Atlantic.",
+        "options": [
+          "possessed / would calculate",
+          "had possessed / could have calculated",
+          "possess / will calculate",
+          "have possessed / calculated",
+          "were possessing / would have calculated"
+        ],
+        "answer": 1,
+        "explanation": "Geçmişte gerçekleşmemiş hayali durum (early explorers) Type 3 gerektirir: If + had V3, could have V3."
+      },
+      {
+        "q": "Renewable hydrogen can replace fossil fuels in heavy steelmaking ---- production costs decline substantially over the next decade.",
+        "options": [
+          "unless",
+          "provided that",
+          "but for",
+          "even though",
+          "in case of"
+        ],
+        "answer": 1,
+        "explanation": "Maliyetlerin düşmesi koşuluna bağlı olduğu için 'provided that' (-mesi şartıyla) doğrudur."
+      },
+      {
+        "q": "---- antibiotics never been discovered in the twentieth century, routine surgical procedures would still carry an extremely high mortality risk.",
+        "options": [
+          "Were",
+          "Should",
+          "Had",
+          "If",
+          "Unless"
+        ],
+        "answer": 2,
+        "explanation": "'never been discovered' (V3) ve 'would still carry' (Mixed Type) nedeniyle devrik başlangıç 'Had' olur."
+      },
+      {
+        "q": "If terrestrial ecosystems ---- their current rate of biodiversity loss, global pollination services ---- severely compromised.",
+        "options": [
+          "maintain / will be",
+          "maintained / will be",
+          "had maintained / would be",
+          "will maintain / are",
+          "maintained / have been"
+        ],
+        "answer": 0,
+        "explanation": "Type 1 koşul cümlesi: yan cümlede Simple Present (maintain), ana cümlede Future Passive (will be compromised)."
+      },
+      {
+        "q": "---- the sudden drop in atmospheric pressure, the crew would have completed the polar research mission on schedule.",
+        "options": [
+          "Without",
+          "Unless",
+          "Provided that",
+          "In case",
+          "Even if"
+        ],
+        "answer": 0,
+        "explanation": "İsim öbeği (the sudden drop) ile 'olmasaydı' anlamı veren 'Without' doğru seçenektir."
+      },
+      {
+        "q": "If I ---- the director of the urban transit authority, I ---- dedicated bus lanes along every arterial avenue.",
+        "options": [
+          "am / would prioritize",
+          "were / would prioritize",
+          "had been / will prioritize",
+          "was / prioritize",
+          "were / would have prioritized"
+        ],
+        "answer": 1,
+        "explanation": "Şimdiki zamana ait hayali durum (Type 2): If + were / would + V1."
+      },
+      {
+        "q": "---- you encounter any discrepancy in the laboratory readings, please halt the centrifuge immediately and notify the supervisor.",
+        "options": [
+          "Had",
+          "Were",
+          "Should",
+          "Unless",
+          "But for"
+        ],
+        "answer": 2,
+        "explanation": "Emir kipiyle (please halt) devam eden Type 1 devrik koşul 'Should + Özne + V1' ile kurulur."
+      },
+      {
+        "q": "The peace accord will remain fragile ---- both sides agree to establish an independent monitoring commission.",
+        "options": [
+          "unless",
+          "as long as",
+          "provided that",
+          "in case",
+          "supposing"
+        ],
+        "answer": 0,
+        "explanation": "Bağımsız komisyon kurulmadıkça anlaşma kırılgan kalacaktır; 'unless' (-medikçe) anlamı sağlar."
+      },
+      {
+        "q": "Had the archaeological site not been sealed by volcanic ash in 79 CE, historians ---- far less about daily Roman domestic life today.",
+        "options": [
+          "knew",
+          "would know",
+          "will know",
+          "had known",
+          "have known"
+        ],
+        "answer": 1,
+        "explanation": "Geçmiş koşul (Had... not been sealed) + 'today' (bugünkü sonuç) Mixed Type'tır; ana cümlede 'would know' kullanılır."
+      }
+    ]
+  },
+  {
+    "id": "G4",
+    "title": "4. Sadeleştirme (Reduction: Ving / V3 / Having V3 / To V1)",
+    "badge": "Cümle Yapısı · 3 Soru",
+    "lecture": [
+      {
+        "heading": "Relative Clause (Sıfat Cümleciği) Kısaltmaları",
+        "content": "İsimden sonra gelen 'who / which / that' atıldığında: eylem aktif ise Ving (yapan/eden), pasif ise V3 (yapılan/edilen), 'the first / the only / the last / superlative' ifadelerinden sonra ise TO V1 (aktif) veya TO BE V3 (pasif) kullanılır.",
+        "examples": [
+          "Scientists studying Arctic ice cores have recorded unprecedented warming.",
+          "Artifacts unearthed in central Anatolia shed light on Hittite diplomacy.",
+          "Marie Curie was the first person to win two Nobel Prizes in different sciences."
+        ]
+      },
+      {
+        "heading": "Adverbial Clause (Zarf Cümleciği) Kısaltmaları",
+        "content": "Virgülle ayrılmış cümle başı boşluklarda her zaman ana cümlenin ÖZNESİNE bakılır. Özne işi yapıyorsa Ving (veya öncelik varsa Having V3), öznemiz işten etkileniyorsa V3 (veya öncelik varsa Having been V3) seçilir.",
+        "examples": [
+          "Having analyzed thousands of patient records, the team identified a novel biomarker.",
+          "Exposed to extreme radiation, conventional microchips malfunction rapidly."
+        ]
+      },
+      {
+        "heading": "Zaman Farkı (Perfect Participle: Having V3 / To have V3)",
+        "content": "Kısaltılan eylem ana fiilden daha önce gerçekleşmişse aktifte 'Having V3', pasifte 'Having been V3'; infinitive yapılarında ise 'to have V3' (aktif) veya 'to have been V3' (pasif) kullanılır.",
+        "examples": [
+          "The ancient settlement is believed to have been abandoned following a severe drought."
+        ]
+      }
+    ],
+    "tactics": [
+      "Cümle başı boşluk + virgül gördüğünde İLK İŞ virgülden hemen sonraki özneyi bul! Özne işi yapıyor mu (Ving), işten etkileniyor mu (V3)?",
+      "'The first, the second, the last, the only, the best/largest (superlative)' görürsen kısaltmada kesinlikle TO V1 / TO BE V3 ara.",
+      "'Is believed / is thought / is estimated / is known' pasif fiillerinden sonra 'to V1' (şimdi) veya geçmiş olay anlatıyorsa 'to have V3 / to have been V3' gelir.",
+      "Boşluktan sonra nesne (Noun) varsa aktif (Ving / Having V3 / To V1); edat (by, in, with, for) veya virgül varsa pasif (V3 / Having been V3 / To be V3) önceliklidir."
+    ],
+    "questions": [
+      {
+        "q": "---- extensive genomic data from isolated island populations, the research team challenged traditional models of human migration.",
+        "options": [
+          "Gathered",
+          "Having gathered",
+          "To be gathered",
+          "Being gathered",
+          "Having been gathered"
+        ],
+        "answer": 1,
+        "explanation": "Ana cümle öznesi 'the research team' verileri toplayan (aktif) taraftır ve önce toplayıp sonra meydan okuduğu için 'Having gathered' doğrudur."
+      },
+      {
+        "q": "---- primarily in high-altitude Andean valleys, quinoa has gained global popularity for its remarkable nutritional profile.",
+        "options": [
+          "Cultivating",
+          "Having cultivated",
+          "Cultivated",
+          "To cultivate",
+          "To have cultivated"
+        ],
+        "answer": 2,
+        "explanation": "Özne 'quinoa' yetiştirilen (pasif) taraftır; bu yüzden V3 kısaltması olan 'Cultivated' doğrudur."
+      },
+      {
+        "q": "The James Webb Space Telescope is the most powerful infrared observatory ever ---- into deep space.",
+        "options": [
+          "launching",
+          "to launch",
+          "to be launched",
+          "having launched",
+          "launch"
+        ],
+        "answer": 2,
+        "explanation": "Superlative ('the most powerful') + pasif anlam (fırlatılan teleskop) olduğu için 'to be launched' kullanılır."
+      },
+      {
+        "q": "The sunken merchant vessel is estimated ---- nearly three centuries ago during a fierce Mediterranean gale.",
+        "options": [
+          "to sink",
+          "to have sunk",
+          "sinking",
+          "having sunk",
+          "to be sinking"
+        ],
+        "answer": 1,
+        "explanation": "'is estimated' (şimdi) + 'three centuries ago' (geçmiş) arasında zaman farkı olduğu için Perfect Infinitive (to have sunk) gereklidir."
+      },
+      {
+        "q": "Microplastics ---- in remote Antarctic snow samples indicate that airborne polymer particles travel across entire hemispheres.",
+        "options": [
+          "detecting",
+          "detected",
+          "to detect",
+          "having detected",
+          "to have detected"
+        ],
+        "answer": 1,
+        "explanation": "Kar örneklerinde tespit edilen (pasif) mikroplastikler anlamında 'detected' (which were detected) doğrudur."
+      },
+      {
+        "q": "---- by decades of industrial runoff, the estuary required a multi-billion-dollar remediation program to restore marine life.",
+        "options": [
+          "Polluting",
+          "Having polluted",
+          "Having been polluted",
+          "To pollute",
+          "Pollute"
+        ],
+        "answer": 2,
+        "explanation": "Haliç (estuary) kirletilmiş (pasif) ve bu kirlenme restorasyondan önce gerçekleşmiş olduğu için 'Having been polluted' doğrudur."
+      },
+      {
+        "q": "Clinicians ---- novel immunotherapies must closely monitor patients for signs of excessive inflammatory response.",
+        "options": [
+          "administered",
+          "administering",
+          "to be administered",
+          "having been administered",
+          "being administered"
+        ],
+        "answer": 1,
+        "explanation": "Klinisyenler tedaviyi uygulayan (aktif) taraftır ve boşluktan sonra nesne (novel immunotherapies) vardır: 'administering'."
+      },
+      {
+        "q": "Rosalind Franklin was among the first biophysicists ---- high-resolution X-ray diffraction images of the DNA double helix.",
+        "options": [
+          "capturing",
+          "captured",
+          "to capture",
+          "to be captured",
+          "having been captured"
+        ],
+        "answer": 2,
+        "explanation": "'the first' ifadesinden sonra aktif anlamlı (görüntüleri yakalayan) kısaltma 'to capture' olmalıdır."
+      },
+      {
+        "q": "---- properly in airtight containers, dried legumes retain their protein quality for several years.",
+        "options": [
+          "Storing",
+          "Stored",
+          "Having stored",
+          "To store",
+          "To have stored"
+        ],
+        "answer": 1,
+        "explanation": "Baklagiller (dried legumes) saklanan (pasif) taraftır: 'Stored' (When they are stored)."
+      },
+      {
+        "q": "The Neolithic sanctuary at Göbeklitepe is widely thought ---- as a ceremonial gathering center rather than a permanent residential village.",
+        "options": [
+          "to serve",
+          "to have served",
+          "serving",
+          "having served",
+          "to be served"
+        ],
+        "answer": 1,
+        "explanation": "Günümüzde düşünülüyor (is thought) ama hizmet etme eylemi Neolitik çağda (geçmişte) gerçekleşti; zaman farkından dolayı 'to have served' doğrudur."
+      },
+      {
+        "q": "Not ---- sufficient funding for the second phase, the consortium postponed the construction of the experimental fusion reactor.",
+        "options": [
+          "secured",
+          "having secured",
+          "being secured",
+          "to be secured",
+          "having been secured"
+        ],
+        "answer": 1,
+        "explanation": "Konsorsiyum fonu bulamayan (aktif) taraftır ve bu durum ertelemeden önce gerçekleşmiştir: 'Not having secured'."
+      },
+      {
+        "q": "The policy paper outlines concrete steps ---- urban heat-island temperatures without increasing summer electricity demand.",
+        "options": [
+          "lowering",
+          "lowered",
+          "to lower",
+          "having lowered",
+          "to be lowered"
+        ],
+        "answer": 2,
+        "explanation": "Amaç bildiren ('düşürmek için somut adımlar') aktif infinitive 'to lower' doğrudur."
+      },
+      {
+        "q": "---- with rapid demographic aging, several East Asian economies are accelerating the automation of eldercare services.",
+        "options": [
+          "Confronting",
+          "Confronted",
+          "To confront",
+          "Having confronted",
+          "Confront"
+        ],
+        "answer": 1,
+        "explanation": "'be confronted with' (ile karşı karşıya kalmak) kalıbının pasif kısaltması 'Confronted' (with edatıyla) doğrudur."
+      },
+      {
+        "q": "The only treaty ---- by all coastal nations in the basin establishes binding limits on agricultural nitrate discharge.",
+        "options": [
+          "ratifying",
+          "to ratify",
+          "ratified",
+          "having ratified",
+          "to have ratified"
+        ],
+        "answer": 2,
+        "explanation": "'by all coastal nations' pasif ipucudur; onaylanan antlaşma anlamında 'ratified' (veya 'to be ratified', şıklarda 'ratified') doğrudur."
+      },
+      {
+        "q": "---- its orbit around a red dwarf star, the newly discovered exoplanet receives nearly the same amount of energy as Earth.",
+        "options": [
+          "Completed",
+          "Completing",
+          "Being completed",
+          "To be completed",
+          "Having been completed"
+        ],
+        "answer": 1,
+        "explanation": "Ötegezegen yörüngesini tamamlayan (aktif) taraftır ve nesne (its orbit) vardır: 'Completing'."
+      }
+    ]
+  },
+  {
+    "id": "G5",
+    "title": "5. Bağlaçlar & Cümle Tamamlama Kurguları",
+    "badge": "Bağlaç & CT · 15 Soru",
+    "lecture": [
+      {
+        "heading": "Zıtlık Bağlaçları (Contrast & Concession)",
+        "content": "Tam cümle (SVO) alanlar: Although, Even though, Though, While, Whereas. İsim öbeği (Noun / Ving) alanlar: Despite, In spite of, Notwithstanding, Regardless of. İki cümle arası geçiş zarfları: However, Nevertheless, Nonetheless, Yet, Still, Conversely.",
+        "examples": [
+          "Even though solar panel costs have plummeted, grid storage remains a bottleneck.",
+          "Despite severe budgetary constraints, the observatory completed the sky survey."
+        ]
+      },
+      {
+        "heading": "Sebep-Sonuç Bağlaçları (Cause & Effect)",
+        "content": "Tam cümle alanlar: Because, Since, As, Given that, Now that, Seeing that, On the grounds that. İsim öbeği alanlar: Because of, Due to, Owing to, On account of, Thanks to, As a result of. Sonuç geçişleri: Therefore, Thus, Hence, Consequently, Accordingly.",
+        "examples": [
+          "The flight was diverted on the grounds that volcanic ash reduced visibility.",
+          "Owing to prolonged drought, hydroelectric output fell by thirty percent."
+        ]
+      },
+      {
+        "heading": "Amaç, Ek Bilgi ve Paralel Bağlaçlar",
+        "content": "Amaç: so that / in order that (+ cümle), in order to / so as to (+ V1). Ek bilgi: Furthermore, Moreover, In addition, Besides (+ cümle); Besides, In addition to, As well as (+ Noun). Paralel: not only ... but also, both ... and, neither ... nor, whether ... or.",
+        "examples": [
+          "Engineers reinforced the levee so that seasonal floods would not inundate farmland."
+        ]
+      }
+    ],
+    "tactics": [
+      "Boşluktan sonra tam cümle (Özne + Yüklem) mi var, yoksa sadece İsim Öbeği (Noun Phrase) mi? Bu ayrım tek başına 2-3 şıkkı saniyeler içinde eletir.",
+      "Cümlede '+' (olumlu) ve '-' (olumsuz) anlam geçişi varsa ZITLIK bağlacı; aynı yönde (+ / + veya - / -) ilerliyorsa SEBEP-SONUÇ veya EK BİLGİ bağlacı seç!",
+      "'Whereas' ve 'While' iki farklı özneyi (A ülkesi vs B ülkesi; geleneksel yöntem vs modern yöntem) kıyaslarken çok sık doğru cevap olur.",
+      "'So that' ve 'in order that' bağlaçlarından sonra çoğu zaman 'can, could, will, would, may, might' kipleri gelir.",
+      "'Due to / Owing to' kendisinden sonra doğrudan tam cümle ALMAZ; tam cümle için 'due to the fact that' gerekir."
+    ],
+    "questions": [
+      {
+        "q": "---- ground-breaking discoveries in scientific journals are curated to appear succinct, the actual research journey is often full of unexpected detours.",
+        "options": [
+          "Because",
+          "Even though",
+          "Despite",
+          "Owing to",
+          "Therefore"
+        ],
+        "answer": 1,
+        "explanation": "Özlü görünmesi ile sürprizlerle dolu olması arasında zıtlık vardır ve boşluktan sonra tam cümle geldiği için 'Even though' doğrudur."
+      },
+      {
+        "q": "---- the rapid proliferation of electric vehicles, global petroleum demand in aviation and maritime shipping continues to rise.",
+        "options": [
+          "Although",
+          "Whereas",
+          "Despite",
+          "Since",
+          "So that"
+        ],
+        "answer": 2,
+        "explanation": "Boşluktan sonra fiil olmayan bir isim öbeği (the rapid proliferation of electric vehicles) ve anlamca zıtlık vardır: 'Despite'."
+      },
+      {
+        "q": "Classical mechanical recycling degrades polymer chains with each cycle, ---- chemical catalysis can restore plastics to virgin-grade monomers.",
+        "options": [
+          "because",
+          "whereas",
+          "therefore",
+          "unless",
+          "owing to"
+        ],
+        "answer": 1,
+        "explanation": "İki farklı yöntem (mekanik geri dönüşüm vs kimyasal kataliz) doğrudan kıyaslandığı için 'whereas' (oysa) doğrudur."
+      },
+      {
+        "q": "The regulatory agency rejected the proposed mining permit ---- the project posed an unacceptable threat to local groundwater aquifers.",
+        "options": [
+          "in spite of",
+          "on the grounds that",
+          "due to",
+          "so as to",
+          "whereas"
+        ],
+        "answer": 1,
+        "explanation": "Reddetme gerekçesini tam cümle (SVO) ile veren sebep bağlacı 'on the grounds that' (... gerekçesiyle) doğrudur."
+      },
+      {
+        "q": "Hospitals implement strict antimicrobial stewardship protocols ---- multidrug-resistant bacterial strains can be contained effectively.",
+        "options": [
+          "so that",
+          "despite",
+          "owing to",
+          "whereas",
+          "nevertheless"
+        ],
+        "answer": 0,
+        "explanation": "Amaç bildiriyor ve devamında 'can be contained' (modal + cümle) geldiği için 'so that' (-sın diye) doğrudur."
+      },
+      {
+        "q": "---- prolonged drought in the upper watershed, seasonal river flows dropped to their lowest level in seventy years.",
+        "options": [
+          "Although",
+          "Because",
+          "Owing to",
+          "Even though",
+          "Unless"
+        ],
+        "answer": 2,
+        "explanation": "Boşluktan sonra isim öbeği (prolonged drought) ve sebep-sonuç ilişkisi olduğu için 'Owing to' (-den dolayı) doğrudur."
+      },
+      {
+        "q": "The preliminary vaccine trial showed promising antibody responses; ----, larger multi-center studies are required to verify long-term safety.",
+        "options": [
+          "therefore",
+          "furthermore",
+          "nevertheless",
+          "consequently",
+          "similarly"
+        ],
+        "answer": 2,
+        "explanation": "Umut verici sonuç (+) ile daha büyük çalışmalara ihtiyaç duyulması (-) arasında zıtlık geçişi 'nevertheless' (buna rağmen) ile sağlanır."
+      },
+      {
+        "q": "Urban tree canopies ---- lower ambient summer temperatures ---- absorb substantial quantities of fine particulate pollution.",
+        "options": [
+          "neither / nor",
+          "not only / but also",
+          "whether / or",
+          "so / that",
+          "either / or"
+        ],
+        "answer": 1,
+        "explanation": "İki olumlu ek faydayı paralel biçimde bağlayan yapı 'not only ... but also' (sadece ... değil aynı zamanda ...) kalıbıdır."
+      },
+      {
+        "q": "---- the substantial upfront investment required, geothermal district heating delivers remarkably low operating costs over several decades.",
+        "options": [
+          "In spite of",
+          "Although",
+          "Because of",
+          "Since",
+          "Provided that"
+        ],
+        "answer": 0,
+        "explanation": "Yüksek ilk yatırım (-) ile düşük işletme maliyeti (+) arasında zıtlık vardır; isim öbeği geldiği için 'In spite of' doğrudur."
+      },
+      {
+        "q": "---- reliable blood-based biomarkers are now available, clinicians can detect certain neurodegenerative changes years before clinical symptoms appear.",
+        "options": [
+          "Now that",
+          "Although",
+          "Unless",
+          "Despite",
+          "Whereas"
+        ],
+        "answer": 0,
+        "explanation": "Mevcut yeni bir duruma dayalı sebep-sonuç ('artık mevcut olduğuna göre') anlatan 'Now that' doğrudur."
+      },
+      {
+        "q": "The ancient treaty was carved onto durable bronze tablets ---- future generations could neither alter nor erase its legal provisions.",
+        "options": [
+          "in order that",
+          "because of",
+          "in contrast to",
+          "regardless of",
+          "even if"
+        ],
+        "answer": 0,
+        "explanation": "Amaç bildiren ve 'could' içeren tam cümle önünde 'in order that' (= so that) kullanılır."
+      },
+      {
+        "q": "---- conventional lithium-ion cells, which rely on flammable liquid electrolytes, solid-state batteries utilize dense ceramic separators.",
+        "options": [
+          "In addition to",
+          "Unlike",
+          "Because of",
+          "Regardless of",
+          "Thanks to"
+        ],
+        "answer": 1,
+        "explanation": "Geleneksel pillerle katı hal pilleri arasındaki farkı isim öbeğiyle veren zıtlık edatı 'Unlike' (-nın aksine) doğrudur."
+      },
+      {
+        "q": "Deep-sea ecosystems remain largely unexplored; ----, scientists discover dozens of novel marine species during nearly every abyssal expedition.",
+        "options": [
+          "however",
+          "consequently",
+          "otherwise",
+          "instead",
+          "in contrast"
+        ],
+        "answer": 1,
+        "explanation": "Büyük ölçüde keşfedilmemiş olmasının doğal sonucu olarak her seferde yeni türler keşfedilir: 'consequently' (sonuç olarak)."
+      },
+      {
+        "q": "The committee decided to proceed with the coastal barrier project ---- strong objections from several environmental advocacy groups.",
+        "options": [
+          "regardless of",
+          "due to",
+          "thanks to",
+          "as a result of",
+          "so that"
+        ],
+        "answer": 0,
+        "explanation": "İtirazlara aldırmaksızın / bakmaksızın projeye devam edildiği için 'regardless of' doğrudur."
+      },
+      {
+        "q": "---- whether a language is spoken by millions or by a few hundred elders, its extinction represents an irreplaceable loss of cultural knowledge.",
+        "options": [
+          "Owing to",
+          "Irrespective of",
+          "Because of",
+          "In order to",
+          "Instead of"
+        ],
+        "answer": 1,
+        "explanation": "'whether ... or' yapısıyla birlikte '... fark etmeksizin / bakılmaksızın' anlamında 'Irrespective of' (= Regardless of) kullanılır."
+      }
+    ]
+  },
+  {
+    "id": "G6",
+    "title": "6. Restatement (Yakın Anlam) & Çeviri Teknikleri",
+    "badge": "Çeviri & Restatement · 10 Soru",
+    "lecture": [
+      {
+        "heading": "Restatement (Yakın Anlam) Eşdeğerlik Kuralları",
+        "content": "Restatement sorularında orijinal cümledeki mantıksal ilişki (zıtlık, sebep-sonuç, koşul), kip derecesi (must = indispensable/obligatory; may = possible/likely) ve miktar/sıklık zarfları (rarely = seldom; nearly = almost; only = exclusively) birebir korunmalıdır.",
+        "examples": [
+          "Although X is costly, it is effective. = X is expensive; nevertheless, it yields strong results.",
+          "People rarely recognize the extent of the damage. = The true scale of the harm is seldom acknowledged."
+        ]
+      },
+      {
+        "heading": "İngilizce → Türkçe Çeviri Stratejisi",
+        "content": "Önce İngilizce cümlenin ANA ÖZNESİNİ ve ANA YÜKLEMİNİ tespit et. İngilizce ana yüklem Türkçe cümlenin EN SONUNDA yer alır. Sıfat cümlecikleri (who/which/that) Türkçeye '-an/-en' veya '-dığı/-diği' şeklinde çevrilir.",
+        "examples": [
+          "Studies that examine sleep deprivation show... → Uyku yoksunluğunu inceleyen çalışmalar ... göstermektedir."
+        ]
+      },
+      {
+        "heading": "Türkçe → İngilizce Çeviri Stratejisi",
+        "content": "Türkçe cümlenin sonundaki yüklemi (aktif mi pasif mi, hangi zaman?) ve bağlaç eklerini ('-mesine rağmen' = although/despite, '-diği için' = because/since, '-mek amacıyla' = in order to) belirleyerek şıkları hızla ele.",
+        "examples": [
+          "... olmasına rağmen → Although / Even though / Despite; ... yüzünden → Because of / Due to."
+        ]
+      }
+    ],
+    "tactics": [
+      "Restatement sorularında 'only, always, never, all, most, few' gibi kesinlik ve miktar belirleyicilerini asla gözden kaçırma; anlamı daraltan veya aşırı genelleştiren şıkları hemen ele.",
+      "Zıtlık bağlacı (Although, But, While) içeren bir cümlenin yakın anlamında mutlaka bir zıtlık (Yet, However, Despite, Even though) bulunmalıdır.",
+      "Çeviri sorularında önce ana fiili ve cümle türünü (aktif/pasif) eşleştirerek 5 şıktan en az 3'ünü 10 saniyede eleyebilirsin.",
+      "Türkçede '-dığı düşünülmektedir / tahmin edilmektedir' ifadeleri İngilizcede 'is thought / is estimated to ...' yapısına karşılık gelir."
+    ],
+    "questions": [
+      {
+        "q": "Although head injuries frequently have severe consequences, people rarely recognize how serious they truly are.",
+        "options": [
+          "While head injuries often lead to grave outcomes, their actual severity is seldom acknowledged.",
+          "Because head injuries are rarely severe, most people do not worry about their consequences.",
+          "People always underestimate head injuries even when they have no serious outcomes.",
+          "Head injuries are seldom recognized unless they cause immediate fatal consequences.",
+          "Only when people recognize the severity of head injuries can their consequences be prevented."
+        ],
+        "answer": 0,
+        "explanation": "'Although' = 'While', 'frequently' = 'often', 'severe consequences' = 'grave outcomes', 'rarely recognize' = 'seldom acknowledged' birebir eşdeğerdir."
+      },
+      {
+        "q": "Not only does regular aerobic exercise strengthen cardiovascular health, but it also slows age-related cognitive decline.",
+        "options": [
+          "Regular aerobic exercise slows cognitive decline only if cardiovascular health is already strong.",
+          "In addition to enhancing heart health, consistent aerobic activity helps delay cognitive deterioration associated with aging.",
+          "Aerobic exercise is more effective for cognitive health than for cardiovascular performance.",
+          "Although aerobic exercise benefits the heart, it has little impact on age-related memory loss.",
+          "Cardiovascular health cannot be maintained without preventing cognitive decline first."
+        ],
+        "answer": 1,
+        "explanation": "'Not only ... but also' yapısı 'In addition to ...' ile, 'slows age-related cognitive decline' ise 'helps delay cognitive deterioration associated with aging' ile tam örtüşür."
+      },
+      {
+        "q": "The new treaty is unlikely to curb emissions unless major industrial nations enforce strict compliance mechanisms.",
+        "options": [
+          "Even if major industrial nations enforce strict rules, the treaty will fail to curb emissions.",
+          "Without rigorous enforcement by leading industrial countries, the new accord will probably not reduce emissions.",
+          "Major industrial nations have already agreed to enforce strict compliance under the new treaty.",
+          "The treaty will certainly reduce emissions as soon as it is signed by industrial nations.",
+          "Strict compliance mechanisms are unnecessary if the new treaty curbs emissions."
+        ],
+        "answer": 1,
+        "explanation": "'unlikely' = 'probably not', 'unless ... enforce strict compliance' = 'Without rigorous enforcement' tam eşdeğerdir."
+      },
+      {
+        "q": "Contrary to popular belief, medieval European cities were neither entirely static nor completely isolated from global trade.",
+        "options": [
+          "Most people rightly believe that medieval European cities were isolated from global commerce.",
+          "Medieval European cities participated in global trade only because they were completely static.",
+          "Although widely assumed to be stagnant and cut off from international commerce, medieval European cities were in fact neither.",
+          "Global trade flourished in medieval Europe despite the total isolation of its major cities.",
+          "People generally know that medieval European cities were dynamic centers of international trade."
+        ],
+        "answer": 2,
+        "explanation": "'Contrary to popular belief' = 'Although widely assumed', 'neither static nor isolated' = 'stagnant and cut off ... were in fact neither' birebir karşılıktır."
+      },
+      {
+        "q": "Had the early warning system been operational, the coastal town would have suffered far fewer casualties.",
+        "options": [
+          "The coastal town suffered minimal casualties thanks to its operational early warning system.",
+          "Because the early warning system was not functioning, casualties in the coastal town were much higher than they could have been.",
+          "Even with a working warning system, the coastal town could not have avoided heavy casualties.",
+          "If the early warning system becomes operational, casualties will drop in the future.",
+          "The coastal town avoided casualties solely because the warning system functioned properly."
+        ],
+        "answer": 1,
+        "explanation": "Type 3 koşul cümlesi sistemin çalışmadığını ve bu yüzden can kaybının çok daha yüksek olduğunu ifade eder."
+      },
+      {
+        "q": "Aşağıdaki cümlenin en doğru Türkçe çevirisi hangisidir?\n'Recent studies show that prolonged exposure to urban noise significantly elevates stress hormone levels.'",
+        "options": [
+          "Son çalışmalar, kentsel gürültüye uzun süre maruz kalmanın stres hormonu düzeylerini önemli ölçüde yükselttiğini göstermektedir.",
+          "Kentsel gürültünün stres hormonlarını yükselttiği ancak son çalışmalarla kanıtlanabilmiştir.",
+          "Uzun süre stres hormonuna maruz kalmak, son çalışmalara göre kentsel gürültüye duyarlılığı artırır.",
+          "Son çalışmalar, kentsel gürültü azaltıldığında stres hormonu düzeylerinin hızla düştüğünü ortaya koymaktadır.",
+          "Stres hormonu düzeylerindeki önemli artış, son çalışmalarda yalnızca kentsel gürültüye bağlanmıştır."
+        ],
+        "answer": 0,
+        "explanation": "Özne: 'Son çalışmalar', yüklem: 'göstermektedir', yan cümle: 'kentsel gürültüye uzun süre maruz kalmanın stres hormonu düzeylerini önemli ölçüde yükselttiğini'."
+      },
+      {
+        "q": "Aşağıdaki cümlenin en doğru İngilizce çevirisi hangisidir?\n'Yenilenebilir enerji yatırımları hızla artmasına rağmen, fosil yakıtlar hâlâ küresel elektrik üretiminin büyük bir payını oluşturmaktadır.'",
+        "options": [
+          "Because renewable energy investments are rising rapidly, fossil fuels account for a smaller share of global electricity.",
+          "Although investments in renewable energy are increasing rapidly, fossil fuels still account for a large share of global electricity generation.",
+          "Fossil fuels still dominate global electricity generation solely due to declining renewable energy investments.",
+          "If renewable energy investments rise rapidly, fossil fuels will no longer account for global electricity generation.",
+          "Whereas fossil fuels are declining rapidly, renewable energy accounts for a large share of global electricity."
+        ],
+        "answer": 1,
+        "explanation": "'-masına rağmen' = 'Although', 'hâlâ büyük bir payını oluşturmaktadır' = 'still account for a large share of' tam karşılıktır."
+      },
+      {
+        "q": "No other marine ecosystem sequesters organic carbon per hectare as efficiently as coastal seagrass meadows.",
+        "options": [
+          "Coastal seagrass meadows store more organic carbon per hectare than any other marine ecosystem.",
+          "Several marine ecosystems sequester as much carbon per hectare as coastal seagrass meadows.",
+          "Coastal seagrass meadows are less efficient at storing carbon than terrestrial forests.",
+          "Marine ecosystems rarely sequester organic carbon unless seagrass meadows are present.",
+          "Only coastal seagrass meadows are capable of absorbing carbon dioxide in the ocean."
+        ],
+        "answer": 0,
+        "explanation": "'No other X ... as efficiently as Y' karşılaştırma kalıbı 'Y ... more ... than any other X' ile birebir eşdeğerdir."
+      },
+      {
+        "q": "The manuscript is so fragile that researchers are permitted to examine it only through high-resolution digital scans.",
+        "options": [
+          "Researchers prefer digital scans even though the manuscript is durable enough to handle.",
+          "Because of the extreme fragility of the manuscript, scholars may inspect it exclusively via high-resolution digital imaging.",
+          "High-resolution digital scans have made the ancient manuscript too fragile for physical inspection.",
+          "Unless researchers use digital scans, the manuscript will remain impossible to translate.",
+          "The manuscript is fragile; however, researchers are still allowed to examine it physically."
+        ],
+        "answer": 1,
+        "explanation": "'so fragile that' = 'Because of the extreme fragility', 'only through' = 'exclusively via' tam eşdeğerdir."
+      },
+      {
+        "q": "Aşağıdaki cümlenin en doğru Türkçe çevirisi hangisidir?\n'Without transparent data sharing, neighboring states sharing a river basin struggle to resolve water-allocation disputes peacefully.'",
+        "options": [
+          "Şeffaf veri paylaşımı olmadan, bir nehir havzasını paylaşan komşu devletler su tahsis anlaşmazlıklarını barışçıl biçimde çözmekte zorlanır.",
+          "Bir nehir havzasını paylaşan komşu devletler, su anlaşmazlıklarını çözmek için her zaman şeffaf veri paylaşımına başvurur.",
+          "Şeffaf veri paylaşımı sağlansa bile, komşu devletler nehir havzasındaki su sorunlarını barışçıl yolla çözemez.",
+          "Komşu devletler arasında su tahsis anlaşmazlıkları çıktığında şeffaf veri paylaşımı durdurulur.",
+          "Bir nehir havzasını paylaşan devletlerin barışçıl çözüme ulaşması yalnızca veri paylaşımını sınırlamalarıyla mümkündür."
+        ],
+        "answer": 0,
+        "explanation": "'Without transparent data sharing' = 'Şeffaf veri paylaşımı olmadan', 'struggle to resolve ... peacefully' = 'barışçıl biçimde çözmekte zorlanır'."
+      },
+      {
+        "q": "It is not the sheer volume of data, but rather the quality of analytical interpretation, that determines strategic success.",
+        "options": [
+          "Strategic success depends on accumulating the largest possible volume of raw data.",
+          "Both data volume and analytical interpretation are equally unimportant for strategic success.",
+          "Strategic success is governed by how well data is interpreted rather than by how much data is collected.",
+          "Analytical interpretation is useful only when the volume of data is extremely small.",
+          "Collecting large volumes of data automatically guarantees high-quality analytical interpretation."
+        ],
+        "answer": 2,
+        "explanation": "'not X, but rather Y' vurgusu 'Y rather than X' şeklinde doğru aktarılmıştır."
+      },
+      {
+        "q": "Scarcely had the clinical trial concluded when pharmaceutical firms began preparing for mass production.",
+        "options": [
+          "Pharmaceutical firms delayed mass production long after the clinical trial ended.",
+          "As soon as the clinical trial ended, pharmaceutical companies immediately started getting ready for large-scale manufacturing.",
+          "Before the clinical trial even began, pharmaceutical firms had already started mass production.",
+          "Pharmaceutical firms refused to prepare for mass production until the trial was repeated.",
+          "The clinical trial concluded because pharmaceutical firms were ready for mass production."
+        ],
+        "answer": 1,
+        "explanation": "'Scarcely had ... when' = 'As soon as ... immediately' (tam bitmişti ki hemen başladı) yapısının birebir karşılığıdır."
+      },
+      {
+        "q": "Aşağıdaki cümlenin en doğru İngilizce çevirisi hangisidir?\n'Biyolojik çeşitlilik kaybını durdurmak için koruma alanlarının yerel topluluklarla iş birliği içinde yönetilmesi gerekmektedir.'",
+        "options": [
+          "To halt biodiversity loss, protected areas must be managed in collaboration with local communities.",
+          "Local communities manage protected areas solely because biodiversity loss has already been halted.",
+          "Protected areas cannot halt biodiversity loss even if local communities collaborate.",
+          "Biodiversity loss is caused mainly by protected areas managed by local communities.",
+          "In order to collaborate with local communities, protected areas must expand rapidly."
+        ],
+        "answer": 0,
+        "explanation": "'durdurmak için' = 'To halt', 'yönetilmesi gerekmektedir' = 'must be managed', 'iş birliği içinde' = 'in collaboration with'."
+      },
+      {
+        "q": "While passive re-reading creates an illusion of mastery, active self-testing genuinely strengthens long-term memory retrieval.",
+        "options": [
+          "Passive re-reading is just as effective as self-testing for long-term memory.",
+          "Unlike passive re-reading, which merely makes learners feel confident, active self-testing truly reinforces durable recall.",
+          "Active self-testing creates an illusion of mastery unless combined with passive re-reading.",
+          "Long-term memory retrieval is weakened by both passive re-reading and self-testing.",
+          "Learners rarely use passive re-reading because it fails to create confidence."
+        ],
+        "answer": 1,
+        "explanation": "'While X, Y' zıtlığı 'Unlike X, Y' ile; 'illusion of mastery' ise 'merely makes learners feel confident' ile tam eşleşir."
+      },
+      {
+        "q": "There is mounting evidence that gut microbiome diversity plays a pivotal role in regulating systemic inflammation.",
+        "options": [
+          "Little evidence exists to link gut microbes with inflammatory responses.",
+          "Growing scientific proof indicates that a diverse gut microbiome is crucial for controlling body-wide inflammation.",
+          "Systemic inflammation completely eliminates the diversity of the gut microbiome.",
+          "Only systemic inflammation can determine the diversity of bacteria in the human gut.",
+          "Scientists dispute whether gut microbiome diversity has any effect on inflammation."
+        ],
+        "answer": 1,
+        "explanation": "'mounting evidence' = 'Growing scientific proof', 'plays a pivotal role in regulating' = 'is crucial for controlling'."
+      }
+    ]
+  },
+  {
+    "id": "G7",
+    "title": "7. Paragraf Tamamlama, Çıkarım & Akışı Bozan Cümle",
+    "badge": "Paragraf & Roma Rakamı · 20 Soru",
+    "lecture": [
+      {
+        "heading": "Paragraf Tamamlama (Paragraph Completion) Mantığı",
+        "content": "Boşluktan hemen önceki ve hemen sonraki cümledeki referans zamirleri (this, these, such, they, it) ile geçiş bağlaçları (However, Consequently, For instance, Instead) çözümün anahtarıdır. Boşluğa gelecek cümle hem önceki cümleyi sürdürmeli hem de sonraki cümleye köprü olmalıdır.",
+        "examples": [
+          "Mass transit brings clear gains. ---- However, its share in the US has declined. (Boşluk olumlu yönü sürdürmelidir.)"
+        ]
+      },
+      {
+        "heading": "Akışı Bozan Cümle (Irrelevant Sentence / Roma Rakamı)",
+        "content": "Paragrafın sadece genel konusunu (Topic) değil, daraltılmış odağını (Focus) tespit et (ör. 'Uyku' değil 'Uykunun hafıza üzerindeki etkisi'). Odağın dışına çıkan, zaman/özne bütünlüğünü koparan veya zinciri kıran cümleyi bul; o cümleyi çıkardığında önceki ve sonraki cümle kusursuz bağlanmalıdır.",
+        "examples": [
+          "(I) Deep sleep consolidates memories. (II) Neural circuits replay daytime events. (III) Mattress sales have grown in Europe. (IV) Thus, sleep loss impairs recall. → (III) akışı bozar."
+        ]
+      },
+      {
+        "heading": "Paragraf Çıkarım (Inference & Attitude) Kuralları",
+        "content": "YDS paragraf sorularında kesin ve aşırı iddialı ifadeler (always, never, completely, only, every) çoğu zaman çeldiricidir. 'may, might, tend to, not necessarily, largely' gibi temkinli akademik ifadeler doğru cevaba çok daha yakındır.",
+        "examples": [
+          "Metin 'often contributes to' diyorsa şıkta 'is the sole cause of' ifadesi kesinlikle yanlıştır."
+        ]
+      }
+    ],
+    "tactics": [
+      "Paragraf tamamlamada boşluktan hemen sonra 'However / Yet / Nonetheless' varsa, boşluğa o cümleyle ZIT yönde bir yargı gelmelidir.",
+      "Boşluktan hemen sonra 'These findings / Such policies / This phenomenon' gibi bir referans ifadesi varsa, boşlukta mutlaka onun karşılığı (bulgular / politikalar / olgu) geçmelidir.",
+      "Roma rakamı sorularında (I) numaralı cümle de akışı bozabilir! (I)'i okuduktan sonra (II) ve (III)'ün ortak odağına mutlaka bak.",
+      "Paragraf çıkarım sorularında metinde geçmeyen dış bilgini kullanma; sadece metnin doğrudan desteklediği en temkinli seçeneği işaretle."
+    ],
+    "questions": [
+      {
+        "q": "Mass transit networks deliver undeniable economic and environmental gains in densely populated cities. ---- However, their share of daily commuting in North America has declined sharply over recent decades.",
+        "options": [
+          "They reduce traffic congestion, lower carbon emissions, and connect workers to employment hubs efficiently.",
+          "Consequently, most European capitals have dismantled their suburban rail lines.",
+          "Private car ownership has always been cheaper than maintaining public buses.",
+          "Urban planners rarely consider public transportation when designing new districts.",
+          "As a result, commuting times have completely disappeared across major highways."
+        ],
+        "answer": 0,
+        "explanation": "Boşluktan sonra 'However' (ancak) zıtlık bağlacı geldiği için boşluk toplu taşımanın olumlu yönlerini desteklemeye devam etmelidir."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Coastal salt marshes act as remarkably efficient natural carbon sinks. (II) Their dense root systems trap organic sediment underwater where decomposition occurs very slowly. (III) Consequently, they store far more carbon per hectare than many terrestrial forests. (IV) Commercial shipping ports require deep dredging to accommodate modern container vessels. (V) Protecting these wetlands is therefore vital for climate mitigation.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 3,
+        "explanation": "Paragraf kıyı tuz bataklıklarının karbon tutma kapasitesini anlatmaktadır; (IV) numaralı cümle ticari limanların taranmasına geçerek akışı bozar."
+      },
+      {
+        "q": "For centuries, historians assumed that poor tropical soils prevented the Amazon Basin from sustaining large urban civilizations. ---- Airborne LiDAR laser scans have recently exposed vast networks of engineered causeways, plazas, and reservoirs beneath the forest canopy.",
+        "options": [
+          "Modern satellite imagery has fully confirmed this long-standing assumption.",
+          "However, emerging remote-sensing technologies are dramatically overturning that conventional view.",
+          "Therefore, archaeologists no longer conduct fieldwork in South American rainforests.",
+          "Tropical agriculture has always relied exclusively on imported chemical fertilizers.",
+          "Similarly, ancient Mesopotamian cities left behind no architectural traces."
+        ],
+        "answer": 1,
+        "explanation": "İlk cümlede geleneksel varsayım, son cümlede ise LiDAR'ın bunu çürüten bulgusu var; boşlukta zıtlık köprüsü kuran 'However, emerging remote-sensing technologies...' cümlesi gerekir."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Sleep spindles are brief bursts of oscillatory brain activity observed during non-REM sleep. (II) Neuroscientists have linked these bursts directly to the transfer of fragile memories into long-term cortical storage. (III) Coffee beans were first cultivated in the highlands of Ethiopia before spreading worldwide. (IV) When participants are deprived of spindle-rich sleep stages, their recall of newly learned vocabulary drops measurably. (V) Thus, uninterrupted nocturnal sleep is indispensable for academic learning.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 2,
+        "explanation": "Paragraf uyku iğcikleri ve bellek pekiştirme üzerinedir; (III) kahve çekirdeklerinin tarihine geçerek konu bütünlüğünü bozar."
+      },
+      {
+        "q": "Antibiotic resistance poses a mounting threat to modern surgery and oncology. ---- By deploying selective antimicrobial stewardship programs, hospitals can preserve the efficacy of existing life-saving drugs.",
+        "options": [
+          "Overprescription in both clinics and livestock farming accelerates the evolution of drug-resistant strains.",
+          "Nevertheless, bacterial infections are no longer considered clinically relevant.",
+          "Antibiotics were originally designed to treat viral respiratory illnesses.",
+          "Consequently, surgical procedures no longer require sterile operating rooms.",
+          "Most patients recover faster when antibiotics are taken without medical supervision."
+        ],
+        "answer": 0,
+        "explanation": "İlk cümledeki tehdidin nedenini açıklayıp son cümledeki çözüm (stewardship) ihtiyacına zemin hazırlayan A seçeneği uyumludur."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Perovskite-silicon tandem solar cells represent a major leap in photovoltaic engineering. (II) By stacking two distinct semiconductor layers, they capture a broader spectrum of sunlight than conventional panels. (III) Laboratory prototypes have already surpassed thirty percent power-conversion efficiency. (IV) Offshore wind turbines require heavy steel foundations anchored to the seabed. (V) Overcoming long-term moisture stability remains the final hurdle before mass commercialization.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 3,
+        "explanation": "Paragraf perovskite-silikon güneş hücrelerini anlatmaktadır; (IV) açık deniz rüzgâr türbinlerinden bahsederek akışı bozar."
+      },
+      {
+        "q": "Metne göre aşağıdakilerden hangisi çıkarılabilir?\n'While machine learning algorithms can screen thousands of candidate drug molecules within hours, laboratory synthesis and human clinical trials still require years of rigorous validation.'",
+        "options": [
+          "Machine learning has completely eliminated the need for human clinical trials.",
+          "Computational screening accelerates early drug discovery, yet it cannot bypass traditional experimental verification.",
+          "Laboratory synthesis is faster than automated algorithmic screening.",
+          "Candidate molecules identified by algorithms never fail in clinical trials.",
+          "Traditional pharmacology no longer utilizes machine learning tools."
+        ],
+        "answer": 1,
+        "explanation": "Metin algoritmaların ilk taramayı hızlandırdığını ancak laboratuvar ve klinik doğrulamanın hâlâ yıllar sürdüğünü belirtmektedir (B)."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Confirmation bias is the pervasive tendency to favor information that reinforces preexisting beliefs. (II) At the same time, individuals scrutinize contradictory evidence far more skeptically. (III) This cognitive shortcut can distort both personal financial decisions and public policy debates. (IV) The human visual cortex occupies the posterior region of the occipital lobe. (V) Structured critical-thinking training helps mitigate such reasoning fallacies.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 3,
+        "explanation": "Paragraf doğrulama yanlılığını (confirmation bias) işlerken (IV) görsel korteksin anatomik konumuna geçerek akışı bozar."
+      },
+      {
+        "q": "Bilingual individuals constantly manage two active lexical systems inside the brain. ---- Longitudinal studies suggest that this lifelong mental exercise may delay the clinical onset of age-related executive decline.",
+        "options": [
+          "This continuous inhibitory control strengthens neural networks responsible for attention and task switching.",
+          "Consequently, bilingual children rarely acquire fluency in either language.",
+          "Monolingual adults experience no cognitive benefits from formal education.",
+          "However, learning a second language is impossible after early childhood.",
+          "Therefore, bilingualism prevents all forms of neurological disease completely."
+        ],
+        "answer": 0,
+        "explanation": "Son cümledeki 'this lifelong mental exercise' (bu ömür boyu zihinsel egzersiz) ifadesine karşılık gelen bilişsel kontrol açıklaması A şıkkındadır."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Base isolation is an engineering technique designed to protect skyscrapers against destructive seismic waves. (II) Flexible rubber-and-steel bearings decouple the superstructure from violent horizontal ground accelerations. (III) As a result, upper floors experience gentle swaying rather than catastrophic structural distortion. (IV) Ancient Roman concrete owed its durability to volcanic ash mixed with seawater. (V) Many modern hospitals in earthquake-prone regions now rely on this technology to remain operational after major tremors.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 3,
+        "explanation": "Paragraf depreme karşı taban izolasyonunu anlatmaktadır; (IV) antik Roma betonuna geçerek bütünlüğü bozar."
+      },
+      {
+        "q": "Metne göre aşağıdakilerden hangisi doğrudur?\n'Although default automatic enrollment dramatically boosts participation in retirement savings plans, employees retain the unrestricted right to opt out at any time.'",
+        "options": [
+          "Automatic enrollment forces employees to save money against their will.",
+          "Default enrollment increases pension participation without removing individual freedom of choice.",
+          "Most employees opt out immediately when automatically enrolled in savings plans.",
+          "Retirement plans cannot operate unless opting out is legally prohibited.",
+          "Automatic enrollment has no measurable effect on household savings rates."
+        ],
+        "answer": 1,
+        "explanation": "Otomatik katılımın katılımı artırdığı ancak çalışanların istedikleri zaman çıkma (opt out) özgürlüğünü koruduğu B şıkkında doğru özetlenmiştir."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Migratory songbirds navigate thousands of kilometers each autumn without losing their bearings. (II) Biophysicists have identified light-sensitive cryptochrome proteins in avian retinas that respond to Earth's geomagnetic field. (III) This subtle sensory compass operates even during overcast nocturnal flights. (IV) Urban light pollution, however, can interfere with this delicate mechanism and disorient passing flocks. (V) Domestic poultry farming accounts for a significant share of global protein supply.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 4,
+        "explanation": "İlk dört cümle göçmen kuşların manyetik yön bulma sistemini anlatırken (V) kümes hayvancılığına geçerek akışı bozar."
+      },
+      {
+        "q": "Linear industrial models extract finite raw materials and discard products at the end of their useful life. ---- Under this alternative framework, manufacturing by-products are systematically redesigned to serve as feedstocks for adjacent industries.",
+        "options": [
+          "By contrast, circular economy models aim to keep materials circulating within closed-loop supply chains.",
+          "Therefore, landfill expansion remains the most sustainable environmental strategy.",
+          "Consequently, raw material extraction has ceased across industrialized nations.",
+          "Similarly, linear models prohibit the disposal of worn-out consumer goods.",
+          "However, adjacent industries rarely require any raw materials or energy."
+        ],
+        "answer": 0,
+        "explanation": "Son cümledeki 'Under this alternative framework' (bu alternatif çerçeve altında) ifadesi, doğrusal modele zıt olan 'circular economy models' (A) kavramına gönderme yapar."
+      },
+      {
+        "q": "Hangi cümle paragrafın anlam bütünlüğünü bozmaktadır?\n(I) Wastewater-based epidemiology analyzes municipal sewage to detect emerging viral outbreaks early. (II) Because infected individuals shed viral RNA before seeking hospital care, sewage trends often precede clinical case surges by several days. (III) This population-level approach avoids biases caused by unequal access to individual diagnostic testing. (IV) Drinking-water desalination plants in arid regions consume substantial electrical energy. (V) Public health agencies increasingly integrate these dashboards into seasonal pandemic surveillance.",
+        "options": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "answer": 3,
+        "explanation": "Paragraf atık su epidemiyolojisini anlatırken (IV) deniz suyu arıtma tesislerinin enerji tüketimine geçerek akışı bozar."
+      },
+      {
+        "q": "Metne göre aşağıdakilerden hangisi çıkarılabilir?\n'Because insects form the foundation of terrestrial food webs, steep declines in pollinator abundance inevitably threaten bird, amphibian, and mammal populations alike.'",
+        "options": [
+          "Declining insect populations have isolated effects that rarely reach larger vertebrates.",
+          "Protecting insect biodiversity is essential for sustaining broader terrestrial animal communities.",
+          "Birds and amphibians are the primary cause of pollinator decline.",
+          "Terrestrial food webs can easily function without pollinating insects.",
+          "Mammals are entirely immune to changes in insect abundance."
+        ],
+        "answer": 1,
+        "explanation": "Böceklerin karasal besin ağının temeli olması nedeniyle azalmalarının diğer canlıları da tehdit ettiği belirtiliyor; bu da böcek biyoçeşitliliğini korumanın geniş hayvan toplulukları için elzem olduğunu gösterir (B)."
+      }
+    ]
+  }
+]
