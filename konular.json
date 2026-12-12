@@ -5,218 +5,1398 @@
     "badge": "Dilbilgisi · 5 Soru",
     "lecture": [
       {
-        "heading": "Zaman Uyumu (Tense Agreement) Temel Kuralı",
-        "content": "YDS ve YÖKDİL zaman sorularında cümle iki temel eksene ayrılır: Past (V2, was/were, had V3, would) ve Present/Future (V1/Vs, am/is/are, have/has V3, will). Zaman bağlaçları (when, after, before, until, as soon as, by the time) içeren cümlelerde ana cümle ile yan cümle arasında zaman uyumu şarttır.",
+        "heading": "İngilizce Zaman Sistemi ve Zaman Uyumu (Tense Agreement) Eksenleri",
+        "content": "YDS ve YÖKDİL zaman sorularında cümleler iki temel zaman eksenine ayrılır: Present/Future Ekseni (V1/Vs, am/is/are Ving, have/has V3, will, can, may) ve Past Ekseni (V2, was/were Ving, had V3, would, could, might). Birleşik cümlelerde (özellikle zaman, sebep ve zıtlık bağlaçlarında) ana cümle ile yan cümle aynı eksende hareket eder. Bu kuralın iki temel istisnası vardır: (1) 'Since' bağlacı (yan cümle V2, ana cümle have/has V3) ve (2) geçmişte keşfedilmiş veya söylenmiş ama bugün hâlâ geçerli olan bilimsel gerçekler (Simple Past + Simple Present).",
         "examples": [
-          "By 500 BCE, Greek city-states had established prosperous colonies across Asia Minor.",
-          "Since the industrial revolution began, global carbon emissions have risen steadily."
+          "Past Ekseni: When the archaeologists uncovered the mosaic, they realized that it had been crafted in the third century.",
+          "Present/Future Ekseni: As global temperatures rise, coastal glaciers are retreating at an alarming rate.",
+          "Bilimsel Gerçek İstisnası: Copernicus demonstrated in 1543 that the Earth revolves around the Sun."
         ]
       },
       {
-        "heading": "Kritik Zaman Zarfları ve İpuçları",
-        "content": "'By + geçmiş zaman' (by 1950, by the 18th century) mutlaka Past Perfect (had V3) ister. 'By + gelecek zaman' (by 2050) ise Future Perfect (will have V3) ister. 'Since + geçmiş nokta' veya 'over the past decade / in recent years' ifadeleri Present Perfect (have/has V3) ile kullanılır.",
+        "heading": "Simple Present ve Present Continuous (Genel Gerçekler ve Süregelen Eğilimler)",
+        "content": "Simple Present (V1/Vs) bilimsel gerçekleri, doğa yasalarını, tanımları, istatistiksel eğilimleri ve kalıcı durumları anlatır. YDS paragraflarında 'research shows that, studies indicate that' gibi ifadelerden sonra gelen genel bulgular da Simple Present ile verilir. Present Continuous (am/is/are + Ving) ise konuşma anında ya da günümüzde hızla değişmekte olan süreçleri (currently, at present, nowadays, increasingly, day by day) anlatır. Ancak durum bildiren fiiller (stative verbs: know, believe, consist of, belong to, contain, possess, resemble, mean, seem) süreç anlamı taşımadıkça Continuous (-ing) formda kullanılmaz.",
         "examples": [
-          "Over the last two decades, satellite imaging has transformed archaeological fieldwork.",
-          "By the end of this century, sea levels will have risen significantly if warming continues."
+          "Water boils at lower temperatures at high altitudes because atmospheric pressure decreases.",
+          "Renewable energy storage costs are currently falling faster than analysts anticipated.",
+          "The human brain contains roughly eighty-six billion neurons. (is containing YANLIŞ)"
         ]
       },
       {
-        "heading": "Passive Voice (Edilgen Çatı) Tespiti",
-        "content": "Geçişli (nesne alan) bir fiilden hemen sonra nesne (isim öbeği) gelmiyorsa ve bunun yerine edat (by, in, with, to, for, from) ya da zarf geliyorsa fiil yüksek olasılıkla PASSIVE (be + V3) yapıdadır.",
+        "heading": "Simple Past ve Past Continuous (Tamamlanmış Geçmiş ve Kesişen Eylemler)",
+        "content": "Simple Past (V2), geçmişte belirli bir noktada başlamış ve günümüzle bağı kopmuş eylemler için kullanılır. 'In 1923, two centuries ago, yesterday, last decade, during the Bronze Age, in antiquity, originally, formerly' gibi geçmişe sabitlenmiş zaman zarfları kesinlikle Simple Past ister; bu ifadelerle Present Perfect ASLA kullanılmaz. Past Continuous (was/were + Ving) ise geçmişte belli bir anda devam etmekte olan eylemi veya başka bir kısa geçmiş eylemle (Simple Past) kesilen arka plan eylemini anlatır (While/As + Past Continuous, Simple Past).",
         "examples": [
-          "The newly discovered manuscript was preserved in an underground vault for centuries.",
-          "Antibiotics should be prescribed cautiously to prevent antimicrobial resistance."
+          "The Ottoman Empire signed the treaty in 1699 after sixteen years of intermittent warfare.",
+          "While marine geologists were mapping the Mariana Trench, their sonar detected an uncharted hydrothermal field.",
+          "During the 19th century, cholera outbreaks claimed tens of thousands of lives across industrial Europe."
+        ]
+      },
+      {
+        "heading": "Present Perfect ve Present Perfect Continuous (Geçmişten Günümüze Köprü)",
+        "content": "Present Perfect (have/has + V3), geçmişte başlayıp etkisi günümüze uzanan veya içinde bulunduğumuz zaman dilimine kadar tekrarlanan eylemleri ifade eder. YDS'de en güçlü ipuçları: 'since + geçmiş tarih/V2, for + günümüze uzanan süre, over/in/during the past/last + süre (over the past decade), in recent years/decades, so far, up to now, to date, until now, recently, lately, yet, already'. Ayrıca 'It is the first/second/only time + Özne + have/has V3' ve superlative + 'ever' yapıları da Present Perfect gerektirir. Present Perfect Continuous (have/has been Ving) ise eylemin kendisinin hâlâ kesintisiz sürdüğünü vurgular (all day, for hours, since morning).",
+        "examples": [
+          "Over the past twenty years, precision agriculture has reduced chemical fertilizer runoff by nearly a third.",
+          "It is the first time astronomers have observed water vapor in the atmosphere of a rocky exoplanet.",
+          "Climatologists have been monitoring Arctic permafrost thaw continuously since the early 1980s."
+        ]
+      },
+      {
+        "heading": "Past Perfect ve Past Perfect Continuous (Geçmişin Geçmişi — Öncelik İlişkisi)",
+        "content": "Past Perfect (had + V3), geçmişte yaşanmış iki olaydan DAHA ÖNCE gerçekleşeni göstermek için kullanılır; tek başına bağımsız bir geçmiş olayda kullanılmaz, mutlaka geçmişte bir referans noktası gerektirir. En sık çıkan kalıplar: 'By + geçmiş tarih (by 1950, by the end of the 18th century)', 'By the time + V2, had V3', 'Before + V2, had V3', 'After + had V3, V2', 'Until + V2, had not V3' ve devrik 'No sooner had S V3 than S V2 / Hardly had S V3 when S V2'. Past Perfect Continuous (had been Ving) ise geçmişteki bir ana kadar belli bir süredir (for + süre) devam etmiş eylemi vurgular.",
+        "examples": [
+          "By 1914, European colonial powers had partitioned more than ninety percent of the African continent.",
+          "The crew had been sailing through dense fog for six hours before the lighthouse finally appeared.",
+          "Hardly had the central bank announced the rate hike when bond yields surged sharply."
+        ]
+      },
+      {
+        "heading": "Future Tenses: Will, Be Going To, Future Continuous ve Future Perfect",
+        "content": "'Will + V1' genel öngörüler (predict, expect, estimate, think, probably), ani kararlar ve koşullu gelecek için; 'be going to + V1' mevcut somut kanıta dayalı yakın tahminler ve önceden yapılmış planlar için kullanılır. 'Future Continuous (will be Ving)' gelecekte belirli bir anda devam ediyor olacak eylemi (at this time tomorrow, in 2035) anlatır. YDS'nin en sevdiği gelecek zaman olan 'Future Perfect (will have V3)' ise gelecekte belirli bir noktadan ÖNCE tamamlanmış olacak eylemi bildirir ve neredeyse her zaman 'by + gelecek tarih (by 2050, by the end of the century)' veya 'by the time + Simple Present' ile birlikte gelir.",
+        "examples": [
+          "Demographers project that by 2050, nearly seventy percent of humanity will have migrated to urban centers.",
+          "By the time the next solar maximum arrives, engineers will have upgraded all vulnerable power transformers.",
+          "At this time next week, the delegates will be negotiating the final clauses of the biodiversity accord."
+        ]
+      },
+      {
+        "heading": "Zaman Bağlaçları (Time Clauses) Altın Kuralları",
+        "content": "Zaman bağlaçları (when, while, as, before, after, until/till, as soon as, once, by the time, the moment, whenever) ile başlayan yan cümlelerde geleceğe gönderme yapılsa bile ASLA 'will, would, be going to' kullanılmaz; bunun yerine Simple Present (V1/Vs) veya tamamlanmışlık vurgusu için Present Perfect (have/has V3) kullanılır. Ana cümlede ise Future (will, can, may, must, imperative) yer alır. Geçmiş bağlamında ise zaman bağlacının içi Simple Past (V2) veya Past Perfect (had V3) olur.",
+        "examples": [
+          "Once the vaccine passes phase-three trials, health ministries will distribute it nationwide. (will pass YANLIŞ)",
+          "After the sediment has settled completely, technicians will measure the water turbidity.",
+          "Until strict emissions caps were introduced in 1995, urban smog had worsened every winter."
+        ]
+      },
+      {
+        "heading": "Passive Voice (Edilgen Çatı): Tüm Zamanlar ve Geçişsiz Fiil Tuzağı",
+        "content": "Edilgen çatı 'be + V3' formülüyle kurulur ve zaman çekimi 'be' fiili üzerinde yapılır: Simple Present (am/is/are V3), Present Cont. (am/is/are being V3), Simple Past (was/were V3), Past Cont. (was/were being V3), Present Perfect (have/has been V3), Past Perfect (had been V3), Future (will be V3), Future Perfect (will have been V3), Modals (modal + be + V3 / modal + have been + V3). Çok kritik YDS kuralı: Nesne almayan GEÇİŞSİZ (intransitive) fiiller ASLA edilgen yapılamaz! En çok çıkan geçişsiz fiiller: happen, occur, take place, emerge, arise, appear, disappear, vanish, exist, consist of, belong to, depend on, rely on, result from, stem from, suffer from, rise, fall, decline, deteriorate, fluctuate, die, survive.",
+        "examples": [
+          "The ancient library was destroyed by fire in the first century. (Geçişli → Passive doğru)",
+          "The earthquake occurred at dawn and caused widespread structural damage. (was occurred YANLIŞ!)",
+          "Rapid technological advances have been accompanied by complex ethical dilemmas."
+        ]
+      },
+      {
+        "heading": "İleri Edilgen Yapılar: Reporting Passive, Gerund/Infinitive Passive ve Causative",
+        "content": "1) Reporting Passive: 'People believe that the monument was built in 2000 BCE' cümlesi iki biçimde edilgenleşir: 'It is believed that the monument was built...' veya 'The monument is believed to have been built in 2000 BCE' (ana fiil present, iç eylem past olduğu için 'to have been V3'). 2) Passive Gerund/Infinitive: Edatlardan veya gerund alan fiillerden sonra edilgen 'being V3' (avoid being detected), infinitive alan yapılardan sonra 'to be V3' (expect to be awarded) kullanılır. 3) Ettirgen (Causative): 'have/get + nesne + V3' (bir işi başkasına yaptırmak: had the samples analyzed); 'make sb V1' aktifte 'to' almazken edilgende 'be made TO V1' olur; 'let sb V1' edilgende 'be allowed to V1'e dönüşür.",
+        "examples": [
+          "Early Polynesians are thought to have navigated thousands of miles using star compasses.",
+          "Patients prefer to be informed transparently about potential side effects before surgery.",
+          "The museum had the faded frescoes restored by Italian conservation specialists.",
+          "All laboratory personnel are made to wear protective visors during chemical synthesis."
+        ]
+      },
+      {
+        "heading": "Temel Modals: Zorunluluk, Gereklilik ve Yasaklama (Must / Have to / Needn't)",
+        "content": "'Must' konuşmacının kendi koyduğu güçlü zorunluluğu veya resmî yönetmelikleri; 'have to / has to' dış kaynaklı yasal/kurumsal mecburiyeti anlatır. Geçmiş zorunluluk için 'must' KULLANILMAZ, 'had to' kullanılır! Olumsuzlarda anlam tamamen ayrılır: 'mustn't' kesin YASAK (yapmamalısın / yasaktır) bildirirken, 'don't have to / doesn't have to / needn't / don't need to' GEREK YOKLUK (yapmak zorunda değilsin, istersen yapabilirsin) bildirir. Ayrıca 'be to + V1' resmî plan, anlaşma ve emirleri; 'be supposed to + V1' ise beklenti veya kural gereği yapılması gerekeni ifade eder.",
+        "examples": [
+          "Researchers mustn't alter raw experimental readings under any circumstances. (Yasak)",
+          "Applicants don't have to submit paper transcripts if they upload verified digital copies. (Gerek yok)",
+          "Because the bridge collapsed overnight, commuters had to take a forty-kilometer detour. (Geçmiş zorunluluk)"
+        ]
+      },
+      {
+        "heading": "Temel Modals: Yetenek, Olasılık, Tavsiye ve Şimdiki Çıkarım",
+        "content": "Yetenek: 'can' (şimdi/genel), 'could' (geçmiş genel yetenek), 'was/were able to / managed to' (geçmişte tek seferlik zor bir işi başarma — bu bağlamda olumlu cümlede 'could' yerine 'was able to' tercih edilir). Olasılık: 'may / might / could + V1' (%30–%50 şimdiki/gelecek olasılık). Şimdiki güçlü çıkarım: 'must + V1 / be Ving' (%95 olumlu çıkarım: öyle olmalı) ve 'can't / couldn't + V1' (%95 olumsuz çıkarım: öyle olamaz). Tavsiye: 'should / ought to + V1' (genel öneri) ve 'had better + V1' (yapılmazsa olumsuz sonuç doğuracak acil uyarı; 'had' olmasına rağmen şimdiki/gelecek zamanlıdır, olumsuz formu 'had better not V1'dir).",
+        "examples": [
+          "Despite fierce crosswinds, the pilot was able to land the cargo aircraft safely. (Tek seferlik başarı)",
+          "The lights in the observatory are still on; the astronomers must be analyzing the eclipse data.",
+          "Coastal municipalities had better reinforce sea walls before winter storms intensify."
+        ]
+      },
+      {
+        "heading": "Alışkanlıklar ve Tercihler (Used to / Would / Be Used to / Would Rather)",
+        "content": "Geçmiş alışkanlık: 'used to + V1' hem eylem hem de durum fiilleriyle (used to live, used to be) kullanılır; 'would + V1' ise geçmişte tekrarlanan alışkanlıklarda YALNIZCA eylem fiilleriyle kullanılır, durum fiilleriyle (know, live, own, be) KULLANILMAZ. Karıştırılan üçlü: 'used to + V1' (eskiden yapardı), 'be/get used to + Noun/Ving' (bir şeye alışkın olmak/alışmak), 'be used to + V1' (edilgen: bir amaç için kullanılmak). Tercih kalıpları: 'would rather / would sooner + V1 (than V1)' (aynı özne), 'would rather + Özne2 + V2' (başkasından şimdi/gelecek için beklenti), 'prefer + Ving to Ving' ve 'would prefer + to V1 rather than V1'.",
+        "examples": [
+          "This arid valley used to be a fertile wetland before river diversion began. ('would be' YANLIŞ)",
+          "Astronauts gradually get used to working in microgravity environments. (Alışmak + Ving)",
+          "Laser interferometers are used to detect microscopic ripples in spacetime. (Kullanılmak + to V1)",
+          "The review board would rather the authors revised the statistical section before publication."
         ]
       }
     ],
     "tactics": [
-      "Zaman bağlacı (when, after, before, until, once, by the time) bulunan yan cümlede ASLA 'will / would / be going to' kullanılmaz.",
-      "'Since' bağlacının kendi cümlesi Simple Past (V2), ana cümlesi ise Present Perfect (have/has V3) olur.",
-      "Bilimsel gerçekler, doğa yasaları ve genel tanımlar her zaman Simple Present (V1/Vs) ile ifade edilir.",
-      "Boşluktan hemen sonra 'by + fail' veya 'in / on / at / for / to' edatı varsa önce Passive (be + V3) seçenekleri kontrol et.",
-      "'Ago, in 1923, last century, during the Middle Ages' gibi geçmişe sabitlenmiş ifadeler Present Perfect (have V3) ALMAZ; Simple Past (V2) alır.",
-      "Cümlede geçmişe ait net bir zaman ifadesi yoksa ve günümüze uzanan bir süreç anlatılıyorsa Present Perfect önceliklidir."
+      "Zaman bağlacı (when, while, as, before, after, until, as soon as, once, by the time, the moment) bulunan yan cümlede ASLA 'will / would / be going to' gelmez; bu şıkları ilk saniyede ele.",
+      "'Since' bağlacı zaman uyumunun istisnasıdır: 'since' cümlesinin içi Simple Past (V2) veya geçmiş tarih (since 1990), ana cümle ise Present Perfect (have/has V3) veya Present Perfect Continuous (have/has been Ving) olur.",
+      "'By + geçmiş tarih' (by 1950, by the Middle Ages) → Past Perfect (had V3); 'By + gelecek tarih' (by 2050, by next decade) → Future Perfect (will have V3). Ancak 'Until + geçmiş tarih' genellikle Simple Past (V2) alır.",
+      "'In 1985, two decades ago, yesterday, last century, during the Roman Empire, originally' gibi geçmişe sabitlenmiş ifadeler Present Perfect (have/has V3) ALMAZ; doğrudan Simple Past (V2) seç.",
+      "'Over/In/During the past/last + süre' (over the past decade, in the last five years) ile 'last year / last week' farkına dikkat et: 'the last / the past' kalıbı günümüze uzandığı için Present Perfect ister; yalın 'last year' ise Simple Past ister.",
+      "'For + süre' her zaman Present Perfect değildir! Eylem geçmişte bitmişse Simple Past alır (Örn: 'The dynasty ruled for 300 years before collapsing in 1453'). Günümüze uzanıyorsa Present Perfect alır.",
+      "Boşluktan hemen sonra 'by + fail' veya başka bir edat (in, on, at, for, to, with, from, during) varsa ve nesne yoksa fiil %90 PASSIVE (be + V3) yapıdadır.",
+      "GEÇİŞSİZ FİİL TUZAĞI: happen, occur, take place, emerge, arise, appear, disappear, exist, consist of, belong to, rise, decline, deteriorate, stem from, suffer from fiilleri ASLA Passive (was occurred, is consisted of vb.) olmaz!",
+      "Çift nesneli fiillere (give, offer, grant, award, send, tell, teach, show) dikkat et: Boşluktan sonra bir isim (nesne) görünse bile cümle Passive olabilir (Örn: 'The researcher was awarded a prestigious grant').",
+      "Bilimsel gerçekler, doğa yasaları, genel tanımlar ve kalıcı özellikler (Photosynthesis converts..., Mammals regulate...) her zaman Simple Present (V1/Vs) alır; zaman zarfı olmasa bile Present seç.",
+      "Durum fiilleri (know, believe, contain, consist of, possess, belong to, resemble, seem, understand) Continuous (-ing) formda kullanılmaz; 'is containing / was knowing' gibi şıkları hemen ele.",
+      "'It is the first/second/only time...' kalıbı Present Perfect (have/has V3) ister; geçmiş hali 'It was the first time...' ise Past Perfect (had V3) ister.",
+      "'Used to' üçlüsünü ayır: (1) Özne + used to + V1 = eskiden yapardı; (2) Özne + be/get used to + Ving/Noun = alışkın olmak; (3) Nesne + be used to + V1 = ... için kullanılmak (Passive).",
+      "Geçmiş alışkanlıklarda 'would + V1' YALNIZCA hareket/eylem fiilleriyle kullanılır; 'would be / would live / would own / would know' gibi durum fiilleriyle KULLANILMAZ (yerine 'used to' gerekir).",
+      "'Mustn't' (yasak) ile 'don't have to / needn't' (zorunlu değil, gerek yok) farkı YDS'de çok sık sınanır. 'Optional, voluntary, free to' ipuçları varsa 'don't have to / needn't'; 'prohibited, forbidden, strictly banned' varsa 'mustn't' seç.",
+      "Geçmiş zorunlulukta 'must' kullanılmaz; geçmişte 'zorunda kaldı' demek için mutlaka 'had to' gerekir. 'Must + V1' geçmiş zaman bağlamında elenir.",
+      "Geçmişte tek seferlik zor bir başarıyı anlatan olumlu cümlede (managed to / succeeded in) 'could' yerine 'was/were able to' kullanılır; ancak olumsuzda 'couldn't' her zaman doğrudur.",
+      "'Had better + V1' görünüşte 'had' taşısa da GEÇMİŞ ZAMAN DEĞİLDİR; şimdiki veya gelecek zamana yönelik ciddi uyarı/tavsiye bildirir ve ardından asla 'to' almaz.",
+      "Reporting Passive ('is believed / is thought / is estimated') yapısında iki zaman arasında fark varsa (şimdi düşünülüyor ama geçmişte oldu) mutlaka 'to have V3' (aktif) veya 'to have been V3' (pasif) seç.",
+      "Etken halde 'to' almayan 'make sb V1' (zorlamak/yaptırmak) yapısı, edilgen (Passive) olduğunda mutlaka 'to' alır: 'be made TO V1' (Örn: 'Recruits were made to complete the drill')."
     ],
     "questions": [
       {
-        "q": "By 500 BCE, well-established Greek city-states ---- colonies along the coast of Asia Minor, which later ---- major centers of commerce.",
+        "q": "By 500 BCE, well-established Greek city-states ---- prosperous colonies along the Aegean coast of Asia Minor, which subsequently ---- major hubs of maritime trade.",
         "options": [
           "have placed / become",
-          "had placed / became",
-          "placed / had become",
-          "were placing / have become",
-          "will have placed / became"
+          "will have established / became",
+          "were establishing / have become",
+          "had established / became",
+          "established / had become"
         ],
-        "answer": 1,
-        "explanation": "'By 500 BCE' geçmişte belli bir noktadan öncesini anlattığı için ilk boşluk Past Perfect (had placed), devamındaki geçmiş olay ise Simple Past (became) olmalıdır."
+        "answer": 3,
+        "explanation": "'By 500 BCE' geçmişte belli bir noktadan öncesini anlattığı için Past Perfect (had established), devamındaki ardıl geçmiş olay ise Simple Past (became) gerektirir."
       },
       {
-        "q": "Over the past three decades, rapid urbanization ---- natural wetlands into impermeable concrete surfaces across major metropolitan basins.",
+        "q": "Over the past three decades, rapid coastal urbanization ---- vast natural wetlands into impermeable concrete surfaces across major river deltas.",
         "options": [
           "transformed",
-          "had transformed",
+          "will transform",
           "has transformed",
           "is transforming",
-          "will transform"
+          "had transformed"
         ],
         "answer": 2,
-        "explanation": "'Over the past three decades' (son otuz yılda) günümüze kadar süren bir zaman aralığı bildirdiği için Present Perfect (has transformed) gerektirir."
+        "explanation": "'Over the past three decades' (son otuz yılda) geçmişten bugüne uzanan süreç bildirdiği için Present Perfect (has transformed) doğrudur."
       },
       {
-        "q": "Once the new desalination facility ---- next autumn, it ---- fresh drinking water to nearly half a million coastal residents.",
+        "q": "Photosynthesis ---- the fundamental biochemical mechanism through which green plants ---- solar radiation into stable chemical energy.",
         "options": [
-          "will be completed / supplies",
+          "is / convert",
+          "was / converted",
+          "has been / are converting",
+          "is / have converted",
+          "will be / convert"
+        ],
+        "answer": 0,
+        "explanation": "Bilimsel tanım ve doğa yasası olduğu için her iki boşluk da Simple Present (is / convert) olmalıdır."
+      },
+      {
+        "q": "In 1928, Scottish bacteriologist Alexander Fleming accidentally ---- penicillin after noticing that a mold colony ---- surrounding bacteria on a Petri dish.",
+        "options": [
+          "discovered / had inhibited",
+          "had discovered / inhibited",
+          "has discovered / inhibited",
+          "discovers / was inhibiting",
+          "was discovering / inhibits"
+        ],
+        "answer": 0,
+        "explanation": "'In 1928' kesin geçmiş olduğu için ana fiil Simple Past (discovered); küfün bakterileri engellemesi keşiften önce gerçekleştiği için Past Perfect (had inhibited) olur."
+      },
+      {
+        "q": "Astronomers calculate that by the year 2045, orbital debris in low Earth orbit ---- to such critical levels that routine satellite launches ---- severe collision risks.",
+        "options": [
+          "accumulated / faced",
+          "accumulates / will be facing",
+          "had accumulated / would face",
+          "has accumulated / face",
+          "will have accumulated / will face"
+        ],
+        "answer": 4,
+        "explanation": "'By the year 2045' gelecekte belirli bir noktaya kadar tamamlanacak süreci anlattığı için Future Perfect (will have accumulated) ve devamında Future (will face) gerekir."
+      },
+      {
+        "q": "In recent years, advances in cryo-electron microscopy ---- structural biologists to visualize viral proteins at near-atomic resolution.",
+        "options": [
+          "enabled",
+          "had enabled",
+          "have enabled",
+          "were enabling",
+          "will enable"
+        ],
+        "answer": 2,
+        "explanation": "'In recent years' (son yıllarda) Present Perfect (have enabled) zamanının temel anahtar zarfıdır."
+      },
+      {
+        "q": "During the sixteenth century, the Spice Trade ---- immense wealth for maritime republics, yet shifting oceanic routes gradually ---- their commercial monopoly.",
+        "options": [
+          "generated / eroded",
+          "had generated / have eroded",
+          "was generating / had been eroding",
+          "has generated / eroded",
+          "generates / erode"
+        ],
+        "answer": 0,
+        "explanation": "'During the sixteenth century' tamamlanmış geçmiş bir dönemdir; art arda gerçekleşen iki geçmiş durum Simple Past (generated / eroded) ile verilir."
+      },
+      {
+        "q": "Up to now, deep-sea submersibles ---- less than twenty percent of the ocean floor, leaving vast abyssal trenches virtually uncharted.",
+        "options": [
+          "had mapped",
+          "are mapping",
+          "mapped",
+          "have mapped",
+          "will have mapped"
+        ],
+        "answer": 3,
+        "explanation": "'Up to now' (şu ana kadar) günümüze uzanan bir zaman dilimini ifade ettiği için Present Perfect (have mapped) doğrudur."
+      },
+      {
+        "q": "Glaciologists ---- the retreating terminus of the Pine Island Glacier continuously for over two decades to refine global sea-level models.",
+        "options": [
+          "had monitored",
+          "are monitoring",
+          "will monitor",
+          "have been monitoring",
+          "monitored"
+        ],
+        "answer": 3,
+        "explanation": "'Continuously for over two decades' eylemin geçmişte başlayıp hâlâ kesintisiz sürdüğünü vurguladığı için Present Perfect Continuous (have been monitoring) en uygundur."
+      },
+      {
+        "q": "This is the third time this decade that coral reefs in the Indo-Pacific ---- a mass bleaching event triggered by abnormal ocean warming.",
+        "options": [
+          "had experienced",
+          "experienced",
+          "were experiencing",
+          "have experienced",
+          "will experience"
+        ],
+        "answer": 3,
+        "explanation": "'This is the first/second/third time...' kalıbı kural gereği Present Perfect (have experienced) alır."
+      },
+      {
+        "q": "It was the first time the archaeological expedition ---- an intact Hittite cuneiform archive sealed beneath a collapsed citadel wall.",
+        "options": [
+          "uncovered",
+          "was uncovering",
+          "has uncovered",
+          "had uncovered",
+          "uncovers"
+        ],
+        "answer": 3,
+        "explanation": "'It was the first time...' geçmiş referanslı kalıp olduğu için Past Perfect (had uncovered) gerektirir."
+      },
+      {
+        "q": "Although the Roman Empire ---- across the Mediterranean for nearly five centuries, internal fiscal crises eventually fragmented its western provinces.",
+        "options": [
+          "is enduring",
+          "has endured",
+          "will have endured",
+          "endured",
+          "endures"
+        ],
+        "answer": 3,
+        "explanation": "'For nearly five centuries' ifadesi Roma İmparatorluğu'na ait bitmiş bir geçmiş süreci anlattığı için Present Perfect değil Simple Past (endured) kullanılır."
+      },
+      {
+        "q": "At this time next month, the international delegation ---- the final carbon-pricing framework at the climate summit in Geneva.",
+        "options": [
+          "will be finalizing",
+          "finalizes",
+          "has finalized",
+          "had been finalizing",
+          "finalized"
+        ],
+        "answer": 0,
+        "explanation": "'At this time next month' (gelecek ay bu saatlerde) gelecekte belirli bir anda devam etmekte olacak eylemi anlattığı için Future Continuous (will be finalizing) doğrudur."
+      },
+      {
+        "q": "Currently, global semiconductor manufacturers ---- billions of dollars into extreme ultraviolet lithography to overcome physical transistor limits.",
+        "options": [
+          "will have invested",
+          "are investing",
+          "had invested",
+          "invested",
+          "were investing"
+        ],
+        "answer": 1,
+        "explanation": "'Currently' (şu anda / günümüzde) devam eden bir süreci bildirdiği için Present Continuous (are investing) doğrudur."
+      },
+      {
+        "q": "Seismologists ---- for hours before the mainshock struck, trying to determine whether the minor foreshocks signaled an imminent rupture.",
+        "options": [
+          "debated",
+          "were debating",
+          "have been debating",
+          "had been debating",
+          "are debating"
+        ],
+        "answer": 3,
+        "explanation": "'For hours before the mainshock struck' geçmişteki bir olaydan önce belirli bir süre boyunca devam eden eylemi anlattığı için Past Perfect Continuous (had been debating) gerektirir."
+      },
+      {
+        "q": "To date, no clinical study ---- conclusive evidence that dietary supplements alone can reverse advanced neurodegenerative damage.",
+        "options": [
+          "provides",
+          "had provided",
+          "is providing",
+          "has provided",
+          "provided"
+        ],
+        "answer": 3,
+        "explanation": "'To date' (bugüne kadar) Present Perfect (has provided) zamanının tipik bir işaretçisidir."
+      },
+      {
+        "q": "Every winter, millions of monarch butterflies ---- roughly four thousand kilometers from eastern Canada to the highland fir forests of central Mexico.",
+        "options": [
+          "had migrated",
+          "migrated",
+          "migrate",
+          "have migrated",
+          "are migrating"
+        ],
+        "answer": 2,
+        "explanation": "'Every winter' düzenli olarak tekrarlanan doğa olayını anlattığı için Simple Present (migrate) kullanılır."
+      },
+      {
+        "q": "By the end of the nineteenth century, telegraph cables ---- every inhabited continent, fundamentally transforming diplomatic communication.",
+        "options": [
+          "linked",
+          "have linked",
+          "had linked",
+          "will have linked",
+          "were linking"
+        ],
+        "answer": 2,
+        "explanation": "'By the end of the nineteenth century' geçmişte belli bir noktadan önce tamamlanan eylemi anlattığı için Past Perfect (had linked) doğrudur."
+      },
+      {
+        "q": "Although the ancient aqueduct ---- nearly two millennia ago, several of its limestone arches ---- remarkably intact today.",
+        "options": [
+          "had built / are remaining",
+          "was built / remain",
+          "has been built / remained",
+          "is built / remained",
+          "built / have remained"
+        ],
+        "answer": 1,
+        "explanation": "'Nearly two millennia ago' kesin geçmiş (Simple Past Passive: was built), 'today' ise bugünkü durumu anlattığı için Simple Present (remain) gerektirir."
+      },
+      {
+        "q": "Lately, behavioral economists ---- greater attention to how default enrollment options shape household retirement savings.",
+        "options": [
+          "will pay",
+          "have been paying",
+          "had paid",
+          "were paying",
+          "paid"
+        ],
+        "answer": 1,
+        "explanation": "'Lately' (son zamanlarda) günümüze uzanan bir eğilimi gösterdiği için Present Perfect / Present Perfect Continuous (have been paying) doğrudur."
+      },
+      {
+        "q": "A typical adult human skeleton ---- 206 distinct bones, whereas newborn infants start life with nearly 270 softer cartilage-rich structures.",
+        "options": [
+          "has consisted of",
+          "consisted of",
+          "is consisting of",
+          "consists of",
+          "was consisting of"
+        ],
+        "answer": 3,
+        "explanation": "Genel anatomik gerçek olduğu ve 'consist of' durum fiili olup -ing almadığı için Simple Present (consists of) doğrudur."
+      },
+      {
+        "q": "Last year, severe heatwaves across southern Europe ---- agricultural yields by nearly fifteen percent compared with the ten-year average.",
+        "options": [
+          "lower",
+          "have lowered",
+          "lowered",
+          "had lowered",
+          "are lowering"
+        ],
+        "answer": 2,
+        "explanation": "Yalın 'Last year' (geçen yıl) kesin geçmiş zaman zarfıdır ve Present Perfect almaz; Simple Past (lowered) doğrudur."
+      },
+      {
+        "q": "By the time the space probe completes its final flyby of Jupiter in 2032, it ---- more than fifty terabytes of atmospheric telemetry back to Earth.",
+        "options": [
+          "has transmitted",
+          "had transmitted",
+          "is transmitting",
+          "will have transmitted",
+          "transmitted"
+        ],
+        "answer": 3,
+        "explanation": "'By the time + Simple Present (completes) ... in 2032' kalıbı ana cümlede Future Perfect (will have transmitted) ister."
+      },
+      {
+        "q": "In the early 1960s, plate tectonics ---- still a controversial hypothesis among conservative geologists who favored static continental models.",
+        "options": [
+          "will be",
+          "was",
+          "is",
+          "had been",
+          "has been"
+        ],
+        "answer": 1,
+        "explanation": "'In the early 1960s' geçmişte sabit bir dönemi anlattığı için Simple Past (was) doğrudur."
+      },
+      {
+        "q": "Ever since the invention of CRISPR gene editing, molecular biologists ---- unprecedented precision in modifying targeted DNA sequences.",
+        "options": [
+          "had achieved",
+          "were achieving",
+          "have achieved",
+          "achieve",
+          "achieved"
+        ],
+        "answer": 2,
+        "explanation": "'Ever since + geçmiş olay/isim' kalıbı ana cümlede Present Perfect (have achieved) gerektirir."
+      },
+      {
+        "q": "Once the coastal desalination plant ---- next autumn, it ---- fresh drinking water to more than half a million residents.",
+        "options": [
           "is completed / will supply",
-          "was completed / has supplied",
+          "will be completed / supplies",
+          "completes / will be supplied",
           "had been completed / supplied",
-          "completes / will be supplied"
+          "was completed / has supplied"
         ],
-        "answer": 1,
-        "explanation": "'Once' zaman bağlacı yan cümlede 'will' almaz; tesis kendi kendini tamamlamayacağı için edilgen Simple Present (is completed), ana cümlede ise gelecek zaman (will supply) kullanılır."
+        "answer": 0,
+        "explanation": "'Once' zaman bağlacı yan cümlede 'will' almaz; tesis tamamlanacağı için Simple Present Passive (is completed), ana cümlede ise Future (will supply) kullanılır."
       },
       {
-        "q": "Until the late nineteenth century, infectious diseases ---- primarily to miasma, or bad air, rather than microscopic pathogens.",
-        "options": [
-          "attribute",
-          "were attributed",
-          "have been attributed",
-          "had attributed",
-          "are attributed"
-        ],
-        "answer": 1,
-        "explanation": "'Until the late nineteenth century' geçmiş zaman bildirir ve boşluktan sonra nesne olmayıp 'to' edatı geldiği için edilgen Simple Past (were attributed) doğrudur."
-      },
-      {
-        "q": "Since marine biologists ---- hydrothermal vents in 1977, they ---- hundreds of previously unknown chemosynthetic species.",
+        "q": "Since oceanographers ---- deep-sea hydrothermal vents in 1977, they ---- hundreds of previously unknown chemosynthetic organisms.",
         "options": [
           "have discovered / identified",
           "discovered / have identified",
-          "had discovered / identify",
           "discover / will identify",
-          "were discovering / had identified"
+          "were discovering / had identified",
+          "had discovered / identify"
         ],
         "answer": 1,
-        "explanation": "'Since' kuralı gereği yan cümle Simple Past (discovered), ana cümle Present Perfect (have identified) olmalıdır."
+        "explanation": "'Since' kuralı: yan cümle Simple Past (discovered), ana cümle Present Perfect (have identified) olmalıdır."
       },
       {
-        "q": "By the time the rescue team ---- the remote mountain village, heavy snowfall ---- all access roads for nearly forty-eight hours.",
+        "q": "By the time the mountain rescue unit ---- the isolated hamlet, relentless blizzards ---- all access roads for nearly two days.",
         "options": [
-          "reached / had blocked",
+          "has reached / was blocking",
           "had reached / blocked",
-          "reaches / has blocked",
           "was reaching / blocks",
-          "has reached / was blocking"
+          "reached / had blocked",
+          "reaches / has blocked"
+        ],
+        "answer": 3,
+        "explanation": "'By the time + Simple Past (reached)' kalıbında ana cümle o andan önce gerçekleşen eylemi anlatmak için Past Perfect (had blocked) alır."
+      },
+      {
+        "q": "While restoration experts ---- the northern nave of the cathedral, they ---- a thirteenth-century fresco hidden behind plaster.",
+        "options": [
+          "examined / had uncovered",
+          "were examining / uncovered",
+          "had examined / have uncovered",
+          "have examined / uncover",
+          "examine / were uncovering"
+        ],
+        "answer": 1,
+        "explanation": "Geçmişte devam eden arka plan eylemi (were examining) sırasında aniden gerçekleşen eylem (uncovered) Past Continuous + Simple Past ile kurulur."
+      },
+      {
+        "q": "No sooner ---- the central bank ---- emergency liquidity measures than interbank lending rates began to normalize.",
+        "options": [
+          "did / introduce",
+          "has / introduced",
+          "was / introducing",
+          "would / introduce",
+          "had / introduced"
+        ],
+        "answer": 4,
+        "explanation": "'No sooner ... than' devrik kalıbı ilk eylemde Past Perfect devrik yapı (had + Özne + V3) gerektirir."
+      },
+      {
+        "q": "Hardly ---- the clinical trial ---- its second stage when researchers noticed an unexpected drop in inflammatory markers.",
+        "options": [
+          "has / entered",
+          "had / entered",
+          "was / entering",
+          "will / enter",
+          "did / entered"
+        ],
+        "answer": 1,
+        "explanation": "'Hardly ... when' devrik zaman kalıbı geçmişte art arda iki olayda 'Hardly had + Özne + V3 when + V2' formülünü izler."
+      },
+      {
+        "q": "As soon as the regulatory commission ---- the updated aviation safety guidelines, airlines ---- mandatory pilot retraining.",
+        "options": [
+          "had published / begin",
+          "is publishing / began",
+          "publishes / will begin",
+          "published / will begin",
+          "will publish / begin"
+        ],
+        "answer": 2,
+        "explanation": "'As soon as' yan cümlesinde 'will' kullanılmaz; Simple Present (publishes) + ana cümlede Future (will begin) zaman uyumu sağlar."
+      },
+      {
+        "q": "Until microscopic pathogens ---- in the late nineteenth century, surgeons routinely operated without sterilizing their instruments.",
+        "options": [
+          "identify",
+          "are identified",
+          "will be identified",
+          "were identified",
+          "have been identified"
+        ],
+        "answer": 3,
+        "explanation": "Ana cümle Simple Past (operated) olduğu için Past ekseninde uyumlu ve patojenler tespit edildiği için Simple Past Passive (were identified) doğrudur."
+      },
+      {
+        "q": "Before the printing press ---- across Europe in the mid-fifteenth century, scholarly manuscripts ---- exclusively by hand in monastic scriptoria.",
+        "options": [
+          "spreads / are copied",
+          "was spreading / have been copied",
+          "had spread / will be copied",
+          "has spread / copied",
+          "spread / were copied"
+        ],
+        "answer": 4,
+        "explanation": "15. yüzyıl ortasına ait geçmiş olayda 'spread' (yayıldı — V2) ve el yazmaları kopyalandığı için Simple Past Passive (were copied) doğrudur."
+      },
+      {
+        "q": "Whenever volcanic eruptions ---- large volumes of sulfur dioxide into the stratosphere, global surface temperatures temporarily ----.",
+        "options": [
+          "were injecting / drop",
+          "have injected / dropped",
+          "inject / drop",
+          "injected / drop",
+          "will inject / dropped"
+        ],
+        "answer": 2,
+        "explanation": "'Whenever' ile genel bir doğa kuralı anlatıldığı için her iki taraf da Simple Present (inject / drop) olur."
+      },
+      {
+        "q": "After the geological survey team ---- core samples from twelve boreholes, they ---- the mineral composition in a mobile laboratory.",
+        "options": [
+          "collected / have analyzed",
+          "collects / had analyzed",
+          "had collected / analyzed",
+          "will collect / analyzed",
+          "has collected / analyzed"
+        ],
+        "answer": 2,
+        "explanation": "'After' yan cümlesi önce yapılan işi Past Perfect (had collected), ana cümle sonraki geçmiş işi Simple Past (analyzed) ile anlatır."
+      },
+      {
+        "q": "The new battery recycling directive will not take full effect until member states ---- dedicated collection centers in every municipality.",
+        "options": [
+          "will establish",
+          "established",
+          "have established",
+          "would establish",
+          "had established"
+        ],
+        "answer": 2,
+        "explanation": "Ana cümle Future (will not take) olduğu için 'until' yan cümlesinde 'will' kullanılmaz; tamamlanmışlık vurgusuyla Present Perfect (have established) doğrudur."
+      },
+      {
+        "q": "Just as the astronomers ---- the telescope dome for the night, a rare bright fireball streaked across the northern horizon.",
+        "options": [
+          "had been closing",
+          "closed",
+          "were closing",
+          "will close",
+          "have closed"
+        ],
+        "answer": 2,
+        "explanation": "'Just as' (tam ... yapıyorken) geçmişte devam eden bir eylemin (were closing) başka bir ani olayla (streaked) kesildiğini gösterir."
+      },
+      {
+        "q": "By the time the peace negotiations ---- next Friday, mediators ---- with representatives from all fourteen participating states.",
+        "options": [
+          "have concluded / had met",
+          "will conclude / will have met",
+          "conclude / will have met",
+          "concluded / met",
+          "conclude / met"
+        ],
+        "answer": 2,
+        "explanation": "'By the time + Simple Present (conclude)' gelecek zaman referanslıdır ('next Friday') ve ana cümlede Future Perfect (will have met) ister."
+      },
+      {
+        "q": "While the urban population of East Asia ---- dramatically over the past forty years, rural birth rates ---- sharply.",
+        "options": [
+          "had expanded / fell",
+          "expands / will fall",
+          "expanded / fell",
+          "was expanding / have fallen",
+          "has expanded / have fallen"
+        ],
+        "answer": 4,
+        "explanation": "'Over the past forty years' günümüze kadar süren iki paralel eğilimi anlattığı için her iki tarafta Present Perfect (has expanded / have fallen) uyumludur."
+      },
+      {
+        "q": "Not until independent auditors ---- the quarterly ledgers ---- the full scale of the accounting discrepancy become public.",
+        "options": [
+          "were reviewing / has",
+          "review / had",
+          "reviewed / did",
+          "had reviewed / does",
+          "have reviewed / did"
+        ],
+        "answer": 2,
+        "explanation": "'Not until + geçmiş cümle (reviewed)' cümle başına geldiğinde ana cümle geçmiş zaman devrik yapı ('did + Özne + V1 (become)') alır."
+      },
+      {
+        "q": "As long as global demand for lithium ---- rapidly, mining consortia ---- deeper brine deposits across South America.",
+        "options": [
+          "will grow / explore",
+          "had grown / are exploring",
+          "grew / will explore",
+          "has grown / explored",
+          "grows / will continue to explore"
+        ],
+        "answer": 4,
+        "explanation": "'As long as' yan cümlesi Simple Present (grows) alırken ana cümle Future (will continue to explore) ile Present/Future zaman uyumunu sağlar."
+      },
+      {
+        "q": "When the ancient port city of Ephesus gradually ---- with river silt, its maritime commerce ---- to rival Aegean harbors.",
+        "options": [
+          "silted up / shifted",
+          "silts up / had shifted",
+          "has silted up / shifted",
+          "was silting up / shifts",
+          "will silt up / shifted"
         ],
         "answer": 0,
-        "explanation": "'By the time + V2 (reached)' kalıbında ana cümle o andan önce gerçekleşen eylemi anlatmak için Past Perfect (had blocked) alır."
+        "explanation": "Tarihsel bir süreç ve sonucu anlatıldığı için iki taraf da Simple Past (silted up / shifted) ile zaman uyumu içindedir."
       },
       {
-        "q": "In modern pharmacology, candidate molecules ---- through rigorous multi-phase clinical trials before regulatory approval ----.",
+        "q": "The moment the automated sensors ---- abnormal vibration along the suspension bridge, traffic barriers ---- immediately.",
         "options": [
-          "tested / grants",
+          "had detected / close",
+          "detect / will close",
+          "detected / have closed",
+          "are detecting / closed",
+          "will detect / close"
+        ],
+        "answer": 1,
+        "explanation": "'The moment' (= as soon as) zaman bağlacı içinde 'will' kullanılmaz; Simple Present (detect) + Future (will close) doğrudur."
+      },
+      {
+        "q": "Years after the volcano ---- dormant, geothermal engineers ---- its subterranean heat reservoirs to generate clean electricity.",
+        "options": [
+          "fell / have tapped",
+          "had fallen / tapped",
+          "was falling / had tapped",
+          "has fallen / tapped",
+          "falls / will tap"
+        ],
+        "answer": 1,
+        "explanation": "Yanardağın uykuya geçmesi (had fallen) mühendislerin enerji üretmesinden (tapped) yıllar önce gerçekleştiği için Past Perfect + Simple Past uygundur."
+      },
+      {
+        "q": "In modern pharmacology, every candidate compound ---- through three sequential phases of clinical trials before market authorization ----.",
+        "options": [
+          "was testing / has been granted",
           "must be tested / is granted",
-          "have tested / was granted",
-          "were testing / has been granted",
-          "will test / granted"
+          "will test / granted",
+          "tests / grants",
+          "has tested / was granted"
         ],
         "answer": 1,
-        "explanation": "Genel bilimsel süreç anlatıldığı için Present yapı ve her iki tarafta da nesne olmadığı için edilgen çatı (must be tested / is granted) gereklidir."
+        "explanation": "Genel bilimsel süreç anlatılır ve her iki boşluktan sonra nesne olmadığı için edilgen çatı (must be tested / is granted) gereklidir."
       },
       {
-        "q": "Before the printing press ---- in Europe in the mid-fifteenth century, scholarly treatises ---- laboriously by hand.",
+        "q": "Several catastrophic landslides ---- along the steep coastal highway shortly after torrential monsoon rains saturated the hillside.",
         "options": [
-          "invented / copied",
-          "was invented / were copied",
-          "has been invented / had copied",
-          "is invented / are copied",
-          "had invented / were being copied"
+          "are occurred",
+          "occurred",
+          "were occurred",
+          "were being occurred",
+          "have been occurred"
         ],
         "answer": 1,
-        "explanation": "15. yüzyıl ortasına ait geçmiş bir süreç anlatılır; hem matbaa hem de eserler edilgen (was invented / were copied) yapıdadır."
+        "explanation": "'Occur' (meydana gelmek) geçişsiz bir fiildir ve ASLA edilgen (was/were occurred) yapılamaz! Geçmiş zaman aktif 'occurred' doğrudur."
       },
       {
-        "q": "Astronomers estimate that by 2040, orbital space debris ---- to such a density that routine satellite launches ---- increasingly hazardous.",
+        "q": "The bronze astronomical device recovered from the Antikythera shipwreck is widely believed ---- in the second century BCE.",
         "options": [
-          "accumulated / became",
-          "will have accumulated / will become",
-          "has accumulated / become",
-          "had accumulated / would become",
-          "accumulates / became"
+          "to have been constructed",
+          "having constructed",
+          "to construct",
+          "to be constructing",
+          "constructing"
         ],
-        "answer": 1,
-        "explanation": "'By 2040' (gelecekte belli bir tarihe kadar) Future Perfect (will have accumulated) ve devamında Future (will become) ister."
+        "answer": 0,
+        "explanation": "Reporting Passive ('is believed' = şimdi) + 'in the second century BCE' (geçmiş) + cihaz inşa edilen (pasif) olduğu için 'to have been constructed' doğrudur."
       },
       {
-        "q": "While archaeologists ---- the northern courtyard of the palace, they ---- an intact bronze archive sealed beneath the floor.",
+        "q": "During the diplomatic crisis, junior embassy staff were made ---- confidential archives into digital backups before evacuation.",
         "options": [
-          "excavated / had uncovered",
-          "were excavating / uncovered",
-          "have excavated / uncover",
-          "excavate / were uncovering",
-          "had excavated / have uncovered"
+          "converted",
+          "to be converted",
+          "converting",
+          "to convert",
+          "convert"
         ],
-        "answer": 1,
-        "explanation": "Geçmişte devam eden bir eylem (were excavating) sırasında aniden gerçekleşen başka bir geçmiş eylem (uncovered) Past Continuous + Simple Past ile verilir."
+        "answer": 3,
+        "explanation": "Aktifte 'make sb V1' olan yapı, edilgende mutlaka 'to' alır: 'be made to V1' (were made to convert)."
       },
       {
-        "q": "Photosynthesis ---- the fundamental biochemical process through which solar radiation ---- into chemical energy by green plants.",
+        "q": "Because the medieval frescoes had suffered moisture damage, the museum director had the entire ceiling ---- by specialists from Florence.",
         "options": [
-          "was / converted",
-          "is / is converted",
-          "has been / converts",
-          "will be / was converted",
-          "is / has converted"
+          "restored",
+          "restoring",
+          "been restored",
+          "to restore",
+          "restore"
         ],
-        "answer": 1,
-        "explanation": "Bilimsel tanım ve doğa yasası olduğu için Simple Present gerekir; güneş ışığı dönüştürüldüğü için ikinci kısım edilgen (is converted) olur."
+        "answer": 0,
+        "explanation": "Causative (ettirgen) kalıp: 'have + nesne (the entire ceiling) + V3 (restored)' = tavanı uzmanlara restore ettirdi."
       },
       {
-        "q": "The newly drafted cybersecurity regulations ---- strictly by all financial institutions as soon as the transition period ----.",
+        "q": "The endangered wetland habitat ---- by an expanding highway network unless stricter zoning laws are enacted immediately.",
         "options": [
-          "enforced / will end",
-          "must be enforced / ends",
-          "have enforced / ended",
-          "were enforced / has ended",
-          "will enforce / ends"
+          "threatens",
+          "will be threatened",
+          "has threatened",
+          "was threatened",
+          "will threaten"
         ],
         "answer": 1,
-        "explanation": "'As soon as' yan cümlesinde Simple Present (ends) kullanılır; yönetmelikler uygulanacağı için ana cümle edilgen kip (must be enforced) ister."
+        "explanation": "'By an expanding highway network' fail edatıdır ve 'unless + Simple Present (are enacted)' Type 1 koşuludur; bu yüzden Future Passive (will be threatened) doğrudur."
       },
       {
-        "q": "Although the ancient canal system ---- nearly two millennia ago, portions of its stone aqueducts ---- remarkably intact today.",
+        "q": "The newly isolated enzyme ---- three distinct polypeptide chains that fold together inside the cell membrane.",
         "options": [
-          "has been built / remained",
-          "was built / remain",
-          "built / have remained",
-          "had built / are remaining",
-          "is built / remained"
+          "consists of",
+          "is consisted of",
+          "has been consisted of",
+          "was consisted of",
+          "is being consisted of"
         ],
-        "answer": 1,
-        "explanation": "'Two millennia ago' kesin geçmiş olduğu için Simple Past Passive (was built); 'today' ise günümüzü anlattığı için Simple Present (remain) gerektirir."
+        "answer": 0,
+        "explanation": "'Consist of' (-den oluşmak) geçişsiz ve durum bildiren bir fiildir; ASLA edilgen veya -ing yapılamaz. Doğru cevap 'consists of' olur."
       },
       {
-        "q": "Recently, neuroscientists ---- that chronic sleep deprivation ---- synaptic plasticity in the prefrontal cortex.",
+        "q": "Throughout the twentieth century, several pioneering women scientists ---- Nobel Prizes despite facing systemic institutional barriers.",
         "options": [
-          "demonstrated / had impaired",
-          "have demonstrated / impairs",
-          "demonstrate / impaired",
-          "had demonstrated / will impair",
-          "were demonstrating / has impaired"
+          "had been awarding",
+          "were awarded",
+          "awarded",
+          "are awarding",
+          "have awarded"
         ],
         "answer": 1,
-        "explanation": "'Recently' Present Perfect (have demonstrated), bilimsel bulgunun kendisi ise genel gerçek olduğu için Simple Present (impairs) alır."
+        "explanation": "Çift nesneli 'award' fiili edilgen kullanıldığında devamında ikinci nesne (Nobel Prizes) kalabilir: 'were awarded Nobel Prizes' (ödüllendirildiler)."
       },
       {
-        "q": "No sooner ---- the central bank ---- interest rates than foreign capital inflows began to stabilize the domestic currency.",
+        "q": "Sensitive biometric data stored on municipal servers must be encrypted to avoid ---- by unauthorized external actors.",
         "options": [
-          "did / raise",
-          "had / raised",
-          "has / raised",
-          "was / raising",
-          "would / raise"
+          "having intercepted",
+          "intercepting",
+          "intercepted",
+          "to intercept",
+          "being intercepted"
+        ],
+        "answer": 4,
+        "explanation": "'Avoid' fiili gerund (-ing) alır ve biyometrik veriler ele geçirilen (pasif) tarafta olduğu için Passive Gerund 'being intercepted' doğrudur."
+      },
+      {
+        "q": "No traces of the lost expedition ---- since the research vessel vanished near the Arctic archipelago in 1848.",
+        "options": [
+          "discovered",
+          "had been discovered",
+          "have been discovered",
+          "were discovered",
+          "are discovered"
+        ],
+        "answer": 2,
+        "explanation": "'Since ... in 1848' Present Perfect ister; izler keşfedilen (pasif) tarafta olduğu için 'have been discovered' doğrudur."
+      },
+      {
+        "q": "At the moment, three experimental tidal turbines ---- along the Scottish seabed to evaluate their resistance to winter swells.",
+        "options": [
+          "are being installed",
+          "are installing",
+          "were being installed",
+          "install",
+          "have installed"
+        ],
+        "answer": 0,
+        "explanation": "'At the moment' Present Continuous gerektirir; türbinler kurulduğu (pasif) için Present Continuous Passive (are being installed) doğrudur."
+      },
+      {
+        "q": "Unexpected macroeconomic shocks often ---- sudden shifts in consumer confidence across both emerging and developed markets.",
+        "options": [
+          "are resulting from",
+          "have been resulted in",
+          "result in",
+          "are resulted in",
+          "were resulted in"
+        ],
+        "answer": 2,
+        "explanation": "'Result in' (yol açmak) geçişsiz phrasal verb olduğu için edilgen yapılamaz; genel gerçek olarak aktif 'result in' doğrudur."
+      },
+      {
+        "q": "The historic treaty ---- by twenty-seven member states by the time the ratification window closed last December.",
+        "options": [
+          "had been signed",
+          "will have been signed",
+          "signed",
+          "has been signed",
+          "was signing"
+        ],
+        "answer": 0,
+        "explanation": "'By the time + V2 (closed)' Past Perfect gerektirir ve 'by twenty-seven member states' edilgen ipucudur: 'had been signed'."
+      },
+      {
+        "q": "Early agricultural societies in Mesopotamia are thought ---- complex irrigation canals long before written legal codes emerged.",
+        "options": [
+          "to be engineered",
+          "to have engineered",
+          "having been engineered",
+          "to engineer",
+          "engineering"
         ],
         "answer": 1,
-        "explanation": "'No sooner ... than' devrik kalıbı geçmişte art arda iki olayı anlatırken ilk eylemde Past Perfect devrik yapı (had + Özne + V3) kullanır."
+        "explanation": "'Are thought' (şimdi) + geçmişteki aktif eylem (nesne: complex irrigation canals) olduğu için Perfect Active Infinitive 'to have engineered' doğrudur."
+      },
+      {
+        "q": "Patients participating in double-blind clinical studies are not supposed to know whether they ---- the active drug or a placebo.",
+        "options": [
+          "administered",
+          "are administering",
+          "are being administered",
+          "have administered",
+          "will administer"
+        ],
+        "answer": 2,
+        "explanation": "Hastalara ilaç uygulandığı (pasif, çift nesneli fiil) ve devam eden deney süreci anlatıldığı için 'are being administered' doğrudur."
+      },
+      {
+        "q": "Before launching the commercial satellite, engineers got the solar arrays ---- under extreme vacuum and thermal cycling conditions.",
+        "options": [
+          "testing",
+          "be tested",
+          "to test",
+          "test",
+          "tested"
+        ],
+        "answer": 4,
+        "explanation": "Causative 'get + nesne (the solar arrays) + V3 (tested)' = güneş panellerini test ettirdiler."
+      },
+      {
+        "q": "More than forty indigenous languages ---- completely over the past century as global urbanization accelerated.",
+        "options": [
+          "had been disappeared",
+          "have disappeared",
+          "are disappeared",
+          "have been disappeared",
+          "were disappeared"
+        ],
+        "answer": 1,
+        "explanation": "'Disappear' geçişsiz fiildir, ASLA edilgen olmaz! 'Over the past century' Present Perfect aktif 'have disappeared' gerektirir."
+      },
+      {
+        "q": "By the end of the decade, nearly all regional rail lines in the country ---- with high-speed digital signaling systems.",
+        "options": [
+          "will have been equipped",
+          "had been equipped",
+          "will equip",
+          "are equipping",
+          "have been equipped"
+        ],
+        "answer": 0,
+        "explanation": "'By the end of the decade' Future Perfect ister; demiryolu hatları donatılacağı (pasif, 'with' edatı) için 'will have been equipped' doğrudur."
+      },
+      {
+        "q": "The newly discovered manuscript appears ---- during a period of intense intellectual exchange between Baghdad and Cordoba.",
+        "options": [
+          "composed",
+          "to compose",
+          "to have been composed",
+          "composing",
+          "to be composing"
+        ],
+        "answer": 2,
+        "explanation": "'Appears' (şimdi) + el yazmasının geçmişte yazılmış olması (pasif) zaman farkı içerdiğinden 'to have been composed' doğrudur."
+      },
+      {
+        "q": "During the medieval guild era, apprentices were not allowed ---- an independent workshop until they produced a verified masterpiece.",
+        "options": [
+          "to be opened",
+          "opened",
+          "opening",
+          "open",
+          "to open"
+        ],
+        "answer": 4,
+        "explanation": "'Be allowed + to V1' edilgen izin kalıbı ve devamında nesne (an independent workshop) olduğu için aktif infinitive 'to open' doğrudur."
+      },
+      {
+        "q": "While the damaged railway bridge ----, freight shipments were rerouted through coastal ferry terminals.",
+        "options": [
+          "had repaired",
+          "was repairing",
+          "repaired",
+          "has been repaired",
+          "was being repaired"
+        ],
+        "answer": 4,
+        "explanation": "Geçmişte eş zamanlı devam eden edilgen eylem ('köprü onarılıyorken') Past Continuous Passive (was being repaired) ile kurulur."
+      },
+      {
+        "q": "The striking ceramic vessels excavated in Crete clearly ---- to a wealthy maritime elite that traded with pharaonic Egypt.",
+        "options": [
+          "were belonged",
+          "are belonged",
+          "were being belonged",
+          "belonged",
+          "have been belonged"
+        ],
+        "answer": 3,
+        "explanation": "'Belong to' (ait olmak) geçişsiz durum fiilidir ve kesinlikle edilgen yapılamaz; Simple Past aktif 'belonged' doğrudur."
+      },
+      {
+        "q": "To prevent conflicts of interest, all peer reviewers are required ---- any financial ties to pharmaceutical sponsors.",
+        "options": [
+          "disclosing",
+          "having disclosed",
+          "disclosed",
+          "to be disclosed",
+          "to disclose"
+        ],
+        "answer": 4,
+        "explanation": "'Be required + to V1' kalıbı ve boşluktan sonra nesne (any financial ties) olduğu için aktif 'to disclose' doğrudur."
+      },
+      {
+        "q": "Despite repeated warnings from seismologists, three high-rise residential towers ---- directly atop an active alluvial fault line in the 1990s.",
+        "options": [
+          "were erected",
+          "had erected",
+          "erected",
+          "have been erected",
+          "are erected"
+        ],
+        "answer": 0,
+        "explanation": "'In the 1990s' Simple Past gerektirir ve kuleler inşa edildiği için Simple Past Passive (were erected) doğrudur."
+      },
+      {
+        "q": "Many rare bird species ---- severe habitat fragmentation as lowland marshes are drained for intensive monoculture farming.",
+        "options": [
+          "have been suffered from",
+          "are being suffered from",
+          "were suffered from",
+          "suffer from",
+          "are suffered from"
+        ],
+        "answer": 3,
+        "explanation": "'Suffer from' (-den muzdarip olmak) geçişsizdir, edilgen kullanılmaz; genel durum için Simple Present aktif 'suffer from' doğrudur."
+      },
+      {
+        "q": "Laboratory personnel ---- remove biological samples from the containment facility without written authorization; any breach leads to immediate suspension.",
+        "options": [
+          "needn't",
+          "wouldn't",
+          "mustn't",
+          "might not",
+          "don't have to"
+        ],
+        "answer": 2,
+        "explanation": "Kesin yasak ('any breach leads to immediate suspension') bildirildiği için 'mustn't' (yasaktır / çıkarmamalıdır) doğrudur."
+      },
+      {
+        "q": "Visiting scholars ---- bring physical copies of their identity documents because the university portal verifies digital passports automatically.",
+        "options": [
+          "had better not",
+          "can't",
+          "mustn't",
+          "shouldn't",
+          "don't have to"
+        ],
+        "answer": 4,
+        "explanation": "Yasak değil, gerek yokluk ('otomatik doğrulandığı için getirmek zorunda değiller') söz konusu olduğundan 'don't have to' doğrudur."
+      },
+      {
+        "q": "Because the alpine highway was buried under an avalanche overnight, supply trucks ---- take a lengthy coastal detour to reach the valley.",
+        "options": [
+          "had to",
+          "have to",
+          "should",
+          "need to",
+          "must"
+        ],
+        "answer": 0,
+        "explanation": "Geçmişte yaşanan zorunluluk ('was buried') anlatılırken 'must' kullanılmaz; geçmiş zorunluluk 'had to' doğrudur."
+      },
+      {
+        "q": "Despite dense volcanic ash and failing cockpit instruments, the veteran pilot ---- land the passenger jet safely on the emergency runway.",
+        "options": [
+          "was able to",
+          "should",
+          "must",
+          "can",
+          "may"
+        ],
+        "answer": 0,
+        "explanation": "Geçmişte tek seferlik zor bir işi başarmayı anlatırken olumlu cümlede 'was able to' (= managed to) kullanılır."
+      },
+      {
+        "q": "Municipal water authorities ---- repair the aging distribution pipes soon; otherwise, summer droughts will trigger severe rationing.",
+        "options": [
+          "used to",
+          "would rather",
+          "couldn't",
+          "needn't",
+          "had better"
+        ],
+        "answer": 4,
+        "explanation": "'Otherwise' (aksi takdirde olumsuz sonuç doğacak) uyarısı güçlü tavsiye/uyarı kipi olan 'had better' (+ V1) gerektirir."
+      },
+      {
+        "q": "The observatory's server lights are blinking rapidly at 3 a.m.; the astrophysics team ---- live data from the newly launched probe.",
+        "options": [
+          "had to process",
+          "can't process",
+          "needn't process",
+          "used to process",
+          "must be processing"
+        ],
+        "answer": 4,
+        "explanation": "Şu anki güçlü kanıta ('are blinking rapidly') dayalı şimdiki zaman çıkarımı: 'must be processing' (işliyor olmalılar)."
+      },
+      {
+        "q": "That fossilized skull ---- belong to a modern mammal; its jawbone exhibits distinct reptilian features typical of the Permian period.",
+        "options": [
+          "should",
+          "must",
+          "can't",
+          "may",
+          "needn't"
+        ],
+        "answer": 2,
+        "explanation": "Sürüngen özellikler taşıması nedeniyle modern bir memeliye ait olması imkânsızdır; güçlü olumsuz şimdiki çıkarım 'can't' doğrudur."
+      },
+      {
+        "q": "Before the construction of the high dam in 1968, this arid canyon ---- a lush seasonal floodplain teeming with migratory waterfowl.",
+        "options": [
+          "is used to being",
+          "had better be",
+          "must be",
+          "would be",
+          "used to be"
+        ],
+        "answer": 4,
+        "explanation": "'Be' durum fiilidir; geçmiş alışkanlık/durum anlatırken 'would' durum fiilleriyle KULLANILMAZ, 'used to be' doğrudur."
+      },
+      {
+        "q": "Polar researchers spend months in isolation, so they gradually ---- working in extreme cold and prolonged winter darkness.",
+        "options": [
+          "would rather",
+          "used to",
+          "get used to",
+          "are used to work",
+          "had better"
+        ],
+        "answer": 2,
+        "explanation": "Boşluktan sonra 'working' (Ving) geldiği için 'alışmak' anlamındaki 'get used to + Ving' doğrudur."
+      },
+      {
+        "q": "High-precision atomic clocks ---- synchronize global satellite navigation networks down to the nanosecond.",
+        "options": [
+          "had better",
+          "get used to",
+          "used to",
+          "would rather",
+          "are used to"
+        ],
+        "answer": 4,
+        "explanation": "Atom saatlerinin bir amaç için KULLANILDIĞINI anlatan edilgen yapı: 'are used to + V1 (synchronize)'."
+      },
+      {
+        "q": "According to the bilateral trade accord signed yesterday, both governments ---- eliminate agricultural tariffs over the next five years.",
+        "options": [
+          "needn't",
+          "are to",
+          "used to",
+          "had better not",
+          "can't"
+        ],
+        "answer": 1,
+        "explanation": "Resmî anlaşma, program veya direktif gereği yapılacak eylemleri anlatan yapı 'be to + V1' (are to eliminate) doğrudur."
+      },
+      {
+        "q": "The editorial board would rather the contributors ---- raw statistical tables in an online appendix rather than cluttering the main manuscript.",
+        "options": [
+          "including",
+          "will include",
+          "have included",
+          "included",
+          "include"
+        ],
+        "answer": 3,
+        "explanation": "'Would rather + 2. Özne (the contributors)' kalıbında şimdiki/gelecek beklenti için fiil Simple Past (included) formunda çekimlenir."
+      },
+      {
+        "q": "Most urban commuters would rather ---- a reliable underground metro than sit in congested highway traffic for two hours.",
+        "options": [
+          "to take",
+          "taken",
+          "taking",
+          "took",
+          "take"
+        ],
+        "answer": 4,
+        "explanation": "Tek öznede 'would rather + V1 (take) ... than + V1 (sit)' yalın fiil gerektirir."
+      },
+      {
+        "q": "Although the experimental battery shows high energy density in the lab, its cobalt-free cathode ---- degrade faster in sub-zero climates.",
+        "options": [
+          "needn't",
+          "had to",
+          "mustn't",
+          "may",
+          "used to"
+        ],
+        "answer": 3,
+        "explanation": "Bilimsel temkinli olasılık ('bozulabilir') anlatan 'may + V1' doğrudur."
+      },
+      {
+        "q": "All incoming diplomatic cables ---- be logged and encrypted immediately upon arrival according to ministry regulations.",
+        "options": [
+          "used to",
+          "had better not",
+          "are able",
+          "are supposed to",
+          "would rather"
+        ],
+        "answer": 3,
+        "explanation": "Kurallar/yönetmelik gereği beklenen zorunluluk 'are supposed to' (yapması beklenir/gerekir) ile ifade edilir."
+      },
+      {
+        "q": "During childhood summers in the highlands, my grandfather ---- wake at dawn to inspect the terraced olive groves before the heat set in.",
+        "options": [
+          "needn't",
+          "would",
+          "must",
+          "may",
+          "is used to"
+        ],
+        "answer": 1,
+        "explanation": "'Wake' bir eylem fiilidir; geçmişte tekrarlanan alışkanlıkları anlatmak için 'would + V1' doğru kullanılır."
+      },
+      {
+        "q": "You ---- worry about booking a separate shuttle; the conference organizers provide complimentary transport from the airport every thirty minutes.",
+        "options": [
+          "can't",
+          "needn't",
+          "couldn't",
+          "had better",
+          "mustn't"
+        ],
+        "answer": 1,
+        "explanation": "Gerek yokluk ('endişelenmenize gerek yok') bildiren modal 'needn't + V1' doğrudur."
+      },
+      {
+        "q": "In order to maintain sterile conditions, surgical teams ---- wash and disinfect their hands thoroughly prior to entering the operating theater.",
+        "options": [
+          "used to",
+          "couldn't",
+          "might not",
+          "needn't",
+          "have to"
+        ],
+        "answer": 4,
+        "explanation": "Protokol gereği zorunluluk bildiren 'have to' doğrudur."
+      },
+      {
+        "q": "Given the sharp decline in global pollinator diversity, governments ---- subsidize pesticide-free farming corridors before staple crop yields drop.",
+        "options": [
+          "mustn't",
+          "needn't",
+          "used to",
+          "can't",
+          "ought to"
+        ],
+        "answer": 4,
+        "explanation": "Güçlü politika tavsiyesi/gerekliliği ('desteklemelidir') anlatan 'ought to' (= should) doğrudur."
+      },
+      {
+        "q": "Early astronomers ---- observe the moons of Jupiter until Galileo Galilei improved the refracting telescope in 1609.",
+        "options": [
+          "couldn't",
+          "shouldn't",
+          "can't",
+          "mustn't",
+          "needn't"
+        ],
+        "answer": 0,
+        "explanation": "1609 yılına kadar geçmişteki yeteneksizlik/imkânsızlık ('gözlemleyemediler') 'couldn't' ile verilir."
+      },
+      {
+        "q": "The audit committee prefers ---- quarterly fiscal forecasts internally rather than outsourcing them to external consultancies.",
+        "options": [
+          "prepared",
+          "being prepared",
+          "preparing",
+          "prepare",
+          "to have prepared"
+        ],
+        "answer": 2,
+        "explanation": "'Prefer + Ving ... rather than + Ving' paralelliğinde boşluk 'preparing' (outsourcing ile paralel) olmalıdır."
+      },
+      {
+        "q": "Even under strict quarantine protocols, airborne respiratory viruses ---- still spread rapidly inside poorly ventilated indoor spaces.",
+        "options": [
+          "needn't",
+          "used to",
+          "had to",
+          "can",
+          "mustn't"
+        ],
+        "answer": 3,
+        "explanation": "Bilimsel genel olasılık/kapasite ('yayılabilir') anlatan 'can' doğrudur."
+      },
+      {
+        "q": "Economists warn that investors ---- not underestimate geopolitical supply shocks when pricing long-term energy contracts.",
+        "options": [
+          "had better",
+          "have to",
+          "ought",
+          "used to",
+          "are able to"
+        ],
+        "answer": 0,
+        "explanation": "Boşluktan hemen sonra 'not + V1' geldiği için olumsuz uyarı kalıbı 'had better not + V1' (had better) tek doğru yapıdır."
+      },
+      {
+        "q": "If the municipal council approves the grant next week, local librarians ---- digitize over ten thousand fragile Ottoman manuscripts.",
+        "options": [
+          "used to",
+          "were able to",
+          "must have",
+          "will be able to",
+          "had to"
+        ],
+        "answer": 3,
+        "explanation": "Type 1 koşul ('approves ... next week') geleceğe yönelik yetenek/imkân istediği için 'will be able to' (future of can) doğrudur."
+      },
+      {
+        "q": "Because the mountain pass is closed to heavy vehicles in winter, freight operators ---- route timber shipments through the southern tunnel.",
+        "options": [
+          "needn't",
+          "would rather",
+          "used to",
+          "mustn't",
+          "are obliged to"
+        ],
+        "answer": 4,
+        "explanation": "Mevcut zorunluluk ('yönlendirmek zorundalar') 'are obliged to' (= have to) ile doğru ifade edilir."
+      },
+      {
+        "q": "Since the Kyoto Protocol ---- into force in 2005, national energy agencies ---- increasingly stringent reporting standards for industrial emissions.",
+        "options": [
+          "entered / have adopted",
+          "had entered / adopt",
+          "has entered / adopted",
+          "enters / will adopt",
+          "was entering / had adopted"
+        ],
+        "answer": 0,
+        "explanation": "'Since' kuralı gereği yan cümle Simple Past (entered — 2005), ana cümle Present Perfect (have adopted) olmalıdır."
+      },
+      {
+        "q": "By the time commercial antibiotics ---- widely available in the late 1940s, minor bacterial infections ---- millions of lives worldwide.",
+        "options": [
+          "had become / claimed",
+          "were becoming / have claimed",
+          "have become / claimed",
+          "become / will have claimed",
+          "became / had claimed"
+        ],
+        "answer": 4,
+        "explanation": "'By the time + V2 (became)' kalıbında ondan önce gerçekleşen olay Past Perfect (had claimed) ile ifade edilir."
+      },
+      {
+        "q": "Recent neuroimaging scans ---- that bilingual children who ---- two languages from infancy develop enhanced executive attention.",
+        "options": [
+          "have revealed / acquire",
+          "had revealed / acquired",
+          "reveal / will acquire",
+          "revealed / had acquired",
+          "were revealing / have acquired"
+        ],
+        "answer": 0,
+        "explanation": "'Recent' Present Perfect (have revealed), bilimsel bulgunun kendisi ise genel gerçek olduğu için Simple Present (acquire) alır."
+      },
+      {
+        "q": "Unless groundwater extraction ---- strictly regulated over the coming decade, several major agricultural aquifers ---- irreversible depletion.",
+        "options": [
+          "has been / faced",
+          "is / will face",
+          "had been / will face",
+          "will be / face",
+          "was / would face"
+        ],
+        "answer": 1,
+        "explanation": "'Unless' koşul yan cümlesinde 'will' kullanılmaz ve yeraltı suyu çekimi düzenleneceği için Simple Present Passive (is), ana cümlede ise Future (will face) gelir."
+      },
+      {
+        "q": "Before the Suez Canal ---- in 1869, merchant ships sailing from London to Bombay ---- navigate all the way around the Cape of Good Hope.",
+        "options": [
+          "opens / will have to",
+          "opened / had to",
+          "has opened / must",
+          "was opening / have to",
+          "had opened / had to"
+        ],
+        "answer": 1,
+        "explanation": "1869 öncesi geçmiş zorunluluk: 'Before + Simple Past (opened)', ana cümlede geçmiş zorunluluk kipi 'had to' doğrudur."
+      },
+      {
+        "q": "The sunken bronze statues ---- in near-freezing mud for two thousand years, which explains why their intricate inscriptions ---- legible today.",
+        "options": [
+          "lie / will remain",
+          "lay / remain",
+          "have lain / remained",
+          "had been lying / remained",
+          "were lying / have remained"
+        ],
+        "answer": 1,
+        "explanation": "İki bin yıl boyunca çamurda kalma (artık çıkarılmış, geçmiş: lay — lie fiilinin V2'si) ve 'today' (bugün hâlâ okunaklı: remain) tam zaman uyumu sağlar."
+      },
+      {
+        "q": "Once the automated genome sequencer ---- analyzing the tissue biopsy, oncologists ---- to tailor a targeted immunotherapy regimen.",
+        "options": [
+          "will finish / are able",
+          "had finished / will be able",
+          "finished / have been able",
+          "is finishing / were able",
+          "finishes / will be able"
+        ],
+        "answer": 4,
+        "explanation": "'Once' zaman bağlacı Simple Present (finishes) alır; ana cümlede gelecek yetenek/imkân 'will be able' (to tailor) doğrudur."
+      },
+      {
+        "q": "Historically, smallpox ---- one of the deadliest human plagues until a coordinated global vaccination campaign finally ---- it in 1980.",
+        "options": [
+          "was / eradicated",
+          "would be / had eradicated",
+          "had been / was eradicating",
+          "is / has eradicated",
+          "has been / eradicated"
+        ],
+        "answer": 0,
+        "explanation": "1980'de tamamen bitmiş tarihsel süreç: iki geçmiş durum Simple Past (was / eradicated) ile doğru verilir."
+      },
+      {
+        "q": "While artificial intelligence models ---- routine radiological scans rapidly, final diagnostic decisions ---- always be verified by licensed physicians.",
+        "options": [
+          "can screen / must",
+          "must screen / needn't",
+          "had to screen / can't",
+          "used to screen / should",
+          "might screen / mustn't"
+        ],
+        "answer": 0,
+        "explanation": "Yapay zekânın yapabilirliği ('can screen') ile hekim doğrulaması zorunluluğu ('must ... be verified') anlam ve dilbilgisi olarak tam örtüşür."
+      },
+      {
+        "q": "By 2035, urban planners expect that autonomous electric shuttles ---- conventional diesel buses on most inner-city routes, though human supervisors ---- still oversee emergency operations.",
+        "options": [
+          "had replaced / must",
+          "have replaced / would",
+          "replace / will have",
+          "will have replaced / will",
+          "replaced / had to"
+        ],
+        "answer": 3,
+        "explanation": "'By 2035' Future Perfect (will have replaced), devamındaki paralel gelecek yargısı ise Future (will) gerektirir."
       }
     ]
   },
@@ -226,217 +1406,1397 @@
     "badge": "Modal · Kritik",
     "lecture": [
       {
-        "heading": "Geçmişe Yönelik Güçlü Çıkarımlar (Deduction)",
-        "content": "Geçmişte gerçekleşmiş bir olay hakkında eldeki kanıtlara (evidence, fossils, clues, records) bakarak çıkarım yaparken 'Modal + have + V3' kullanılır. 'must have V3' (%95 güçlü olumlu çıkarım: yapmış olmalı), 'can't / couldn't have V3' (%95 güçlü olumsuz çıkarım: yapmış olamaz) anlamı verir.",
+        "heading": "Perfect Modals Mantığı: Şimdiki Modals vs. Geçmiş Modals (Modal + Have V3)",
+        "content": "İngilizcede 'Modal + V1' yapıları şimdiki veya gelecek zamana gönderme yaparken, geçmişte gerçekleşmiş bir olay hakkında çıkarım, olasılık, pişmanlık, eleştiri veya gerçekleşmemiş imkân bildirmek için 'Modal + have + V3' (Perfect Modal) yapısı kullanılır. YDS ve YÖKDİL sınavlarında cümlede geçmişe ait bir zaman zarfı (in antiquity, yesterday, during the Ice Age, last century) ya da geçmiş zamanlı bir fiil (V2) gördüğünde şıklardaki yalın 'must/should/may + V1' yapılarını eleyip 'Modal + have + V3' seçeneklerine odaklanmalısın.",
         "examples": [
-          "The thick ash layer indicates that the volcano must have erupted violently.",
-          "Early Neolithic farmers couldn't have built such monuments without coordinated labor."
+          "Şimdiki Çıkarım: The lab lights are on; the chemists must be inside. (İçeride olmalılar — şimdi)",
+          "Geçmiş Çıkarım: The lab floor was wet yesterday; a pipe must have burst overnight. (Patlamış olmalı — geçmiş)",
+          "Geçmiş Olasılık: Ancient Polynesians may have reached South America centuries before European voyages."
         ]
       },
       {
-        "heading": "Geçmiş Olasılık (Possibility) ve Kaçırılmış Fırsat",
-        "content": "'may have V3 / might have V3 / could have V3' geçmişte bir şeyin olmuş olabileceğini (%50 olasılık) ifade eder. 'could have V3' ayrıca geçmişte yapma imkânı olduğu halde yapılmamış eylemleri ('yapabilirdi ama yapmadı') anlatır.",
+        "heading": "Geçmişe Yönelik Güçlü Olumlu Çıkarım: Must Have V3",
+        "content": "'Must have + V3' (%95 kesinlik), eldeki somut kanıtlara, izlere veya mantıksal sonuçlara dayanarak geçmişte bir olayın kesinlikle gerçekleştiğini tahmin etmek için kullanılır ('yapmış olmalı / olmuş olmalı'). Çok kritik ayrım: 'Must have V3' KESİNLİKLE geçmiş zorunluluk ('yapmak zorundaydı') anlamına gelmez! Geçmiş zorunluluk için 'had to + V1' kullanılır. YDS paragraflarında 'clearly, evidently, fossil evidence shows, judging by, the sheer scale indicates' gibi kanıt ifadeleri doğrudan 'must have V3' yapısını işaret eder.",
         "examples": [
-          "Migratory birds may have altered their routes due to shifting wind patterns.",
-          "The municipality could have prevented the flood by upgrading drainage earlier."
+          "Judging by the uniform layer of volcanic ash, the eruption must have darkened the skies for weeks.",
+          "The sheer size of the megalithic temple indicates that thousands of laborers must have collaborated.",
+          "Fark: They had to evacuate early. (Zorunluluk — tahliye etmek zorunda kaldılar) ≠ They must have evacuated early. (Çıkarım — tahliye etmiş olmalılar)"
         ]
       },
       {
-        "heading": "Pişmanlık, Eleştiri ve Gereksiz Eylemler",
-        "content": "'should have V3 / ought to have V3' geçmişte yapılması gerekip yapılmayan ('yapmalıydı ama yapmadı') durumları; 'shouldn't have V3' yapılmaması gerekip yapılanları anlatır. 'needn't have V3' ise gerek olmadığı halde yapılan eylemleri ('yapmasına gerek yoktu ama yaptı') ifade eder.",
+        "heading": "Geçmişe Yönelik Güçlü Olumsuz Çıkarım: Can't / Couldn't Have V3",
+        "content": "'Must have V3' yapısının olumsuz çıkarımı ASLA 'mustn't have V3' değildir! Geçmişte bir olayın gerçekleşmiş olmasının mantıken imkânsız olduğunu belirtmek için 'can't have + V3' veya 'couldn't have + V3' ('yapmış olamaz / olmuş olamaz') kullanılır. Cümlede 'impossible, complete absence of, lacked the technology, never existed at that time, no way' gibi imkânsızlık kanıtları varsa doğru cevap kesinlikle 'can't/couldn't have V3'tür.",
         "examples": [
-          "The auditors should have verified the financial statements before signing the report.",
-          "You needn't have printed fifty copies because the meeting was moved online."
+          "Given the complete absence of wheeled vehicles in pre-Columbian Peru, the Incas couldn't have used carts to haul granite.",
+          "The manuscript can't have been authored in the twelfth century because it references events from 1348.",
+          "Hatalı Kullanım: He mustn't have seen the signal. (YANLIŞ!) → Doğrusu: He can't / couldn't have seen the signal."
+        ]
+      },
+      {
+        "heading": "Geçmişe Yönelik Olasılık ve Belirsizlik: May / Might / Could Have V3",
+        "content": "Geçmişte ne olduğundan emin olunmadığında (%30–%50 olasılık) 'may have V3', 'might have V3' veya 'could have V3' ('yapmış olabilir / olmuş olabilir') kullanılır. Olumsuz olasılıkta ise YALNIZCA 'may not have V3' veya 'might not have V3' ('yapmamış olabilir') kullanılır; çünkü 'couldn't have V3' olasılık değil, %95 kesin imkânsızlık ('yapmış olamaz') bildirir. Ayrıca olumlu düz cümlede 'can have V3' standart akademik İngilizcede kullanılmaz; yalnızca soru cümlelerinde ('Can they have overlooked...?') görülür.",
+        "examples": [
+          "Historians remain uncertain; a prolonged drought or an epidemic may/might/could have triggered the city's abandonment.",
+          "The courier might not have received the updated coordinates before departing. (Almamış olabilir — %50 olasılık)",
+          "Fark: She might not have heard the alarm (Duymamış olabilir) ≠ She couldn't have heard the alarm (Duymuş olamaz)."
+        ]
+      },
+      {
+        "heading": "Gerçekleşmemiş Fırsat, İmkân ve Yetenek: Could Have V3",
+        "content": "'Could have + V3' yapısının YDS'de çok sevilen ikinci anlamı, geçmişte bir şeyi yapma imkânı, kapasitesi veya riski olduğu hâlde bunun GERÇEKLEŞMEMİŞ olmasıdır ('yapabilirdi ama yapmadı' veya 'olabilirdi ama neyse ki olmadı'). Bu kullanımda cümlede genellikle 'but, yet, however, instead, luckily, fortunately, narrowly' gibi gerçek durumla çelişki kuran ifadeler bulunur. Bazen hafif sitem/eleştiri ('You could have warned us!') anlamı da taşır.",
+        "examples": [
+          "The municipal council could have expanded the flood barriers a decade ago, yet it chose to defer the budget.",
+          "Luckily, the containment valve closed automatically; otherwise, the pressure surge could have ruptured the pipeline.",
+          "With slightly better wind conditions, the polar expedition could have reached the summit before nightfall."
+        ]
+      },
+      {
+        "heading": "Pişmanlık, Eleştiri ve Yerine Getirilmemiş Görev: Should / Ought to Have V3",
+        "content": "Geçmişte yapılması doğru, gerekli veya akıllıca olduğu hâlde YAPILMAMIŞ bir eylemi eleştirmek ya da pişmanlık bildirmek için 'should have + V3' veya 'ought to have + V3' ('yapmalıydı ama yapmadı') kullanılır. Tam tersine, geçmişte yapılmaması gerektiği hâlde YAPILMIŞ hatalı bir eylemi eleştirmek için 'shouldn't have + V3' veya 'ought not to have + V3' ('yapmamalıydı ama yaptı') kullanılır. Cümlede 'unfortunately, regrettably, mistake, error, avoidable, instead, failed to' ipuçları bu yapıyı doğrudan ele verir.",
+        "examples": [
+          "The pharmaceutical firm should have disclosed the adverse trial data immediately rather than waiting six months.",
+          "Financial regulators ought to have audited the leveraged funds long before the liquidity crisis erupted.",
+          "Engineers shouldn't have approved the bridge design without conducting wind-tunnel stress tests first."
+        ]
+      },
+      {
+        "heading": "Gereksiz Yapılan Eylem vs. Yapılmayan Eylem: Needn't Have V3 vs. Didn't Need to V1",
+        "content": "YDS'nin en ince anlam farklarından biri 'needn't have + V3' ile 'didn't need to + V1 / didn't have to + V1' ayrımıdır. 'Needn't have V3' geçmişte bir eylemin YAPILDIĞINI ama sonradan buna hiç gerek olmadığının anlaşıldığını bildirir ('yapmasına gerek yoktu ama boşuna yaptı'). 'Didn't need to V1 / didn't have to V1' ise bir işin zorunlu olmadığını belirtir ve çoğu bağlamda o işin zaten YAPILMADIĞINI anlatır ('yapmasına gerek yoktu, bu yüzden yapmadı').",
+        "examples": [
+          "The researchers needn't have translated the entire archive manually, because a digitized edition turned out to exist already. (Boşuna çevirdiler)",
+          "Because the summit was moved online in advance, delegates didn't need to book international flights. (Gerek yoktu ve rezervasyon yapmadılar)",
+          "You needn't have brought extra thermal blankets; the alpine shelter is centrally heated."
+        ]
+      },
+      {
+        "heading": "Geçmişte Gerçekleşmemiş Niyet ve Koşul Sonucu: Would Have V3",
+        "content": "'Would have + V3', geçmişte gerçekleşmeye istekli olunan veya belli bir koşul altında gerçekleşecek olan ancak bir engel nedeniyle GERÇEKLEŞMEMİŞ eylemleri ('yapacaktı / olurdu ama olmadı') ifade eder. Type 3 If Clause cümlelerinin ('If S had V3, S would have V3') temel ana cümle yapısıdır. Ancak YDS'de 'if' hiç yazılmadan 'without, but for, otherwise, but, in other circumstances, with + Noun' gibi gizli koşul ifadeleriyle çok sık sorulur.",
+        "examples": [
+          "The historians would have attended the symposium in Athens, but an unexpected aviation strike canceled their flights.",
+          "Without the rapid deployment of mobile desalination units, the drought would have crippled coastal agriculture.",
+          "Under stricter fiscal oversight, the municipal bond default would never have escalated into a national crisis."
+        ]
+      },
+      {
+        "heading": "Edilgen (Passive) ve Süreçli (Continuous) Perfect Modals",
+        "content": "1) Edilgen Perfect Modal ('Modal + have been + V3'): Özne eylemi yapan değil, eylemden etkilenen taraftaysa (özellikle cansız özneler veya boşluk sonrası 'by + fail' / edat varsa) 'have been + V3' kullanılır. 2) Süreçli Perfect Modal ('Modal + have been + Ving'): Geçmişte belirli bir anda devam etmekte olan bir eylem hakkında çıkarım, olasılık veya eleştiri yaparken kullanılır ('yapıyor olmalıydı / yapıyor olabilir / yapıyor olmalı').",
+        "examples": [
+          "Passive Deduction: The bronze tablet must have been inscribed by royal scribes during the late Hittite period.",
+          "Passive Criticism: Sensitive patient records shouldn't have been stored on an unencrypted server.",
+          "Continuous Deduction: When the tremor struck at 2 a.m., most residents must have been sleeping deeply.",
+          "Continuous Criticism: The watch officer shouldn't have been reading emails while steering the cargo vessel."
+        ]
+      },
+      {
+        "heading": "Geçmişte Beklenen Ama Gerçekleşmeyen Planlar: Was/Were Supposed to & Was/Were to Have V3",
+        "content": "'Was / were supposed to + V1', geçmişte kural, program veya söz gereği yapılması beklenen ancak genellikle YAPILMAYAN eylemleri ('yapması gerekiyordu / yapması bekleniyordu ama yapmadı') anlatır ve anlamca 'should have V3'e çok yakındır. Daha resmî ve akademik metinlerde ise 'was / were to have + V3' kalıbı, önceden planlanmış fakat iptal edilmiş veya gerçekleşmemiş bir geçmiş etkinliği ('gerçekleşecekti ama olmadı') ifade eder.",
+        "examples": [
+          "The orbital telescope was supposed to launch in March, yet a fuel-valve anomaly delayed liftoff until October.",
+          "The bilateral trade treaty was to have been ratified last spring before parliamentary elections intervened.",
+          "Inspectors were supposed to verify every safety valve prior to reopening the chemical plant."
+        ]
+      },
+      {
+        "heading": "Geçmişe Yönelik Tercihler: Would Rather Have V3 & Would Prefer to Have V3",
+        "content": "Geçmişte yaşanmış bir durum hakkında 'keşke şunu yapsaydım / onu tercih ederdim' demek için iki yapı kullanılır: (1) Özne aynıysa 'would rather / would sooner + have + V3' (olumsuzu: 'would rather not have V3') veya 'would prefer + to have + V3'. (2) Başkasının geçmişteki bir davranışı hakkında tercih/pişmanlık bildiriliyorsa (Özne 1 ≠ Özne 2), mutlaka 'would rather + Özne 2 + had + V3' (Past Perfect) kullanılır.",
+        "examples": [
+          "Aynı Özne: The committee would rather have funded two smaller clinics than built a single underused hospital.",
+          "Aynı Özne (Olumsuz): The author would rather not have rushed the final chapter before peer review.",
+          "Farklı Özne: The expedition leader would rather the botanists had collected duplicate soil samples at the ridge."
+        ]
+      },
+      {
+        "heading": "YDS & YÖKDİL Akademik Metinlerinde Kanıt Fiilleri ve Çıkarım Zinciri",
+        "content": "YDS/YÖKDİL cümlelerinde ana cümlenin fiili Present ('suggests, indicates, implies, shows, demonstrates, proves') olsa bile, 'that' cümleciğinin içindeki olay tarihî/geçmiş bir olaya atıfta bulunuyorsa Perfect Modal ('must have V3, may/might have V3, couldn't have V3') kullanılması tamamen doğrudur. Burada zaman uyumu bozulmaz; çünkü 'günümüzdeki kanıtlar → geçmişte ne olduğunu gösterir' ilişkisi vardır. Kesinlik derecesine göre kanıt fiilini doğru kiple eşleştir: 'proves / clearly demonstrates / leaves no doubt' → 'must / couldn't have V3'; 'suggests / hints / speculates / remains uncertain' → 'may / might / could have V3'.",
+        "examples": [
+          "Isotope analysis of ancient teeth suggests that Bronze Age migrants may have traveled over a thousand kilometers.",
+          "The absence of defensive walls strongly indicates that Minoan Crete must have relied on naval supremacy.",
+          "New radar scans prove that the subterranean chamber couldn't have been carved by natural river erosion."
         ]
       }
     ],
     "tactics": [
-      "Cümlede 'evidence, fossil records, clues, suggests, indicates' gibi kelimeler varsa geçmişe yönelik çıkarım olan MUST HAVE V3 veya MAY/MIGHT HAVE V3 önceliklidir.",
-      "'Must have V3' yapısının olumsuz çıkarımı 'mustn't have V3' DEĞİLDİR; 'can't have V3' veya 'couldn't have V3' kullanılır!",
-      "'Should have V3' ve 'could have V3' genellikle cümlenin devamında 'but / however' ile gerçek durumun zıttını verir.",
-      "'Didn't need to V1' (gerek yoktu ve yapmadı) ile 'needn't have V3' (gerek yoktu ama yaptı) ayrımına dikkat et.",
-      "Pasif yapılarda formül 'Modal + have been + V3' olur (must have been constructed = inşa edilmiş olmalı)."
+      "Geçmişe yönelik güçlü olumsuz çıkarımda ASLA 'mustn't have V3' kullanılmaz! Böyle bir şık görürsen saniyesinde ele; doğrusu 'can't have V3' veya 'couldn't have V3'tür.",
+      "'Couldn't have V3' (%95 imkânsızlık: yapmış olamaz) ile 'may/might not have V3' (%50 olumsuz olasılık: yapmamış olabilir) tamamen farklıdır; cümlede 'uncertain, possible, perhaps' varsa 'might not have V3', 'impossible, no way, absence of' varsa 'couldn't have V3' seç.",
+      "Olumlu düz cümlede geçmiş olasılık için 'can have V3' KULLANILMAZ; olumlu geçmiş olasılık yalnızca 'may have V3 / might have V3 / could have V3' ile yapılır.",
+      "'Must have V3' geçmiş ZORUNLULUK değildir; yalnızca geçmiş ÇIKARIMDIR ('yapmış olmalı'). Cümle 'zorunda kaldı' diyorsa (ör. yol kapalıydı, dolanmak zorunda kaldı) 'had to + V1' seç.",
+      "'Needn't have V3' (gerek yoktu ama YAPTI — boşuna uğraştı) ile 'didn't need to V1' (gerek yoktu, YAPMADI) ayrımında cümlenin devamına bak: eylem gerçekten yapılmışsa 'needn't have V3' seç.",
+      "'Should have V3' / 'Ought to have V3' mutlaka geçmişte YAPILMAMIŞ bir doğruyu, 'shouldn't have V3' ise YAPILMIŞ bir hatayı eleştirir; 'mistake, regrettably, avoidable, instead, failed to' ipuçlarını takip et.",
+      "Cümlede 'could have V3' iki görev üstlenir: (1) geçmiş olasılık ('olmuş olabilir') ve (2) kaçırılmış fırsat/imkân ('yapabilirdi ama yapmadı' — devamında 'but / yet / however / luckily' olur).",
+      "Cümlede 'without / but for + Noun', 'otherwise' veya 'but' ile gizli bir Type 3 koşulu kurulmuşsa ana cümlede 'would have V3' veya 'could have V3' ara.",
+      "Ana cümle Present olsa bile ('Fossil evidence suggests / Today's scans indicate'), iç cümle geçmişi anlatıyorsa 'Modal + have V3' seçmek zorundasın; Present-Past uyuşmazlığı sanıp eleme!",
+      "Kanıt fiilinin gücünü ölç: 'proves, confirms, clearly shows, leaves no doubt, impossible' → kesin çıkarım ('must have V3' / 'can't have V3'); 'suggests, hints, uncertain, debatable, perhaps' → olasılık ('may/might/could have V3').",
+      "Edilgen kontrolünü asla atlama! Boşluktan sonra nesne yoksa, 'by + fail' veya başka bir edat (in, on, with, during, for) varsa 'Modal + have been + V3' (Passive Perfect Modal) seç.",
+      "Geçişsiz fiiller (occur, happen, emerge, disappear, arrive, die, collapse, exist) Perfect Modal olsa bile ASLA 'have been V3' (pasif) olmaz! 'May have been occurred' gibi şıkları doğrudan ele.",
+      "Geçmişte belli bir anda devam eden eylem vurgusu ('at midnight, when the alarm rang, for hours') varsa süreçli yapı 'Modal + have been + Ving' önceliklidir.",
+      "'Would rather' geçmiş tercihte ÖZNE SAYISINA bak: tek özne varsa 'would rather have V3'; iki farklı özne varsa 'would rather + Özne2 + had V3' kullanılır.",
+      "'Ought to' yapısının olumsuz geçmişi 'ought not to have V3'tür; 'oughtn't have V3' veya 'didn't ought to' gibi bozuk biçimleri hemen ele.",
+      "'Was / were supposed to + V1' geçmişte kural/plan gereği yapılması gerekip YAPILMAYAN işleri anlatır; 'should have V3' ile yakın anlamlıdır ama 'to + V1' (yalın) alır.",
+      "Gelecek zaman ('by 2050, by next year') ile geçmiş zamanı karıştırma: 'by + gelecek tarih' Future Perfect ('will have V3') ister, 'would have V3' veya 'must have V3' istemez.",
+      "Cümlede 'narrowly, barely, luckily, fortunately' gibi ucuz atlatma zarfları varsa 'could have V3 / might have V3' ('olabilirdi ama neyse ki olmadı') en güçlü adaydır.",
+      "'Might / could have + V3' bazen 'en azından şunu yapabilirdin' şeklinde kibarca sitem bildirir ('You might have informed the board before resigning').",
+      "İki boşluklu sorularda bir tarafta 'had V3' (veya devrik 'Had S V3') görürsen diğer tarafta kesinlikle 'would / could / might have V3' (Type 3) aramalısın."
     ],
     "questions": [
       {
-        "q": "Recent excavations reveal charred grain seeds inside the cave, suggesting that early hominins ---- wild cereals far earlier than previously assumed.",
+        "q": "The uniform layer of iridium-rich clay found globally at the Cretaceous boundary leaves little doubt that a colossal asteroid ---- Earth sixty-six million years ago.",
         "options": [
-          "must process",
-          "may have processed",
-          "should have processed",
-          "needn't have processed",
-          "would rather process"
+          "would rather have struck",
+          "needn't have struck",
+          "must have struck",
+          "should have struck",
+          "can't have struck"
         ],
-        "answer": 1,
-        "explanation": "'Suggesting' (işaret ederek) ifadesi geçmişe yönelik olasılık çıkarımı gerektirir; bu nedenle 'may have processed' (işlemiş olabilir) doğrudur."
+        "answer": 2,
+        "explanation": "'Leaves little doubt' (hiç şüphe bırakmıyor) geçmişe yönelik çok güçlü olumlu çıkarım gerektirir: 'must have struck' (çarpmış olmalı)."
       },
       {
-        "q": "Given the complete absence of iron tools at the site, the Bronze Age builders ---- those massive granite blocks with steel chisels.",
+        "q": "Given the complete absence of steel smelting in Bronze Age Egypt, ancient masons ---- those towering granite obelisks using hardened steel saws.",
         "options": [
-          "must have carved",
-          "couldn't have carved",
-          "should have carved",
-          "might carve",
-          "needn't have carved"
+          "must have cut",
+          "may have cut",
+          "should have cut",
+          "needn't have cut",
+          "couldn't have cut"
         ],
-        "answer": 1,
-        "explanation": "Demir aletlerin hiç bulunmaması güçlü olumsuz çıkarım gerektirir: 'couldn't have carved' (oymuş olamazlar)."
+        "answer": 4,
+        "explanation": "Çelik ergitmenin hiç olmaması ('complete absence') geçmişte bunun imkânsız olduğunu gösterir: 'couldn't have cut' (kesmiş olamazlar)."
       },
       {
-        "q": "The regulatory board ---- the clinical safety data more thoroughly before authorizing the drug; several avoidable side effects emerged later.",
+        "q": "Judging by the charred cedar beams and melted bronze arrowheads unearthed in the citadel, the fortified city ---- a devastating siege before its abandonment.",
         "options": [
-          "should have scrutinized",
-          "must have scrutinized",
-          "can't have scrutinized",
-          "needn't have scrutinized",
-          "might scrutinize"
-        ],
-        "answer": 0,
-        "explanation": "Sonradan önlenebilir yan etkiler çıktığına göre geçmişe yönelik eleştiri/gereklilik anlatan 'should have scrutinized' (daha titiz incelemeliydi) doğrudur."
-      },
-      {
-        "q": "The ancient harbor now lies three kilometers inland, which means sediment from the river ---- the coastline dramatically over the centuries.",
-        "options": [
-          "should have reshaped",
-          "must have reshaped",
-          "can't have reshaped",
-          "would have reshaped",
-          "needn't have reshaped"
-        ],
-        "answer": 1,
-        "explanation": "Limanın 3 km içeride kalması güçlü bir kanıttır; geçmişe yönelik güçlü çıkarım 'must have reshaped' (yeniden şekillendirmiş olmalı) kullanılır."
-      },
-      {
-        "q": "The expedition team ---- extra oxygen cylinders for the lower base camp, since atmospheric pressure there turned out to be completely safe.",
-        "options": [
-          "must have carried",
-          "needn't have carried",
-          "couldn't have carried",
-          "should have carried",
-          "may have carried"
-        ],
-        "answer": 1,
-        "explanation": "Gerek olmadığı halde yapılmış bir eylem anlatıldığı için 'needn't have carried' (taşımalarına gerek yoktu ama taşıdılar) doğrudur."
-      },
-      {
-        "q": "With better early-warning radar networks, coastal authorities ---- thousands of residents well before the cyclone made landfall.",
-        "options": [
-          "could have evacuated",
-          "must have evacuated",
-          "needn't have evacuated",
-          "can't have evacuated",
-          "should evacuate"
+          "must have suffered",
+          "needn't have suffered",
+          "can't have suffered",
+          "should have suffered",
+          "might not have suffered"
         ],
         "answer": 0,
-        "explanation": "Geçmişte gerçekleşmemiş bir imkân/fırsat ('tahliye edebilirlerdi ama edemediler') anlatıldığı için 'could have evacuated' kullanılır."
+        "explanation": "'Judging by' (somut kanıtlara bakılırsa) geçmişte kesin olarak yaşanmış bir olaya güçlü çıkarım yapar: 'must have suffered'."
       },
       {
-        "q": "Because the medieval manuscript contains pigments native only to Afghanistan, trade routes ---- across Central Asia much earlier than documented.",
+        "q": "The sixteenth-century map ---- been drawn before 1520, because it clearly depicts the strait that Magellan discovered only in that year.",
+        "options": [
+          "must have",
+          "needn't have",
+          "should have",
+          "can't have",
+          "may have"
+        ],
+        "answer": 3,
+        "explanation": "Harita 1520'de keşfedilen boğazı gösterdiğine göre 1520'den önce çizilmiş olamaz; güçlü olumsuz çıkarım 'can't have' (been drawn) doğrudur."
+      },
+      {
+        "q": "The Roman port of Ostia now lies nearly four kilometers from the shoreline, which proves that alluvial sediment from the Tiber ---- the coast dramatically.",
+        "options": [
+          "would have altered",
+          "needn't have altered",
+          "couldn't have altered",
+          "must have altered",
+          "should have altered"
+        ],
+        "answer": 3,
+        "explanation": "'Proves that' ve limanın 4 km içeride kalması kesin kanıttır: 'must have altered' (değiştirmiş olmalı)."
+      },
+      {
+        "q": "Since the observatory's digital log shows zero login attempts all weekend, an external hacker ---- the database from a remote terminal.",
+        "options": [
+          "ought to have breached",
+          "should have breached",
+          "couldn't have breached",
+          "must have breached",
+          "needn't have breached"
+        ],
+        "answer": 2,
+        "explanation": "Hafta sonu hiç giriş denemesi kaydedilmediğine göre dışarıdan bir hacker'ın sızmış olması imkânsızdır: 'couldn't have breached'."
+      },
+      {
+        "q": "Seeing that the deep-sea core sample contains freshwater diatom shells, the submerged basin ---- an inland lake during the last glacial maximum.",
+        "options": [
+          "needn't have been",
+          "should have been",
+          "can't have been",
+          "wouldn't have been",
+          "must have been"
+        ],
+        "answer": 4,
+        "explanation": "Tatlı su organizma kabuklarının bulunması havzanın geçmişte kesinlikle bir iç göl olduğuna dair güçlü kanıttır: 'must have been'."
+      },
+      {
+        "q": "That anonymous treatise ---- been written by Isaac Newton; its mathematical notation belongs exclusively to continental Leibnizian calculus, which he staunchly rejected.",
+        "options": [
+          "can't have",
+          "might have",
+          "must have",
+          "should have",
+          "would have"
+        ],
+        "answer": 0,
+        "explanation": "Newton'un kesinlikle reddettiği notasyonu içerdiği için onun tarafından yazılmış olamaz: 'can't have' (been written)."
+      },
+      {
+        "q": "Every survivor recounted hearing a thunderous boom moments before the walls shook, so the underground gas main ---- prior to the structural collapse.",
+        "options": [
+          "needn't have ruptured",
+          "might not have ruptured",
+          "should have ruptured",
+          "couldn't have ruptured",
+          "must have ruptured"
+        ],
+        "answer": 4,
+        "explanation": "Tüm tanıkların duvarlar sallanmadan önce patlama sesi duyması borunun önce patladığına dair güçlü kanıttır: 'must have ruptured'."
+      },
+      {
+        "q": "Because the isolated island lacked native mammals larger than rodents, early human settlers ---- the domestic goats whose bones appear in the upper strata.",
+        "options": [
+          "needn't have introduced",
+          "can't have introduced",
+          "might not have introduced",
+          "shouldn't have introduced",
+          "must have introduced"
+        ],
+        "answer": 4,
+        "explanation": "Adada yerli büyük memeli olmadığı için keçi kemiklerinin varlığı, onları ilk yerleşimcilerin getirmiş olması gerektiğini kanıtlar: 'must have introduced'."
+      },
+      {
+        "q": "The witness ---- the license plate clearly from two hundred meters away in dense midnight fog; her testimony contradicts basic optical limits.",
+        "options": [
+          "may have read",
+          "should have read",
+          "needn't have read",
+          "couldn't have read",
+          "must have read"
+        ],
+        "answer": 3,
+        "explanation": "Yoğun gece sisinde 200 metreden plakayı okuması optik açıdan imkânsızdır: 'couldn't have read'."
+      },
+      {
+        "q": "The intricate lapis lazuli inlays found in Sumerian royal tombs prove that long-distance caravan networks ---- across rugged mountain passes by 2500 BCE.",
         "options": [
           "should have operated",
+          "would operate",
           "must have operated",
           "needn't have operated",
-          "couldn't have operated",
-          "would operate"
+          "can't have operated"
+        ],
+        "answer": 2,
+        "explanation": "'Prove that' (kanıtlıyor ki) ve nadir taşın varlığı geçmişte kervan ağlarının kesinlikle işlediğini gösterir: 'must have operated'."
+      },
+      {
+        "q": "The medieval chronicler ---- witnessed the battle firsthand, as archival parish records confirm he was still a child living in another kingdom at the time.",
+        "options": [
+          "needn't have",
+          "might have",
+          "must have",
+          "should have",
+          "couldn't have"
+        ],
+        "answer": 4,
+        "explanation": "Arşiv kayıtları o sırada başka bir krallıkta çocuk olduğunu doğruladığı için savaşa bizzat tanık olmuş olamaz: 'couldn't have'."
+      },
+      {
+        "q": "Looking at the extraordinary symmetry of the carved limestone pillars, the prehistoric builders ---- possessed a surprisingly advanced grasp of geometry.",
+        "options": [
+          "can't have",
+          "needn't have",
+          "wouldn't have",
+          "must have",
+          "should have"
+        ],
+        "answer": 3,
+        "explanation": "Olağanüstü simetriye bakarak yapılan güçlü olumlu geçmiş çıkarımı: 'must have' (possessed)."
+      },
+      {
+        "q": "The courier ---- lost the encrypted drive on the commuter train; security cameras confirmed that he locked it inside the headquarters vault before leaving.",
+        "options": [
+          "may have",
+          "ought to have",
+          "must have",
+          "should have",
+          "can't have"
+        ],
+        "answer": 4,
+        "explanation": "Kameralar diski ayrılmadan önce kasaya kilitlediğini doğruladığına göre trende kaybetmiş olamaz: 'can't have'."
+      },
+      {
+        "q": "Since the fossilized footprints show two adults walking side by side with a much smaller individual, the extinct hominins ---- traveled in cohesive family units.",
+        "options": [
+          "needn't have",
+          "must have",
+          "couldn't have",
+          "shouldn't have",
+          "won't have"
         ],
         "answer": 1,
-        "explanation": "Sadece Afganistan'a özgü pigmentlerin bulunması güçlü bir kanıttır; 'must have operated' (işlemiş olmalı) doğru çıkarımdır."
+        "explanation": "Fosil ayak izlerinin sunduğu güçlü kanıta dayalı geçmiş çıkarımı: 'must have' (traveled)."
       },
       {
-        "q": "The software engineers ---- the security patch on Friday evening without testing it first; the resulting outage lasted twelve hours.",
+        "q": "A solitary artisan ---- completed the massive gilded mosaic in under a month; even a guild of forty masters would have struggled to meet that deadline.",
         "options": [
-          "shouldn't have deployed",
-          "must have deployed",
-          "couldn't have deployed",
-          "needn't deploy",
-          "may have deployed"
+          "may have",
+          "must have",
+          "needn't have",
+          "should have",
+          "couldn't have"
+        ],
+        "answer": 4,
+        "explanation": "Kırk ustanın bile zorlanacağı işi tek bir zanaatkârın bir aydan kısa sürede bitirmiş olması imkânsızdır: 'couldn't have'."
+      },
+      {
+        "q": "The ancient aqueduct exhibits distinct mortar layers of varying chemical composition, meaning Roman engineers ---- repaired the structure multiple times over the centuries.",
+        "options": [
+          "wouldn't have",
+          "needn't have",
+          "can't have",
+          "shouldn't have",
+          "must have"
+        ],
+        "answer": 4,
+        "explanation": "Farklı kimyasal bileşimli harç katmanları yapının yüzyıllar boyunca defalarca onarıldığına güçlü kanıttır: 'must have'."
+      },
+      {
+        "q": "The diplomatic telegram ---- originated from the Vienna embassy, because its cipher key had been retired three years before the message was transmitted.",
+        "options": [
+          "might have",
+          "would have",
+          "can't have",
+          "must have",
+          "should have"
+        ],
+        "answer": 2,
+        "explanation": "Şifre anahtarı üç yıl önce kullanımdan kalktığı için mesajın Viyana elçiliğinden çıkmış olması imkânsızdır: 'can't have'."
+      },
+      {
+        "q": "Judging from the sheer volume of imported amphorae scattered across the harbor seabed, maritime wine exports ---- formed the backbone of the island's economy.",
+        "options": [
+          "needn't have",
+          "must have",
+          "couldn't have",
+          "should have",
+          "might not have"
+        ],
+        "answer": 1,
+        "explanation": "'Judging from the sheer volume' güçlü olumlu geçmiş çıkarımı gerektirir: 'must have' (formed)."
+      },
+      {
+        "q": "Given that temperatures in the polar chamber remained below minus forty degrees Celsius all night, the bacterial spores ---- germinated during the experiment.",
+        "options": [
+          "couldn't have",
+          "may have",
+          "must have",
+          "ought to have",
+          "should have"
         ],
         "answer": 0,
-        "explanation": "12 saatlik kesintiye yol açtığı için yapılmaması gereken bir eylemi eleştiren 'shouldn't have deployed' (yayınlamamalıydılar) doğrudur."
+        "explanation": "Sıcaklık tüm gece -40°C altında kaldığına göre sporların çimlenmiş olması bilimsel olarak imkânsızdır: 'couldn't have'."
       },
       {
-        "q": "Historians are still uncertain about the cause of the collapse; a prolonged mega-drought ---- the kingdom's agricultural surplus.",
+        "q": "The sudden drop in tree-ring widths across northern Europe around 536 CE indicates that a massive atmospheric dust veil ---- blocked summer sunlight.",
         "options": [
-          "might have devastated",
-          "must devastate",
-          "couldn't have devastated",
-          "should have devastated",
-          "needn't have devastated"
+          "should have",
+          "would rather have",
+          "needn't have",
+          "can't have",
+          "must have"
+        ],
+        "answer": 4,
+        "explanation": "Ağaç halkalarındaki ani daralma güneş ışığının engellendiğine dair güçlü bilimsel çıkarım gerektirir: 'must have'."
+      },
+      {
+        "q": "Archaeologists still debate why the Harappan urban centers declined; shifting monsoon patterns ---- gradually undermined their irrigated agriculture.",
+        "options": [
+          "should have",
+          "may have",
+          "needn't have",
+          "couldn't have",
+          "mustn't have"
+        ],
+        "answer": 1,
+        "explanation": "'Still debate' (hâlâ tartışıyorlar) ifadesi kesinlik değil geçmişe yönelik olasılık bildirir: 'may have' (undermined)."
+      },
+      {
+        "q": "Historians remain uncertain whether the medieval navigator reached Newfoundland; fierce North Atlantic gales ---- forced his fleet to turn back early.",
+        "options": [
+          "should have",
+          "needn't have",
+          "might have",
+          "mustn't have",
+          "can't have"
+        ],
+        "answer": 2,
+        "explanation": "'Remain uncertain' (belirsizliğini koruyor) geçmiş olasılık kipi 'might have' (forced) gerektirir."
+      },
+      {
+        "q": "Because the rural clinic lacked standardized digital records, several early cases of the viral outbreak ---- gone unreported during the first month.",
+        "options": [
+          "couldn't have",
+          "may have",
+          "should have",
+          "would rather have",
+          "needn't have"
+        ],
+        "answer": 1,
+        "explanation": "Standart kayıt olmaması nedeniyle bazı erken vakaların bildirilmemiş olması olasıdır: 'may have' (gone unreported)."
+      },
+      {
+        "q": "The lead economist has not responded to our inquiry yet; she ---- received the revised fiscal brief before boarding her flight to Zurich.",
+        "options": [
+          "might not have",
+          "needn't have",
+          "couldn't have",
+          "mustn't have",
+          "should have"
         ],
         "answer": 0,
-        "explanation": "'Still uncertain' (hâlâ belirsiz) ifadesi geçmişe yönelik olasılık bildirir: 'might have devastated' (harap etmiş olabilir)."
+        "explanation": "Kesin imkânsızlık değil, %50 olumsuz olasılık ('uçağa binmeden önce raporu almamış olabilir') anlatıldığı için 'might not have' doğrudur."
       },
       {
-        "q": "The intricate stone relief ---- by a single sculptor in just two weeks; it clearly required a large workshop of master artisans.",
+        "q": "No single hypothesis fully accounts for the sudden extinction of the Pleistocene megafauna; human overhunting and abrupt climate warming ---- acted in tandem.",
+        "options": [
+          "can't have",
+          "mustn't have",
+          "could have",
+          "needn't have",
+          "should have"
+        ],
+        "answer": 2,
+        "explanation": "Kesin olmayan bilimsel hipotezde geçmiş olasılık anlatan 'could have' (= may/might have acted) doğrudur."
+      },
+      {
+        "q": "Although the diplomatic envoy stayed silent during the plenary vote, he ---- shared the committee's reservations privately with his foreign minister.",
+        "options": [
+          "can have",
+          "couldn't have",
+          "shouldn't have",
+          "needn't have",
+          "may have"
+        ],
+        "answer": 4,
+        "explanation": "Oturumda sessiz kalmasına rağmen özel olarak paylaşmış olması olasıdır: 'may have' (olumlu cümlede 'can have' kullanılmaz)."
+      },
+      {
+        "q": "Some marine biologists speculate that sonar interference from naval exercises ---- disoriented the pod of beaked whales before they stranded.",
+        "options": [
+          "can't have",
+          "needn't have",
+          "ought to have",
+          "mustn't have",
+          "might have"
+        ],
+        "answer": 4,
+        "explanation": "'Speculate that' (spekülasyon yapıyor / tahmin yürütüyor) kesinlik değil geçmiş olasılık bildirir: 'might have'."
+      },
+      {
+        "q": "The junior analyst ---- noticed the footnote buried on page ninety-four, which would explain why the inflation figure was omitted from the executive summary.",
+        "options": [
+          "may not have",
+          "mustn't have",
+          "couldn't have",
+          "needn't have",
+          "should have"
+        ],
+        "answer": 0,
+        "explanation": "94. sayfadaki dipnotu fark etmemiş olabileceği ihtimali ('fark etmemiş olabilir') 'may not have' ile verilir."
+      },
+      {
+        "q": "Trace residues of cacao inside pottery shards hint that Mesoamerican merchants ---- traded luxury beverages farther north than previously documented.",
+        "options": [
+          "would rather have",
+          "needn't have",
+          "should have",
+          "can't have",
+          "could have"
+        ],
+        "answer": 4,
+        "explanation": "'Hint that' (ima ediyor / işaret ediyor) geçmiş olasılık gerektirir: 'could have' (traded)."
+      },
+      {
+        "q": "It is still unclear why the telemetry signal dropped for ninety seconds; a burst of solar radiation ---- briefly disrupted the satellite's transponder.",
+        "options": [
+          "couldn't have",
+          "needn't have",
+          "might have",
+          "should have",
+          "mustn't have"
+        ],
+        "answer": 2,
+        "explanation": "'Still unclear' (hâlâ net değil) geçmiş olasılık kipi 'might have' (disrupted) ister."
+      },
+      {
+        "q": "The early medieval scribes ---- understood the original Greek astronomical tables fully, yet they preserved the diagrams faithfully for later scholars.",
+        "options": [
+          "might not have",
+          "needn't have",
+          "would rather not have",
+          "couldn't",
+          "mustn't have"
+        ],
+        "answer": 0,
+        "explanation": "Tam olarak anlamamış olabilecekleri ihtimali ('anlamamış olabilirler, yine de korudular') 'might not have' ile kurulur."
+      },
+      {
+        "q": "Paleoclimatologists hypothesize that melting freshwater from glacial lakes ---- temporarily slowed Atlantic ocean circulation twelve thousand years ago.",
+        "options": [
+          "may have",
+          "needn't have",
+          "can't have",
+          "shouldn't have",
+          "mustn't have"
+        ],
+        "answer": 0,
+        "explanation": "'Hypothesize that' (hipotez kuruyor) geçmişe yönelik olasılık bildirir: 'may have'."
+      },
+      {
+        "q": "Because the archived letters bear no signature, scholars suggest that a royal courtier rather than the monarch himself ---- drafted the decree.",
+        "options": [
+          "might have",
+          "needn't have",
+          "can't have",
+          "should have",
+          "mustn't have"
+        ],
+        "answer": 0,
+        "explanation": "'Scholars suggest that' (araştırmacılar ... öne sürüyor) geçmiş olasılık kipi 'might have' (drafted) ile uyumludur."
+      },
+      {
+        "q": "The initial clinical survey ---- captured asymptomatic carriers effectively, since testing was limited strictly to hospitalized patients.",
+        "options": [
+          "can have",
+          "must have",
+          "needn't have",
+          "should have",
+          "may not have"
+        ],
+        "answer": 4,
+        "explanation": "Testler sadece hastanedekilerle sınırlı olduğu için asemptomatik taşıyıcıları yakalayamamış olması olasıdır: 'may not have'."
+      },
+      {
+        "q": "Some paleontologists propose that vibrant plumage in early theropod dinosaurs ---- evolved primarily for courtship displays rather than thermal insulation.",
+        "options": [
+          "should have",
+          "could have",
+          "can't have",
+          "mustn't have",
+          "needn't have"
+        ],
+        "answer": 1,
+        "explanation": "'Propose that' (öneriyor) bilimsel olasılık çıkarımı gerektirir: 'could have' (evolved)."
+      },
+      {
+        "q": "The archival photograph is badly faded, so we cannot be sure, yet the figure standing beside the ambassador ---- been his chief translator.",
+        "options": [
+          "can't have",
+          "should have",
+          "needn't have",
+          "mustn't have",
+          "might have"
+        ],
+        "answer": 4,
+        "explanation": "'Cannot be sure' (emin olamayız) geçmiş olasılık kipi 'might have' (been) gerektirir."
+      },
+      {
+        "q": "Preliminary genetic sequencing suggests that the invasive beetle ---- arrived in European ports inside untreated timber crates from East Asia.",
+        "options": [
+          "should have",
+          "needn't have",
+          "couldn't have",
+          "may have",
+          "mustn't have"
+        ],
+        "answer": 3,
+        "explanation": "'Preliminary ... suggests' (ön bulgular işaret ediyor) kesinlik değil geçmiş olasılık gerektirir: 'may have'."
+      },
+      {
+        "q": "Although the bridge passed its visual inspection last autumn, hairline fatigue cracks inside the steel cables ---- already begun forming out of sight.",
+        "options": [
+          "mustn't have",
+          "needn't have",
+          "can't have",
+          "might have",
+          "should have"
+        ],
+        "answer": 3,
+        "explanation": "Gözle görünmeyen kılcal çatlakların o sırada çoktan oluşmaya başlamış olması ihtimali: 'might have' (begun)."
+      },
+      {
+        "q": "The municipal transit authority ---- the corroded signaling relays last winter; ignoring the warning signs directly led to last week's derailment.",
+        "options": [
+          "must have replaced",
+          "needn't have replaced",
+          "might replace",
+          "can't have replaced",
+          "should have replaced"
+        ],
+        "answer": 4,
+        "explanation": "Uyarıların göz ardı edilmesi kazaya yol açtığı için geçmişte yapılması gerekip yapılmayan eylem eleştiriliyor: 'should have replaced'."
+      },
+      {
+        "q": "Environmental regulators ---- the industrial dumping permit without first conducting an independent hydrological impact assessment.",
+        "options": [
+          "must have granted",
+          "needn't grant",
+          "couldn't have granted",
+          "shouldn't have granted",
+          "ought to grant"
+        ],
+        "answer": 3,
+        "explanation": "Bağımsız inceleme yapmadan izin verilmesi eleştiriliyor ('vermemeliydiler ama verdiler'): 'shouldn't have granted'."
+      },
+      {
+        "q": "The clinical research consortium ---- all raw trial datasets openly from the outset instead of withholding inconclusive findings for three years.",
+        "options": [
+          "must publish",
+          "needn't have published",
+          "couldn't have published",
+          "ought to have published",
+          "may not have published"
+        ],
+        "answer": 3,
+        "explanation": "'Instead of withholding' (gizlemek yerine baştan yayınlamalıydılar) geçmişe yönelik eleştiri/gereklilik bildirir: 'ought to have published'."
+      },
+      {
+        "q": "Senior policymakers ---- such sweeping tax exemptions during an inflationary boom; the policy predictably overheated housing prices.",
+        "options": [
+          "ought not to have enacted",
+          "needn't have enacted",
+          "must have enacted",
+          "couldn't have enacted",
+          "may have enacted"
+        ],
+        "answer": 0,
+        "explanation": "Enflasyonist dönemde bu muafiyetlerin yürürlüğe konması hata olarak eleştiriliyor: 'ought not to have enacted' (= shouldn't have enacted)."
+      },
+      {
+        "q": "Regrettably, the archival team ---- digital copies of the fragile parchment scrolls before transferring them to a humid basement vault.",
+        "options": [
+          "can't have created",
+          "should have created",
+          "might create",
+          "must have created",
+          "needn't have created"
+        ],
+        "answer": 1,
+        "explanation": "'Regrettably' (ne yazık ki) geçmişte yapılmamış doğru bir eyleme dair pişmanlık/eleştiri bildirir: 'should have created'."
+      },
+      {
+        "q": "The pharmaceutical distributor ---- the temperature-sensitive vaccines in unrefrigerated trucks; over twenty thousand doses spoiled overnight.",
+        "options": [
+          "would transport",
+          "needn't have transported",
+          "shouldn't have transported",
+          "must have transported",
+          "can't have transported"
+        ],
+        "answer": 2,
+        "explanation": "20 binden fazla doz bozulduğuna göre soğutmasız kamyonlarla taşınmaması gerekiyordu: 'shouldn't have transported'."
+      },
+      {
+        "q": "When the primary coastal highway washed out during the storm, emergency ambulances ---- navigate steep unpaved mountain tracks to reach the hospital.",
+        "options": [
+          "must have",
+          "should have",
+          "had to",
+          "needn't have",
+          "could have"
+        ],
+        "answer": 2,
+        "explanation": "Dikkat! Burada çıkarım veya eleştiri değil, geçmişte fiilen yaşanan ZORUNLULUK ('dağ yollarından gitmek zorunda kaldılar') anlatılır: 'had to'."
+      },
+      {
+        "q": "The museum curators ---- the priceless bronze artifacts inside an unguarded temporary pavilion; the burglary was entirely preventable.",
+        "options": [
+          "couldn't have exhibited",
+          "shouldn't have exhibited",
+          "must have exhibited",
+          "needn't exhibit",
+          "might have exhibited"
+        ],
+        "answer": 1,
+        "explanation": "'The burglary was entirely preventable' (hırsızlık tamamen önlenebilirdi) geçmişte yapılan bir hatayı eleştirir: 'shouldn't have exhibited'."
+      },
+      {
+        "q": "Before authorizing deep-sea mineral extraction, the international commission ---- consulted coastal indigenous communities whose fisheries depend on those currents.",
+        "options": [
+          "mustn't have",
+          "won't have",
+          "needn't have",
+          "can't have",
+          "should have"
+        ],
+        "answer": 4,
+        "explanation": "Yetki vermeden önce yerli topluluklara danışılması gerekirdi ama danışılmadı: 'should have' (consulted)."
+      },
+      {
+        "q": "The software vendor ---- users about the critical zero-day vulnerability immediately rather than waiting until after the quarterly earnings report.",
+        "options": [
+          "needn't have notified",
+          "couldn't have notified",
+          "might not notify",
+          "must have notified",
+          "ought to have notified"
+        ],
+        "answer": 4,
+        "explanation": "'Rather than waiting' (beklemek yerine derhâl bildirmeliydi) geçmişe yönelik görev ihmali eleştirisidir: 'ought to have notified'."
+      },
+      {
+        "q": "The expedition doctor realized too late that the crew ---- sterilized all surgical instruments before ascending above five thousand meters.",
+        "options": [
+          "should have",
+          "might not have",
+          "needn't have",
+          "would rather not have",
+          "can't have"
+        ],
+        "answer": 0,
+        "explanation": "'Realized too late' (çok geç fark etti) geçmişte yapılması gerekip ihmal edilmiş bir işi anlatır: 'should have' (sterilized)."
+      },
+      {
+        "q": "The city council ---- such vast wetlands for commercial warehouses; now every autumn cloudburst floods the surrounding residential districts.",
+        "options": [
+          "must have drained",
+          "shouldn't have drained",
+          "may have drained",
+          "needn't have drained",
+          "couldn't have drained"
+        ],
+        "answer": 1,
+        "explanation": "Sulak alanların kurutulmasının şu an sellere yol açması geçmişteki yanlış kararı eleştirir: 'shouldn't have drained'."
+      },
+      {
+        "q": "Because the laboratory's power backup failed midway through the trial, technicians ---- discard three weeks of cell cultures and restart from scratch.",
+        "options": [
+          "should have",
+          "had to",
+          "must have",
+          "needn't have",
+          "ought to have"
+        ],
+        "answer": 1,
+        "explanation": "Geçmişte gerçekten başa gelen mecburiyet ('atmak zorunda kaldılar') 'had to + V1' gerektirir; 'must have' çıkarım, 'should have' ise yapılmamış eylemdir."
+      },
+      {
+        "q": "The journal editors ---- the statistical methodology of the paper much more critically; its glaring sampling bias forced a public retraction last month.",
+        "options": [
+          "must have evaluated",
+          "might evaluate",
+          "needn't have evaluated",
+          "should have evaluated",
+          "couldn't have evaluated"
+        ],
+        "answer": 3,
+        "explanation": "Makalenin geri çekilmek zorunda kalması editörlerin geçmişte daha titiz değerlendirme yapmadığını gösterir: 'should have evaluated'."
+      },
+      {
+        "q": "In hindsight, the central bank ---- interest rates so abruptly without preparing domestic commercial lenders for the sudden liquidity squeeze.",
+        "options": [
+          "couldn't have raised",
+          "ought not to have raised",
+          "needn't have raised",
+          "must have raised",
+          "may have raised"
+        ],
+        "answer": 1,
+        "explanation": "'In hindsight' (geriye dönüp bakıldığında) geçmişteki hatalı bir adımı eleştirir: 'ought not to have raised'."
+      },
+      {
+        "q": "The air traffic supervisor admitted that he ---- cleared two cargo planes to cross the same foggy runway simultaneously.",
+        "options": [
+          "shouldn't have",
+          "needn't have",
+          "would rather have",
+          "couldn't have",
+          "must have"
+        ],
+        "answer": 0,
+        "explanation": "Amirin hatasını itiraf etmesi ('aynı anda izin vermemeliydim') 'shouldn't have' (cleared) gerektirir."
+      },
+      {
+        "q": "You ---- informed the ethics committee as soon as you noticed the consent forms were missing; concealing the oversight only worsened the audit outcome.",
+        "options": [
+          "might not have",
+          "should have",
+          "needn't have",
+          "must have",
+          "can't have"
+        ],
+        "answer": 1,
+        "explanation": "İhmali gizlemek yerine etik kuruluna bildirmesi gerekirdi ('bildirmeliydin ama bildirmedin'): 'should have'."
+      },
+      {
+        "q": "The heritage foundation ---- the cracked masonry with synthetic Portland cement, as the rigid material trapped moisture and accelerated stone decay.",
+        "options": [
+          "couldn't have patched",
+          "shouldn't have patched",
+          "must have patched",
+          "ought to have patched",
+          "needn't patch"
+        ],
+        "answer": 1,
+        "explanation": "Çimentonun taş bozulmasını hızlandırması geçmişte yapılan yanlış restorasyonu eleştirir: 'shouldn't have patched'."
+      },
+      {
+        "q": "The aviation consortium ---- invested heavily in pilot simulator hours before rolling out the automated flight-control software.",
+        "options": [
+          "can't have",
+          "couldn't have",
+          "should have",
+          "needn't have",
+          "mustn't have"
+        ],
+        "answer": 2,
+        "explanation": "Yazılımı devreye almadan önce simülatör eğitimine yatırım yapılması gerekirdi (yapılmamış görev): 'should have'."
+      },
+      {
+        "q": "Looking back at the failed merger, shareholders agree that the board ---- verified the subsidiary's offshore liabilities independently.",
+        "options": [
+          "might not have",
+          "ought to have",
+          "can't have",
+          "needn't have",
+          "mustn't have"
+        ],
+        "answer": 1,
+        "explanation": "'Looking back at the failed merger' (başarısız birleşmeye dönüp bakıldığında) yapılmamış gerekli denetimi eleştirir: 'ought to have'."
+      },
+      {
+        "q": "The research institute ---- the outdated supercomputer two years ago, yet it opted to divert the surplus funds toward renovating the library wing.",
+        "options": [
+          "wouldn't have upgraded",
+          "needn't have upgraded",
+          "can't have upgraded",
+          "must have upgraded",
+          "could have upgraded"
+        ],
+        "answer": 4,
+        "explanation": "'Yet it opted to...' geçmişte imkân/fırsat olduğu hâlde başka tercih yapıldığını gösterir: 'could have upgraded' (yükseltebilirdi ama yapmadı)."
+      },
+      {
+        "q": "The delegates ---- bulky printed binders to the climate summit, as every policy draft turned out to be accessible on the shared tablet portal.",
+        "options": [
+          "couldn't have brought",
+          "should have brought",
+          "needn't have brought",
+          "must have brought",
+          "would have brought"
+        ],
+        "answer": 2,
+        "explanation": "Gereksiz yere yapılmış bir eylem ('kalın basılı klasörleri getirmelerine gerek yoktu ama getirdiler'): 'needn't have brought'."
+      },
+      {
+        "q": "Fortunately, the emergency relief valve opened a fraction of a second before peak pressure; otherwise, the boiler ---- the entire turbine hall.",
+        "options": [
+          "needn't have destroyed",
+          "can't have destroyed",
+          "should have destroyed",
+          "could have destroyed",
+          "must have destroyed"
+        ],
+        "answer": 3,
+        "explanation": "'Fortunately ... otherwise' ucuz atlatılmış bir tehlikeyi ('yok edebilirdi ama neyse ki etmedi') anlatır: 'could have destroyed'."
+      },
+      {
+        "q": "Because the embassy had already emailed the approved travel clearances on Monday, the archaeologists ---- queue at the consulate on Tuesday morning.",
+        "options": [
+          "must have",
+          "didn't need to",
+          "couldn't have",
+          "needn't have",
+          "should have"
+        ],
+        "answer": 1,
+        "explanation": "Onaylar Pazartesi e-postayla geldiği için Salı günü sıraya girmelerine gerek kalmadı ve girmediler: 'didn't need to' (+ V1 queue)."
+      },
+      {
+        "q": "Without the rapid sequencing of the viral genome in early January, international vaccine laboratories ---- candidate formulas until several months later.",
+        "options": [
+          "wouldn't have developed",
+          "mustn't have developed",
+          "may have developed",
+          "needn't have developed",
+          "shouldn't have developed"
+        ],
+        "answer": 0,
+        "explanation": "'Without + Noun' gizli Type 3 koşuludur ('hızlı dizileme olmasaydı aylarca geliştiremezlerdi / geliştirmeyeceklerdi'): 'wouldn't have developed'."
+      },
+      {
+        "q": "You ---- purchased a separate statistical software license out of pocket; the university provides all graduate fellows with free institutional access.",
+        "options": [
+          "should have",
+          "couldn't have",
+          "needn't have",
+          "must have",
+          "didn't need to"
+        ],
+        "answer": 2,
+        "explanation": "Boşluktan sonra V3 ('purchased') geldiği ve kişi lisansı boşuna satın aldığı için 'needn't have' (purchased) tek doğru cevaptır."
+      },
+      {
+        "q": "The veteran diplomat ---- secured a compromise during the first round of talks, had rival factions not leaked confidential proposals to the press.",
+        "options": [
+          "must have",
+          "shouldn't have",
+          "can't have",
+          "could have",
+          "needn't have"
+        ],
+        "answer": 3,
+        "explanation": "'Had rival factions not leaked' Type 3 devrik koşuludur; ana cümlede geçmişteki gerçekleşmemiş potansiyel 'could have' (secured) kullanılır."
+      },
+      {
+        "q": "The botanist ---- attended the symposium in Kyoto to present her breakthrough paper, but a sudden knee injury prevented her from flying.",
+        "options": [
+          "needn't have",
+          "would have",
+          "must have",
+          "can't have",
+          "shouldn't have"
+        ],
+        "answer": 1,
+        "explanation": "'But a sudden knee injury prevented her' geçmişte niyet edilip engel yüzünden gerçekleşmeyen eylemi anlatır: 'would have' (attended)."
+      },
+      {
+        "q": "With marginally better insulation along the cryogenic fuel lines, the rocket engineers ---- avoided the three-week launch postponement.",
+        "options": [
+          "could have",
+          "must have",
+          "needn't have",
+          "shouldn't have",
+          "can't have"
+        ],
+        "answer": 0,
+        "explanation": "'With marginally better insulation' (gizli koşul) + gerçekleşmemiş imkân ('ertelemeyi önleyebilirlerdi'): 'could have'."
+      },
+      {
+        "q": "The municipal engineers ---- rented portable diesel generators at exorbitant cost, because the main grid was restored less than twenty minutes after they arrived.",
+        "options": [
+          "must have",
+          "should have",
+          "needn't have",
+          "couldn't have",
+          "didn't need to"
+        ],
+        "answer": 2,
+        "explanation": "Jeneratörler boşuna kiralanmış (V3: rented) ve hemen ardından elektrik gelmiştir: 'needn't have'."
+      },
+      {
+        "q": "But for the heroic intervention of local fishermen, the capsized research ferry ---- claimed dozens of lives in the freezing strait.",
+        "options": [
+          "would have",
+          "should have",
+          "needn't have",
+          "can't have",
+          "must have"
+        ],
+        "answer": 0,
+        "explanation": "'But for' (= olmasaydı) gizli Type 3 koşuludur; ana cümlede gerçekleşmemiş geçmiş sonuç 'would have' (claimed) kullanılır."
+      },
+      {
+        "q": "The marathon runner ---- broken the national record on Sunday, yet she slowed down voluntarily in the final kilometer to assist an injured teammate.",
+        "options": [
+          "shouldn't have",
+          "needn't have",
+          "can't have",
+          "must have",
+          "could have"
+        ],
+        "answer": 4,
+        "explanation": "Rekoru kırabilecek güçte olup kendi isteğiyle yavaşladığı için gerçekleşmemiş fırsat: 'could have' (broken)."
+      },
+      {
+        "q": "Since the automated spectrometer calibrated itself automatically upon startup, the graduate students ---- spend two hours adjusting the mirrors manually.",
+        "options": [
+          "must have",
+          "needn't have",
+          "didn't need to",
+          "might have",
+          "should have"
+        ],
+        "answer": 2,
+        "explanation": "Boşluktan sonra yalın fiil ('spend' — V1) geldiği ve öğrenciler iki saat harcamadığı için 'didn't need to' doğrudur."
+      },
+      {
+        "q": "The narrow mountain trail was coated in black ice; one careless step along the ridge ---- sent the entire climbing team plunging into the ravine.",
+        "options": [
+          "must have",
+          "should have",
+          "could have",
+          "needn't have",
+          "can't have"
+        ],
+        "answer": 2,
+        "explanation": "Gerçekleşmemiş büyük tehlike/olasılık ('düşürebilirdi ama neyse ki olmadı'): 'could have' (sent)."
+      },
+      {
+        "q": "The central archive ---- digitized the nineteenth-century census ledgers in-house, but outsourcing the task to a specialized lab proved significantly faster.",
+        "options": [
+          "shouldn't have",
+          "can't have",
+          "could have",
+          "needn't have",
+          "must have"
+        ],
+        "answer": 2,
+        "explanation": "Kurum içinde yapabilme imkânı varken dış kaynak seçildiği için gerçekleşmemiş seçenek: 'could have' (digitized)."
+      },
+      {
+        "q": "I ---- cooked such an elaborate four-course dinner; half the guests called at the last minute to say they had already eaten at the conference banquet.",
+        "options": [
+          "should have",
+          "needn't have",
+          "didn't need to",
+          "couldn't have",
+          "must have"
+        ],
+        "answer": 1,
+        "explanation": "Yemek yapılmış ('cooked' — V3) ama misafirler tok geldiği için buna gerek olmadığı anlaşılmış: 'needn't have'."
+      },
+      {
+        "q": "Under less restrictive trade quotas, domestic textile exporters ---- doubled their European market share during the late 1990s.",
+        "options": [
+          "needn't have",
+          "can't have",
+          "would have",
+          "shouldn't have",
+          "must have"
+        ],
+        "answer": 2,
+        "explanation": "'Under less restrictive trade quotas' (gizli Type 3 koşul: daha esnek kotalar altında) geçmişteki hayali sonucu verir: 'would have'."
+      },
+      {
+        "q": "We ---- hired a private translator for the Vienna negotiations because all four partner delegations turned out to be fluent in English.",
+        "options": [
+          "must have",
+          "needn't have",
+          "couldn't have",
+          "should have",
+          "didn't need to"
+        ],
+        "answer": 1,
+        "explanation": "Tercüman tutulmuş ('hired' — V3) fakat herkesin İngilizce bildiği ortaya çıkınca boşuna tutulduğu anlaşılmış: 'needn't have'."
+      },
+      {
+        "q": "Had the early warning buoys malfunctioned during the subsea tremor, coastal sirens ---- failed to alert residents in time.",
+        "options": [
+          "must have",
+          "needn't have",
+          "should have",
+          "can't have",
+          "would have"
+        ],
+        "answer": 4,
+        "explanation": "'Had the early warning buoys malfunctioned' Type 3 devrik koşul cümlesidir; ana cümlede 'would have' (failed) gerekir."
+      },
+      {
+        "q": "Because the provincial governor declared an official holiday on Thursday evening, commuters ---- brave the blizzard on Friday morning.",
+        "options": [
+          "should have",
+          "could have",
+          "must have",
+          "needn't have",
+          "didn't have to"
+        ],
+        "answer": 4,
+        "explanation": "Tatil önceden ilan edildiği için Cuma sabahı fırtınaya çıkmaları gerekmedi ve çıkmadılar ('brave' = V1): 'didn't have to'."
+      },
+      {
+        "q": "The intricate bronze gears inside the ancient shipwreck ---- by highly skilled Hellenistic metallurgists rather than by trial-and-error craftsmen.",
+        "options": [
+          "must have been forged",
+          "must have forged",
+          "needn't have been forged",
+          "couldn't have forged",
+          "should have forged"
+        ],
+        "answer": 0,
+        "explanation": "'By highly skilled Hellenistic metallurgists' pasif ipucudur ve bronz dişliler dövülen taraftır: Passive Perfect Modal 'must have been forged'."
+      },
+      {
+        "q": "Confidential psychiatric evaluations ---- on an unsecured public cloud folder; the hospital now faces massive regulatory fines.",
+        "options": [
+          "couldn't have been uploaded",
+          "must have been uploaded",
+          "shouldn't have been uploaded",
+          "shouldn't have uploaded",
+          "needn't have uploaded"
+        ],
+        "answer": 2,
+        "explanation": "Değerlendirmeler yüklenen (pasif) taraftadır ve ağır ceza doğuran bir hata eleştirilmektedir: 'shouldn't have been uploaded'."
+      },
+      {
+        "q": "When the midnight earthquake struck the quiet valley, nearly ninety percent of the townspeople ---- peacefully in their homes.",
+        "options": [
+          "must have been sleeping",
+          "needn't have been sleeping",
+          "can't have been sleeping",
+          "must have slept",
+          "should have been sleeping"
+        ],
+        "answer": 0,
+        "explanation": "'When the midnight earthquake struck' geçmişte belli bir anda devam etmekte olan eylem hakkında güçlü çıkarım gerektirir: 'must have been sleeping'."
+      },
+      {
+        "q": "The fragile Ottoman silk tapestries ---- in direct sunlight for decades; ultraviolet exposure has permanently bleached their crimson dyes.",
+        "options": [
+          "needn't have been displayed",
+          "ought not to have been displayed",
+          "must have been displayed",
+          "couldn't have been displayed",
+          "ought not to have displayed"
+        ],
+        "answer": 1,
+        "explanation": "Dokumalar sergilenen (pasif) tarafta olup renklerin kalıcı solması geçmişteki yanlış sergilemeyi eleştirir: 'ought not to have been displayed'."
+      },
+      {
+        "q": "The regional desalination facility ---- last October, yet supply-chain delays for high-pressure membranes pushed its inauguration back by eight months.",
+        "options": [
+          "was supposed to open",
+          "can't have opened",
+          "shouldn't have opened",
+          "must have opened",
+          "needn't have opened"
+        ],
+        "answer": 0,
+        "explanation": "Geçmişte açılması planlanan/beklenen ancak gecikme yüzünden açılmayan tesis: 'was supposed to open'."
+      },
+      {
+        "q": "Many urban planners now admit they would rather ---- extensive tram networks in the 1960s than paved over historic boulevards for expressways.",
+        "options": [
+          "have preserved",
+          "had preserved",
+          "preserved",
+          "be preserving",
+          "preserve"
+        ],
+        "answer": 0,
+        "explanation": "Aynı özne ('they') geçmişteki bir tercihi/pişmanlığı ('1960'larda korumayı tercih ederlerdi') anlatırken 'would rather + have + V3 (have preserved)' kullanılır."
+      },
+      {
+        "q": "The archaeological director would rather the field assistants ---- the fragile fresco fragments in situ until the conservation chemist arrived.",
+        "options": [
+          "have left",
+          "leave",
+          "left",
+          "had left",
+          "would leave"
+        ],
+        "answer": 3,
+        "explanation": "Farklı özneler ('the director' ≠ 'the field assistants') ve geçmiş olay ('until the chemist arrived') olduğu için 'would rather + Özne2 + had + V3 (had left)' doğrudur."
+      },
+      {
+        "q": "Judging by the deep tool marks inside the quarry, the granite blocks ---- away from the bedrock using wet wooden wedges that expanded overnight.",
+        "options": [
+          "may have been split",
+          "can't have split",
+          "needn't have split",
+          "may have split",
+          "should have split"
+        ],
+        "answer": 0,
+        "explanation": "Granit bloklar yarılan (pasif) taraftadır ve arkeolojik olasılık çıkarımı yapılmaktadır: 'may have been split'."
+      },
+      {
+        "q": "The security guard ---- closely at the radar monitor when the drone crossed the perimeter; otherwise, he would have triggered the alarm immediately.",
+        "options": [
+          "may have looked",
+          "can't have been looking",
+          "must have been looking",
+          "needn't have been looking",
+          "should have been looked"
+        ],
+        "answer": 1,
+        "explanation": "Alarmı hemen çalmadığına göre o anda monitöre dikkatle bakıyor olamaz: Continuous Negative Deduction 'can't have been looking'."
+      },
+      {
+        "q": "The coastal bridge ---- before the winter monsoon arrived, but prolonged steel shortages forced contractors to suspend work in November.",
         "options": [
           "must have been completed",
+          "shouldn't have been completed",
+          "was to have been completed",
           "can't have been completed",
-          "should have been completed",
-          "may have been completed",
           "needn't have been completed"
         ],
-        "answer": 1,
-        "explanation": "Büyük bir atölye gerektirdiğine göre tek bir heykeltıraş tarafından bitirilmiş olamaz; edilgen olumsuz çıkarım 'can't have been completed' doğrudur."
+        "answer": 2,
+        "explanation": "Önceden tamamlanması planlanmış ama çelik kıtlığı nedeniyle gerçekleşmemiş edilgen geçmiş plan: 'was to have been completed'."
       },
       {
-        "q": "The committee ---- the proposal unanimously, yet two senior delegates unexpectedly abstained during the final vote.",
+        "q": "The newly discovered exoplanet ---- formed in its current tight orbit; intense stellar radiation would have vaporized its icy core immediately.",
         "options": [
-          "could have endorsed",
-          "must have endorsed",
-          "can't have endorsed",
-          "needn't have endorsed",
-          "might endorse"
+          "should have been",
+          "may have been",
+          "needn't have been",
+          "couldn't have been",
+          "must have been"
+        ],
+        "answer": 3,
+        "explanation": "Yoğun radyasyon çekirdeği hemen buharlaştıracağı için mevcut yörüngesinde oluşmuş olamaz: 'couldn't have been' (formed)."
+      },
+      {
+        "q": "Clinical ethicists argue that the experimental gene therapy ---- tested more extensively on animal models before human volunteers were recruited.",
+        "options": [
+          "needn't have been",
+          "must have been",
+          "should have been",
+          "wouldn't have been",
+          "can't have been"
+        ],
+        "answer": 2,
+        "explanation": "İnsan gönüllülerden önce hayvan modellerinde daha kapsamlı test edilmiş olması gerekirdi (pasif eleştiri): 'should have been' (tested)."
+      },
+      {
+        "q": "The botanical samples ---- contaminated during transit, which could explain why two independent laboratories obtained contradictory DNA profiles.",
+        "options": [
+          "mustn't have been",
+          "can't have been",
+          "should have been",
+          "might have been",
+          "needn't have been"
+        ],
+        "answer": 3,
+        "explanation": "'Which could explain' belirsiz bir olasılık bildirir; örnekler kirletilen (pasif) tarafta olduğu için 'might have been' (contaminated) doğrudur."
+      },
+      {
+        "q": "The pilot ---- flying below the minimum safe altitude in zero-visibility fog; flight-recorder transcripts confirm he ignored three terrain warnings.",
+        "options": [
+          "must have been",
+          "can't have been",
+          "needn't have been",
+          "shouldn't have been",
+          "would rather have been"
+        ],
+        "answer": 3,
+        "explanation": "Sıfır görüşlü siste üç uyarıyı yoksayarak alçaktan uçması geçmişte süregelen hatalı davranıştır: 'shouldn't have been' (flying)."
+      },
+      {
+        "q": "Several rare medieval manuscripts ---- destroyed during the 1812 library fire had an alert archivist not smuggled them into a stone cellar overnight.",
+        "options": [
+          "must have been",
+          "should have been",
+          "would have been",
+          "can't have been",
+          "needn't have been"
+        ],
+        "answer": 2,
+        "explanation": "'Had an alert archivist not smuggled' Type 3 devrik koşuludur; el yazmaları yok olacak (pasif) tarafta olduğu için 'would have been' (destroyed) doğrudur."
+      },
+      {
+        "q": "The keynote speaker would prefer ---- the technical briefing in person yesterday rather than struggling with an unstable satellite connection.",
+        "options": [
+          "delivered",
+          "delivering",
+          "to deliver",
+          "to have delivered",
+          "having delivered"
+        ],
+        "answer": 3,
+        "explanation": "'Yesterday' geçmiş referansı olduğu için 'would prefer + to have + V3 (to have delivered)' geçmiş tercih yapısı doğrudur."
+      },
+      {
+        "q": "All emergency floodgates ---- inspected monthly under the 2018 safety code, yet audit logs revealed that three coastal sectors went unchecked for over a year.",
+        "options": [
+          "must have been",
+          "would rather be",
+          "can't have been",
+          "were supposed to be",
+          "needn't have been"
+        ],
+        "answer": 3,
+        "explanation": "Yönetmelik gereği aylık denetlenmeleri bekleniyordu/gerekiyordu ama denetlenmediler (pasif): 'were supposed to be' (inspected)."
+      },
+      {
+        "q": "Considering how exhausted the mountain rescue team looked at dawn, they ---- searching the icy ridge continuously throughout the entire night.",
+        "options": [
+          "can't have been",
+          "shouldn't have been",
+          "needn't have been",
+          "must have been",
+          "wouldn't have been"
+        ],
+        "answer": 3,
+        "explanation": "'Continuously throughout the entire night' + bitkin görünmeleri geçmişte süregelen eylem çıkarımı gerektirir: 'must have been' (searching)."
+      },
+      {
+        "q": "The ancient bronze inscriptions ---- deciphered decades earlier if linguistic scholars had recognized their close affinity with Luwian hieroglyphs.",
+        "options": [
+          "can't have been",
+          "could have been",
+          "shouldn't have been",
+          "must have been",
+          "needn't have been"
+        ],
+        "answer": 1,
+        "explanation": "Type 3 koşul ('if ... had recognized') + yazıtların çözülebilmesi (pasif imkân): 'could have been' (deciphered)."
+      },
+      {
+        "q": "The regional power grid ---- stabilized within minutes, yet outdated mechanical switches prevented operators from isolating the fault automatically.",
+        "options": [
+          "could have been",
+          "needn't have been",
+          "must have been",
+          "shouldn't have been",
+          "can't have been"
         ],
         "answer": 0,
-        "explanation": "'Yet' (ancak) ile zıtlık kurulduğu için geçmişte mümkün olup gerçekleşmeyen durum: 'could have endorsed' (oybirliğiyle onaylayabilirdi)."
+        "explanation": "'Yet outdated switches prevented...' dakikalar içinde dengelenebilme imkânının gerçekleşmediğini (pasif) anlatır: 'could have been' (stabilized)."
       },
       {
-        "q": "Seeing how fluently the diplomat addressed the assembly, she ---- intensive rhetorical training for many years.",
+        "q": "The retired diplomat would rather not ---- signed the ambiguous border protocol in 1994, as its vague wording sparked decades of legal disputes.",
         "options": [
-          "should have undergone",
-          "must have undergone",
-          "can't have undergone",
-          "needn't have undergone",
-          "could undergo"
+          "had",
+          "to have",
+          "be",
+          "have",
+          "having"
+        ],
+        "answer": 3,
+        "explanation": "Aynı özne olumsuz geçmiş tercih/pişmanlık: 'would rather not + have + V3 (signed)'."
+      },
+      {
+        "q": "The sunken galleon's oak hull ---- preserved so remarkably well unless the surrounding Black Sea bottom waters had remained completely devoid of oxygen.",
+        "options": [
+          "should have been",
+          "may have been",
+          "needn't have been",
+          "couldn't have been",
+          "must have been"
+        ],
+        "answer": 3,
+        "explanation": "Oksijensiz su olmasaydı ahşap gövdenin bu kadar iyi korunmuş olması imkânsızdı (pasif geçmiş koşul/imkânsızlık): 'couldn't have been' (preserved)."
+      },
+      {
+        "q": "Judging from the conflicting timestamps on the server backups, two separate technicians ---- modifying the encryption registry at the exact same moment.",
+        "options": [
+          "mustn't have been",
+          "should have been",
+          "needn't have been",
+          "may have been",
+          "can't have been"
+        ],
+        "answer": 3,
+        "explanation": "'At the exact same moment' (süreç) + çelişkili zaman damgalarına dayalı olasılık çıkarımı: 'may have been' (modifying)."
+      },
+      {
+        "q": "The historic stone bridge ---- reinforced with external steel trusses; noninvasive internal carbon-fiber rods would have protected its original silhouette.",
+        "options": [
+          "couldn't have been",
+          "needn't have been",
+          "may have been",
+          "must have been",
+          "should have been"
         ],
         "answer": 1,
-        "explanation": "Akıcı konuşması geçmişte yoğun eğitim aldığına dair güçlü kanıttır: 'must have undergone'."
+        "explanation": "Dış çelik kafeslerle güçlendirilmesine gerek yoktu (ama güçlendirildi), çünkü karbon fiber çubuklar orijinal silueti korurdu (pasif): 'needn't have been' (reinforced)."
       },
       {
-        "q": "The laboratory technicians ---- the contaminated samples immediately instead of storing them alongside sterile cultures.",
+        "q": "Although the volcanic eruption ---- entirely prevented, timely evacuation alerts ---- reduced civilian casualties by more than eighty percent.",
         "options": [
-          "ought to have discarded",
-          "couldn't have discarded",
-          "may have discarded",
-          "needn't have discarded",
-          "must discard"
+          "couldn't have been / would have",
+          "needn't have been / must have",
+          "may have been / can't have",
+          "should have been / needn't have",
+          "must have been / couldn't have"
         ],
         "answer": 0,
-        "explanation": "Geçmişte yapılması gerekip yapılmayan doğru davranış ('derhâl atmalıydılar') 'ought to have discarded' ile ifade edilir."
-      },
-      {
-        "q": "Although no written treaties survive, diplomatic gifts found in royal tombs indicate that the two empires ---- peaceful relations.",
-        "options": [
-          "may have maintained",
-          "should have maintained",
-          "couldn't maintain",
-          "needn't have maintained",
-          "would rather maintain"
-        ],
-        "answer": 0,
-        "explanation": "Yazılı antlaşma olmamasına rağmen hediyelerin bulunması geçmişe yönelik olasılık çıkarımı (may have maintained) gerektirir."
-      },
-      {
-        "q": "The bridge ---- during the 1999 tremor had engineers not retrofitted its steel suspension cables five years earlier.",
-        "options": [
-          "must have collapsed",
-          "would have collapsed",
-          "needn't have collapsed",
-          "can't have collapsed",
-          "should have collapsed"
-        ],
-        "answer": 1,
-        "explanation": "'Had engineers not retrofitted' (Type 3 devrik koşul) cümlesinin ana cümlesinde geçmişteki gerçekleşmemiş sonuç 'would have collapsed' olur."
+        "explanation": "Yanardağ patlaması tamamen önlenemezdi ('couldn't have been prevented' — pasif imkânsızlık), ancak zamanında uyarılar can kaybını %80'den fazla azaltırdı ('would have reduced')."
       }
     ]
   },
