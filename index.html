@@ -626,12 +626,13 @@
                                     <p class="text-slate-500">Yükleniyor...</p>
                                 </div>
                             </div>
-                            <div class="space-y-1">
+                            <div class="space-y-1.5">
                                 <div class="flex items-center justify-between">
-                                    <p class="text-[11px] font-semibold text-blue-300">👥 Kayıtlı Tüm Kullanıcılar &amp; İstatistikleri:</p>
+                                    <p class="text-[11px] font-semibold text-blue-300">👥 Kayıtlı Tüm Kullanıcılar &amp; Kimlik/İstatistikleri:</p>
                                     <button onclick="exportRegisteredUsersJson()" class="text-[10px] font-bold text-emerald-400 underline">📥 JSON İndir</button>
                                 </div>
-                                <div id="adm-users-list" class="max-h-48 overflow-y-auto space-y-1 text-[11px] text-slate-300 bg-surface rounded-lg p-2 border border-slate-800">
+                                <input id="adm-user-search" oninput="filterAdminRegisteredUsers()" type="text" placeholder="İsim, @kullaniciadi, şehir veya IP ara..." class="w-full bg-surface border border-slate-700 rounded-lg px-2.5 py-1.5 text-[11px] text-white focus:outline-none focus:border-blue-500">
+                                <div id="adm-users-list" class="max-h-64 overflow-y-auto space-y-1.5 text-[11px] text-slate-300 bg-surface rounded-lg p-2 border border-slate-800">
                                     <p class="text-slate-500">Henüz kayıtlı kullanıcı yok.</p>
                                 </div>
                             </div>
@@ -652,7 +653,7 @@
                         <div class="bg-oled rounded-xl p-3 border border-slate-800 space-y-2.5">
                             <div class="flex items-center justify-between">
                                 <p class="text-xs font-bold text-purple-400">5. Havuz &amp; Okuma İçerik Sayıları (Sadece Yönetici)</p>
-                                <button onclick="updateAdminInventoryCounts()" class="tactile px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-purple-300 text-[11px] font-bold border border-slate-700">
+                                <button onclick="updateAdminInventoryCounts(true)" class="tactile px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-purple-300 text-[11px] font-bold border border-slate-700">
                                     🔄 Güncelle
                                 </button>
                             </div>
@@ -665,7 +666,7 @@
                                 <div class="bg-surface rounded-lg p-2 border border-slate-800 text-center">
                                     <p class="text-[10px] text-slate-400">Örnek Cümle Havuzu</p>
                                     <p id="adm-inv-sentences" class="text-base font-extrabold text-emerald-400 mt-0.5">0 / 5000</p>
-                                    <p class="text-[9px] text-slate-500 mt-0.5">Benzersiz kayıtlı</p>
+                                    <p id="adm-inv-sentences-sub" class="text-[9px] text-slate-500 mt-0.5">Ortak bulut havuzu</p>
                                 </div>
                                 <div class="bg-surface rounded-lg p-2 border border-slate-800 text-center">
                                     <p class="text-[10px] text-slate-400">📰 Haberler</p>
@@ -948,7 +949,7 @@
         // =========================================================================
         let MASTER_VOCAB_DATASET = [];
         const STORAGE_KEYS = {
-            VOCAB: "ydsmaster_vocab_v34_4809",
+            VOCAB: "ydsmaster_vocab_v43_5045",
             STATS: "ydsmaster_stats_v3",
             SAVED_SENT: "ydsmaster_saved_sent_v3",
             STARRED_READ: "ydsmaster_starred_read_v3",
@@ -1042,6 +1043,7 @@
 
             try {
                 const rawVocab = localStorage.getItem(STORAGE_KEYS.VOCAB)
+                    || localStorage.getItem("ydsmaster_vocab_v34_4809")
                     || localStorage.getItem("ydsmaster_vocab_v3_2672")
                     || localStorage.getItem("ydsmaster_vocab_v3_2602");
                 if (rawVocab) {
@@ -1187,6 +1189,9 @@
             document.getElementById("main-content").scrollTop = 0;
             if (tabName === "reading" && navigator.onLine) {
                 fetchLiveNewsFeeds(true);
+            }
+            if (tabName === "sentences" && navigator.onLine && typeof _syncCloudSentencesPool === "function") {
+                _syncCloudSentencesPool();
             }
         }
 
@@ -1399,6 +1404,7 @@
             }
 
             saveStats();
+            if (typeof syncAccountProgressToCloud === "function") syncAccountProgressToCloud(true);
             updateHeaderAndProfileStats();
 
             currentQuestion.options.forEach((opt, i) => {
@@ -1959,13 +1965,86 @@
         }
 
         // =========================================================================
-        // 9. TAB 2: DYNAMIC YDS SENTENCES GENERATOR + 5000-CAP UNIQUE STORAGE
+        // 9. TAB 2: DYNAMIC YDS SENTENCES GENERATOR (5,000-CAP + INDEXEDDB + PARTIAL CLOUD SYNC)
         // =========================================================================
         const MAX_SENTENCE_POOL = 5000;
-        const SENTENCE_POOL_KEY = "ydsmaster_sentence_pool_v37";
+        const MAX_SENTENCES_PER_WORD = 2;
+        const CLOUD_PARTIAL_BATCH_SIZE = 35; // Kota dostu: her seferde rastgele 30-50 cümle çekimi
+        const SENTENCE_POOL_KEY = "ydsmaster_sentence_pool_v37"; // Eski localStorage göçü için korunur
+        const SENTENCE_IDB_NAME = "ydsmaster_sentences_idb_v1";
+        const SENTENCE_IDB_STORE = "pool";
+        const SENTENCE_IDB_RECORD_KEY = "all_sentences";
+
         let INITIAL_SENTENCES_DATASET = [];
         let sentencesPool = [];
         let activeSentences = [];
+        let _sentencePoolLoaded = false;
+        let cloudSentenceTotalCount = 0;
+        let cloudSentenceKeysCache = [];
+
+        // Fast O(1) uniqueness indices (scale smoothly up to 5,000 sentences on mobile)
+        let _sentExactSet = new Set();
+        let _sentSigSet = new Set();
+        let _sentWordCountMap = new Map();
+
+        function _rebuildSentenceIndices() {
+            _sentExactSet = new Set();
+            _sentSigSet = new Set();
+            _sentWordCountMap = new Map();
+            for (let i = 0; i < sentencesPool.length; i++) {
+                const s = sentencesPool[i];
+                if (!s || !s.en) continue;
+                _sentExactSet.add(s.en.trim().toLowerCase());
+                if (s.sig) _sentSigSet.add(s.sig);
+                const wl = String(s.word || "").trim().toLowerCase();
+                if (wl) _sentWordCountMap.set(wl, (_sentWordCountMap.get(wl) || 0) + 1);
+            }
+        }
+
+        function _openSentenceIdb() {
+            return new Promise((resolve, reject) => {
+                if (!("indexedDB" in window)) return reject(new Error("No IndexedDB"));
+                const req = indexedDB.open(SENTENCE_IDB_NAME, 1);
+                req.onupgradeneeded = (ev) => {
+                    const db = ev.target.result;
+                    if (!db.objectStoreNames.contains(SENTENCE_IDB_STORE)) {
+                        db.createObjectStore(SENTENCE_IDB_STORE);
+                    }
+                };
+                req.onsuccess = () => resolve(req.result);
+                req.onerror = () => reject(req.error || new Error("IDB open failed"));
+            });
+        }
+
+        async function _idbReadSentences() {
+            try {
+                const db = await _openSentenceIdb();
+                return await new Promise((resolve) => {
+                    const tx = db.transaction(SENTENCE_IDB_STORE, "readonly");
+                    const store = tx.objectStore(SENTENCE_IDB_STORE);
+                    const req = store.get(SENTENCE_IDB_RECORD_KEY);
+                    req.onsuccess = () => resolve(Array.isArray(req.result) ? req.result : []);
+                    req.onerror = () => resolve([]);
+                });
+            } catch (e) {
+                return [];
+            }
+        }
+
+        async function _idbWriteSentences(list) {
+            try {
+                const db = await _openSentenceIdb();
+                return await new Promise((resolve) => {
+                    const tx = db.transaction(SENTENCE_IDB_STORE, "readwrite");
+                    const store = tx.objectStore(SENTENCE_IDB_STORE);
+                    store.put(list, SENTENCE_IDB_RECORD_KEY);
+                    tx.oncomplete = () => resolve(true);
+                    tx.onerror = () => resolve(false);
+                });
+            } catch (e) {
+                return false;
+            }
+        }
 
         function _tokenizeForSimilarity(str) {
             const stop = new Set(["the","a","an","of","to","in","on","at","for","by","with","as","is","are","was","were","be","been","have","has","had","that","which","who","and","or","but","from","over","across","during","into","their","its","this","these","those","can","may","must","will","would","should"]);
@@ -1988,29 +2067,52 @@
             return union === 0 ? 0 : inter / union;
         }
 
-        function _isTooSimilarToPool(candidateEn, candidateWord, existingPool) {
+        // Fast hybrid check: O(1) exact/signature/word-cap against full 25K pool + Jaccard against recent 60 & current batch
+        function _isTooSimilarFast(candidateEn, candidateWord, candidateSig, currentBatch) {
             const normEn = candidateEn.trim().toLowerCase();
+            if (_sentExactSet.has(normEn)) return true;
+            if (candidateSig && _sentSigSet.has(candidateSig)) return true;
+
+            const wLow = String(candidateWord || "").trim().toLowerCase();
+            if (wLow && (_sentWordCountMap.get(wLow) || 0) >= MAX_SENTENCES_PER_WORD) return true;
+
             const candTokens = _tokenizeForSimilarity(normEn);
-            const candWordLow = String(candidateWord || "").trim().toLowerCase();
-            for (let i = 0; i < existingPool.length; i++) {
-                const ex = existingPool[i];
+            // Check current batch (never repeat same word or similar structure inside same 6 cards)
+            for (let i = 0; i < currentBatch.length; i++) {
+                const ex = currentBatch[i];
                 if (!ex || !ex.en) continue;
-                const exEn = ex.en.trim().toLowerCase();
-                if (exEn === normEn) return true;
-                if (String(ex.word || "").trim().toLowerCase() === candWordLow) return true;
-                if (!ex._tokens) ex._tokens = _tokenizeForSimilarity(exEn);
-                if (_jaccardSimilarity(candTokens, ex._tokens) >= 0.45) return true;
+                if (ex.en.trim().toLowerCase() === normEn) return true;
+                if (String(ex.word || "").trim().toLowerCase() === wLow) return true;
+                if (candidateSig && ex.sig === candidateSig) return true;
+                if (!ex._tokens) ex._tokens = _tokenizeForSimilarity(ex.en);
+                if (_jaccardSimilarity(candTokens, ex._tokens) >= 0.38) return true;
+            }
+
+            // Check recent 60 sentences in pool for lexical diversity
+            const windowLimit = Math.min(sentencesPool.length, 60);
+            for (let i = 0; i < windowLimit; i++) {
+                const ex = sentencesPool[i];
+                if (!ex || !ex.en) continue;
+                if (!ex._tokens) ex._tokens = _tokenizeForSimilarity(ex.en);
+                if (_jaccardSimilarity(candTokens, ex._tokens) >= 0.42) return true;
             }
             return false;
         }
 
-        function _loadSentencePool() {
-            let stored = [];
+        async function _loadSentencePool() {
+            if (_sentencePoolLoaded) return;
+            _sentencePoolLoaded = true;
+
+            // 1. Read from IndexedDB (supports 5,000 sentences cleanly)
+            let idbStored = await _idbReadSentences();
+
+            // 2. Migrate any legacy sentences from localStorage if present
+            let legacyStored = [];
             try {
                 const raw = localStorage.getItem(SENTENCE_POOL_KEY);
                 if (raw) {
                     const parsed = JSON.parse(raw);
-                    if (Array.isArray(parsed)) stored = parsed;
+                    if (Array.isArray(parsed)) legacyStored = parsed;
                 }
             } catch (e) {}
 
@@ -2029,176 +2131,369 @@
                             level: s.level || "C1",
                             en: s.en,
                             tr: s.tr || "",
-                            breakdown: Array.isArray(s.breakdown) ? s.breakdown : []
+                            breakdown: Array.isArray(s.breakdown) ? s.breakdown : [],
+                            sig: s.sig || "",
+                            createdAt: s.createdAt || 0,
+                            createdBy: s.createdBy || ""
                         });
                     }
                 }
             };
+
+            addUnique(idbStored);
+            addUnique(legacyStored);
             addUnique(INITIAL_SENTENCES_DATASET);
-            addUnique(stored);
+
             sentencesPool = merged;
+            _rebuildSentenceIndices();
+
+            // Save migrated pool into IndexedDB and free up localStorage space
+            if (legacyStored.length > 0 && sentencesPool.length > 0) {
+                const ok = await _idbWriteSentences(sentencesPool);
+                if (ok) {
+                    try { localStorage.removeItem(SENTENCE_POOL_KEY); } catch (e) {}
+                }
+            }
             _updateSentencePoolBadge();
         }
 
-        function _saveSentencePool() {
-            try {
-                const clean = sentencesPool.slice(0, MAX_SENTENCE_POOL).map(s => ({
-                    id: s.id,
-                    word: s.word,
-                    trWord: s.trWord,
-                    level: s.level,
-                    en: s.en,
-                    tr: s.tr,
-                    breakdown: s.breakdown
-                }));
-                localStorage.setItem(SENTENCE_POOL_KEY, JSON.stringify(clean));
-            } catch (e) {}
+        async function _saveSentencePool(newlyGenerated = []) {
+            const clean = sentencesPool.slice(0, MAX_SENTENCE_POOL).map(s => ({
+                id: s.id,
+                word: s.word,
+                trWord: s.trWord,
+                level: s.level,
+                en: s.en,
+                tr: s.tr,
+                breakdown: s.breakdown,
+                sig: s.sig || "",
+                createdAt: s.createdAt || Date.now(),
+                createdBy: s.createdBy || ""
+            }));
+
+            const idbOk = await _idbWriteSentences(clean);
+            if (!idbOk) {
+                // Fallback only if IndexedDB is blocked (store compact recent subset in localStorage)
+                try {
+                    localStorage.setItem(SENTENCE_POOL_KEY, JSON.stringify(clean.slice(0, 600)));
+                } catch (e) {}
+            }
+
+            _rebuildSentenceIndices();
             _updateSentencePoolBadge();
+
+            if (Array.isArray(newlyGenerated) && newlyGenerated.length > 0 && navigator.onLine) {
+                const fbUrl = await _ensureFirebaseUrlResolved();
+                if (fbUrl) {
+                    const patchObj = {};
+                    const author = (typeof currentAuthAccount !== "undefined" && currentAuthAccount && currentAuthAccount.username)
+                        ? currentAuthAccount.username
+                        : "guest";
+                    newlyGenerated.forEach(s => {
+                        const safeKey = String(s.id || "").replace(/[.#$\[\]\/]/g, "_");
+                        if (safeKey) {
+                            patchObj[safeKey] = {
+                                id: s.id,
+                                word: s.word,
+                                trWord: s.trWord,
+                                level: s.level,
+                                en: s.en,
+                                tr: s.tr,
+                                breakdown: s.breakdown || [],
+                                sig: s.sig || "",
+                                createdAt: s.createdAt || Date.now(),
+                                createdBy: s.createdBy || author
+                            };
+                        }
+                    });
+                    try {
+                        const res = await fetch(`${fbUrl}/ydsmaster_sentences.json`, {
+                            method: "PATCH",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify(patchObj)
+                        });
+                        if (res && res.ok) {
+                            const addedKeys = Object.keys(patchObj);
+                            const existingSet = new Set(cloudSentenceKeysCache);
+                            addedKeys.forEach(k => {
+                                if (!existingSet.has(k)) {
+                                    cloudSentenceKeysCache.push(k);
+                                    existingSet.add(k);
+                                }
+                            });
+                            cloudSentenceTotalCount = Math.max(cloudSentenceTotalCount, cloudSentenceKeysCache.length);
+                            _updateSentencePoolBadge();
+                        }
+                    } catch (e) {}
+                }
+            }
+        }
+
+        // Quota-friendly Partial/Random Sync:
+        // 1) Reads ONLY key index (?shallow=true) to get exact cloud total without downloading 17.5 MB
+        // 2) Fetches only a random batch of 30-50 missing sentences (default 35)
+        async function _syncCloudSentencesPool(seedInitialIfEmpty = false, batchLimit = CLOUD_PARTIAL_BATCH_SIZE) {
+            const fbUrl = await _ensureFirebaseUrlResolved();
+            if (!fbUrl || !navigator.onLine) return 0;
+            try {
+                const shallowRes = await fetchWithTimeout(`${fbUrl}/ydsmaster_sentences.json?shallow=true`, 4500);
+                if (!shallowRes || !shallowRes.ok) return 0;
+                const keyMap = await shallowRes.json();
+                const allKeys = (keyMap && typeof keyMap === "object") ? Object.keys(keyMap) : [];
+                cloudSentenceKeysCache = allKeys;
+                cloudSentenceTotalCount = allKeys.length;
+
+                if (allKeys.length === 0 && seedInitialIfEmpty && sentencesPool.length > 0) {
+                    await _saveSentencePool(sentencesPool.slice(0, 12));
+                    return 0;
+                }
+
+                const localIdSet = new Set(sentencesPool.map(s => String(s.id || "").replace(/[.#$\[\]\/]/g, "_")));
+                const missingKeys = allKeys.filter(k => !localIdSet.has(k));
+
+                if (missingKeys.length === 0) {
+                    _updateSentencePoolBadge();
+                    return 0;
+                }
+
+                // Pick random 35 (30-50) keys to download
+                const sampleSize = Math.min(batchLimit, missingKeys.length, Math.max(0, MAX_SENTENCE_POOL - sentencesPool.length));
+                if (sampleSize <= 0) {
+                    _updateSentencePoolBadge();
+                    return 0;
+                }
+                const shuffledKeys = [...missingKeys].sort(() => Math.random() - 0.5).slice(0, sampleSize);
+
+                const fetched = [];
+                let cursor = 0;
+                const worker = async () => {
+                    while (cursor < shuffledKeys.length) {
+                        const k = shuffledKeys[cursor++];
+                        try {
+                            const r = await fetchWithTimeout(`${fbUrl}/ydsmaster_sentences/${encodeURIComponent(k)}.json`, 3500);
+                            if (r && r.ok) {
+                                const obj = await r.json();
+                                if (obj && obj.en) fetched.push(obj);
+                            }
+                        } catch (e) {}
+                    }
+                };
+                await Promise.all([worker(), worker(), worker(), worker(), worker()]);
+
+                let addedCount = 0;
+                for (const s of fetched) {
+                    if (sentencesPool.length >= MAX_SENTENCE_POOL) break;
+                    const normEn = s.en.trim().toLowerCase();
+                    if (!_sentExactSet.has(normEn)) {
+                        _sentExactSet.add(normEn);
+                        sentencesPool.push({
+                            id: s.id || ("SP_C_" + sentencesPool.length + "_" + Date.now().toString(36)),
+                            word: s.word || "",
+                            trWord: s.trWord || "",
+                            level: s.level || "C1",
+                            en: s.en,
+                            tr: s.tr || "",
+                            breakdown: Array.isArray(s.breakdown) ? s.breakdown : [],
+                            sig: s.sig || "",
+                            createdAt: s.createdAt || 0,
+                            createdBy: s.createdBy || ""
+                        });
+                        addedCount++;
+                    }
+                }
+
+                if (addedCount > 0) {
+                    await _saveSentencePool([]);
+                } else {
+                    _updateSentencePoolBadge();
+                }
+                return addedCount;
+            } catch (e) {
+                return 0;
+            }
         }
 
         function _updateSentencePoolBadge() {
             const el = document.getElementById("sent-pool-count");
-            if (el) el.textContent = sentencesPool.length;
-            if (typeof updateAdminInventoryCounts === "function") updateAdminInventoryCounts();
+            const effectiveCount = Math.max(cloudSentenceTotalCount, sentencesPool.length);
+            if (el) el.textContent = effectiveCount;
+            if (typeof updateAdminInventoryCounts === "function") updateAdminInventoryCounts(false);
         }
 
-        function buildDiverseAcademicSentence(item, tplIdx) {
+        // High-Diversity Combinatorial Academic Sentence Engine (Supports 5,000 distinct YDS sentences)
+        const _SENT_SUBJECTS = [
+            { en: "Marine biologists", tr: "Deniz biyologları" },
+            { en: "Urban economists", tr: "Kent iktisatçıları" },
+            { en: "Clinical neurologists", tr: "Klinik nörologlar" },
+            { en: "Geothermal engineers", tr: "Jeotermal mühendisleri" },
+            { en: "Constitutional jurists", tr: "Anayasa hukukçuları" },
+            { en: "Atmospheric physicists", tr: "Atmosfer fizikçileri" },
+            { en: "Epidemiological researchers", tr: "Epidemiyoloji araştırmacıları" },
+            { en: "Archaeological conservators", tr: "Arkeolojik konservatörler" },
+            { en: "Agronomy specialists", tr: "Tarım uzmanları" },
+            { en: "Cybersecurity architects", tr: "Siber güvenlik mimarları" },
+            { en: "Demographic analysts", tr: "Demografi analistleri" },
+            { en: "Observational astrophysicists", tr: "Gözlemsel astrofizikçiler" },
+            { en: "Ecological planners", tr: "Ekolojik planlamacılar" },
+            { en: "Monetary policymakers", tr: "Para politikası yapıcıları" },
+            { en: "Cognitive psychologists", tr: "Bilişsel psikologlar" },
+            { en: "Biomedical ethicists", tr: "Biyomedikal etik uzmanları" }
+        ];
+
+        const _SENT_MODIFIERS = [
+            { en: "over the past two decades", tr: "son yirmi yılda" },
+            { en: "during periods of fiscal volatility", tr: "mali dalgalanma dönemlerinde" },
+            { en: "across fragmented coastal basins", tr: "parçalanmış kıyı havzalarında" },
+            { en: "under strict international protocols", tr: "sıkı uluslararası protokoller altında" },
+            { en: "in response to rapid demographic shifts", tr: "hızlı demografik değişimlere yanıt olarak" },
+            { en: "within dense metropolitan corridors", tr: "yoğun metropol koridorları içinde" },
+            { en: "following longitudinal field trials", tr: "uzun süreli saha deneylerinin ardından" },
+            { en: "prior to large-scale commercial deployment", tr: "geniş ölçekli ticari kullanımdan önce" },
+            { en: "amid accelerating climatic anomalies", tr: "hızlanan iklim anormallikleri ortasında" },
+            { en: "throughout multi-center clinical reviews", tr: "çok merkezli klinik incelemeler boyunca" },
+            { en: "across emerging digital infrastructures", tr: "gelişmekte olan dijital altyapılar genelinde" },
+            { en: "during transitional regulatory phases", tr: "geçiş niteliğindeki düzenleme aşamalarında" }
+        ];
+
+        function buildDiverseAcademicSentence(item, subjIdx, frameIdx, modIdx) {
             const w = item.en;
             const tr = item.tr;
-            const t = item.type;
+            const t = item.type || "Kelime";
+            const subj = _SENT_SUBJECTS[subjIdx % _SENT_SUBJECTS.length];
+            const mod = _SENT_MODIFIERS[modIdx % _SENT_MODIFIERS.length];
 
-            const verbTemplates = [
+            const verbFrames = [
                 {
-                    en: `Marine biologists routinely ${w} subtle thermal shifts across deep-ocean currents.`,
-                    tr: `Deniz biyologları derin okyanus akıntılarındaki ince termal değişimleri düzenli olarak "${tr}" biçiminde ele almaktadır.`
+                    en: `${subj.en} routinely ${w} subtle structural shifts ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} ince yapısal değişimleri düzenli olarak "${tr}" yönünde ele almaktadır.`
                 },
                 {
-                    en: `Municipal planners aim to ${w} urban congestion through integrated rail corridors.`,
-                    tr: `Belediye planlamacıları, entegre raylı koridorlar aracılığıyla kentsel sıkışıklığı "${tr}" hedefine ulaşmaya çalışmaktadır.`
+                    en: `${subj.en} seek to ${w} systemic risks ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} sistematik riskleri "${tr}" amacını taşımaktadır.`
                 },
                 {
-                    en: `Historians frequently ${w} archival trade ledgers to trace medieval maritime commerce.`,
-                    tr: `Tarihçiler, Orta Çağ deniz ticaretinin izini sürmek için arşiv ticaret defterlerini sıkça "${tr}" amacıyla kullanır.`
+                    en: `Recent studies show that ${subj.en.toLowerCase()} must ${w} competing constraints ${mod}.`,
+                    tr: `Son çalışmalar, ${subj.tr.toLowerCase()}nın ${mod.tr} birbiriyle çelişen kısıtları "${tr}" zorunda olduğunu göstermektedir.`
                 },
                 {
-                    en: `Modern clinical trials strive to ${w} adverse side effects while maximizing therapeutic efficacy.`,
-                    tr: `Modern klinik deneyler, tedavi etkinliğini en üst düzeye çıkarırken olumsuz yan etkileri "${tr}" için çaba göstermektedir.`
+                    en: `To safeguard long-term stability, ${subj.en.toLowerCase()} frequently ${w} empirical evidence ${mod}.`,
+                    tr: `Uzun vadeli istikrarı korumak için ${subj.tr.toLowerCase()}, ${mod.tr} deneysel kanıtları sıkça "${tr}" biçiminde kullanır.`
                 },
                 {
-                    en: `Renewable grid operators must ${w} intermittent solar output during winter peaks.`,
-                    tr: `Yenilenebilir şebeke operatörleri, kış zirvelerinde kesintili güneş enerjisi üretimini "${tr}" zorundadır.`
+                    en: `${subj.en} have struggled to ${w} persistent operational bottlenecks ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} süregelen operasyonel darboğazları "${tr}" konusunda zorlanmıştır.`
                 },
                 {
-                    en: `Cognitive neuroscientists ${w} bilingual speech patterns to map executive brain circuits.`,
-                    tr: `Bilişsel nörobilimciler, yürütücü beyin devrelerini haritalamak için iki dilli konuşma örüntülerini "${tr}" şeklinde inceler.`
-                },
-                {
-                    en: `International treaties seek to ${w} cross-border pollution in shared river basins.`,
-                    tr: `Uluslararası antlaşmalar, ortak nehir havzalarındaki sınır ötesi kirliliği "${tr}" amacı taşımaktadır.`
-                },
-                {
-                    en: `Agricultural agronomists ${w} drought-tolerant grain varieties to safeguard food supplies.`,
-                    tr: `Tarım uzmanları, gıda arzını güvence altına almak için kuraklığa dayanıklı tahıl çeşitlerini "${tr}" yönünde değerlendirmektedir.`
+                    en: `Independent panels urge ${subj.en.toLowerCase()} to ${w} legacy standards ${mod}.`,
+                    tr: `Bağımsız kurullar, ${subj.tr.toLowerCase()}nı ${mod.tr} eski standartları "${tr}" konusunda teşvik etmektedir.`
                 }
             ];
 
-            const adjTemplates = [
+            const adjFrames = [
                 {
-                    en: `Geologists warned that ${w} seismic anomalies require immediate infrastructure reinforcement.`,
-                    tr: `Jeologlar, "${tr}" sismik anormalliklerin acil altyapı güçlendirmesi gerektirdiği konusunda uyardı.`
+                    en: `${subj.en} warned that ${w} patterns require immediate policy reassessment ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} "${tr}" örüntülerin acil politika değerlendirmesi gerektirdiği konusunda uyardı.`
                 },
                 {
-                    en: `Economists observed a ${w} divergence between rural productivity and metropolitan wages.`,
-                    tr: `İktisatçılar, kırsal verimlilik ile metropol ücretleri arasında "${tr}" bir ayrışma gözlemledi.`
+                    en: `${subj.en} documented a ${w} divergence in baseline indicators ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} temel göstergelerde "${tr}" bir ayrışma belgeledi.`
                 },
                 {
-                    en: `Oncologists emphasized that ${w} diagnostic screening dramatically improves survival rates.`,
-                    tr: `Onkologlar, "${tr}" tanı taramalarının hayatta kalma oranlarını çarpıcı biçimde artırdığını vurguladı.`
+                    en: `According to ${subj.en.toLowerCase()}, ${w} safeguards remain indispensable ${mod}.`,
+                    tr: `${subj.tr}na göre, ${mod.tr} "${tr}" önlemler vazgeçilmez olmayı sürdürmektedir.`
                 },
                 {
-                    en: `Anthropologists documented ${w} burial customs across ancient Anatolian settlements.`,
-                    tr: `Antropologlar, antik Anadolu yerleşimlerinde "${tr}" defin geleneklerini belgeledi.`
+                    en: `${subj.en} observed ${w} fluctuations across comparative datasets ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} karşılaştırmalı veri setlerinde "${tr}" dalgalanmalar gözlemledi.`
                 },
                 {
-                    en: `Cybersecurity analysts identified ${w} vulnerabilities within legacy banking software.`,
-                    tr: `Siber güvenlik analistleri, eski bankacılık yazılımlarında "${tr}" zafiyetler tespit etti.`
+                    en: `Even experienced ${subj.en.toLowerCase()} rarely anticipate such ${w} outcomes ${mod}.`,
+                    tr: `Deneyimli ${subj.tr.toLowerCase()} bile ${mod.tr} bu denli "${tr}" sonuçları nadiren öngörür.`
                 },
                 {
-                    en: `Botanists discovered ${w} alpine flora thriving above the glacial snowline.`,
-                    tr: `Botanikçiler, buzul kar sınırının üzerinde gelişen "${tr}" alp bitki örtüsü keşfetti.`
+                    en: `${subj.en} emphasized that ${w} reforms significantly enhance institutional resilience ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} "${tr}" reformların kurumsal dayanıklılığı belirgin biçimde artırdığını vurguladı.`
                 }
             ];
 
-            const advTemplates = [
+            const advFrames = [
                 {
-                    en: `Arctic permafrost layers have thawed ${w} over the last two decades.`,
-                    tr: `Arktik permafrost katmanları son yirmi yılda "${tr}" çözülmüştür.`
+                    en: `Key indicators monitored by ${subj.en.toLowerCase()} have shifted ${w} ${mod}.`,
+                    tr: `${subj.tr} tarafından izlenen temel göstergeler ${mod.tr} "${tr}" değişmiştir.`
                 },
                 {
-                    en: `Global semiconductor supply chains recovered ${w} following regional trade adjustments.`,
-                    tr: `Küresel yarı iletken tedarik zincirleri, bölgesel ticaret düzenlemelerinin ardından "${tr}" toparlandı.`
+                    en: `${subj.en} confirmed that regional adoption expanded ${w} ${mod}.`,
+                    tr: `${subj.tr}, bölgesel benimsenmenin ${mod.tr} "${tr}" genişlediğini doğruladı.`
                 },
                 {
-                    en: `Antibiotic resistance has spread ${w} among densely populated hospital wards.`,
-                    tr: `Antibiyotik direnci, yoğun nüfuslu hastane servislerinde "${tr}" yayılmıştır.`
+                    en: `Performance metrics evaluated by ${subj.en.toLowerCase()} declined ${w} ${mod}.`,
+                    tr: `${subj.tr} tarafından değerlendirilen performans ölçütleri ${mod.tr} "${tr}" azaldı.`
                 },
                 {
-                    en: `Autonomous robotics transformed industrial assembly lines ${w} within a single generation.`,
-                    tr: `Otonom robotik sistemler, tek bir nesil içinde endüstriyel montaj hatlarını "${tr}" dönüştürdü.`
+                    en: `${subj.en} noted that complex systems adapt ${w} ${mod}.`,
+                    tr: `${subj.tr}, karmaşık sistemlerin ${mod.tr} "${tr}" uyum sağladığını belirtti.`
                 },
                 {
-                    en: `Public transit ridership declined ${w} during prolonged extreme weather events.`,
-                    tr: `Uzun süreli aşırı hava olayları sırasında toplu taşıma kullanımı "${tr}" azaldı.`
+                    en: `Cross-border models reviewed by ${subj.en.toLowerCase()} diverged ${w} ${mod}.`,
+                    tr: `${subj.tr} tarafından incelenen sınır ötesi modeller ${mod.tr} "${tr}" farklılaştı.`
+                },
+                {
+                    en: `${subj.en} demonstrated that vulnerable networks recover ${w} ${mod}.`,
+                    tr: `${subj.tr}, kırılgan ağların ${mod.tr} "${tr}" toparlandığını ortaya koydu.`
                 }
             ];
 
-            const nounTemplates = [
+            const nounFrames = [
                 {
-                    en: `Diplomatic negotiations stalled due to disagreements over ${w} in maritime zones.`,
-                    tr: `Diplomatik müzakereler, deniz bölgelerindeki "${tr}" konusundaki anlaşmazlıklar nedeniyle duraksadı.`
+                    en: `${subj.en} underscored the decisive role of ${w} ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} "${tr}" unsurunun belirleyici rolünü vurguladı.`
                 },
                 {
-                    en: `Longitudinal pediatric studies underscore the importance of ${w} in early literacy.`,
-                    tr: `Uzun süreli pediatrik çalışmalar, erken okuryazarlıkta "${tr}" unsurunun önemini vurgulamaktadır.`
+                    en: `Comprehensive audits by ${subj.en.toLowerCase()} revealed growing concern over ${w} ${mod}.`,
+                    tr: `${subj.tr} tarafından yapılan kapsamlı denetimler, ${mod.tr} "${tr}" konusunda artan endişeyi ortaya çıkardı.`
                 },
                 {
-                    en: `Astrophysicists rely on orbital spectroscopy to measure ${w} in distant exoplanets.`,
-                    tr: `Astrofizikçiler, uzak ötegezegenlerdeki "${tr}" durumunu ölçmek için yörünge spektroskopisine dayanır.`
+                    en: `${subj.en} rely on quantitative benchmarks to evaluate ${w} ${mod}.`,
+                    tr: `${subj.tr}, ${mod.tr} "${tr}" kavramını değerlendirmek için nicel ölçütlere dayanır.`
                 },
                 {
-                    en: `Constitutional scholars debated the legal boundaries of ${w} in digital governance.`,
-                    tr: `Anayasa hukukçuları, dijital yönetişimde "${tr}" kavramının yasal sınırlarını tartıştı.`
+                    en: `International frameworks developed by ${subj.en.toLowerCase()} prioritize ${w} ${mod}.`,
+                    tr: `${subj.tr} tarafından geliştirilen uluslararası çerçeveler ${mod.tr} "${tr}" konusuna öncelik vermektedir.`
                 },
                 {
-                    en: `Ecological restoration initiatives prioritize ${w} across fragmented woodland habitats.`,
-                    tr: `Ekolojik restorasyon girişimleri, parçalanmış orman yaşam alanlarında "${tr}" konusuna öncelik vermektedir.`
+                    en: `${subj.en} linked long-term institutional trust directly to ${w} ${mod}.`,
+                    tr: `${subj.tr}, uzun vadeli kurumsal güveni ${mod.tr} doğrudan "${tr}" ile ilişkilendirdi.`
                 },
                 {
-                    en: `Behavioral economists linked household savings rates directly to ${w} during inflationary periods.`,
-                    tr: `Davranışsal iktisatçılar, enflasyonist dönemlerde hane halkı tasarruf oranlarını doğrudan "${tr}" ile ilişkilendirdi.`
+                    en: `Debates among ${subj.en.toLowerCase()} frequently center on ${w} ${mod}.`,
+                    tr: `${subj.tr} arasındaki tartışmalar ${mod.tr} sıkça "${tr}" etrafında yoğunlaşmaktadır.`
                 }
             ];
 
-            let list = nounTemplates;
-            if (t === "Fiil" || t === "Phrasal Verb") list = verbTemplates;
-            else if (t === "Sıfat") list = adjTemplates;
-            else if (t === "Zarf") list = advTemplates;
+            let frames = nounFrames;
+            if (t === "Fiil" || t === "Phrasal Verb") frames = verbFrames;
+            else if (t === "Sıfat") frames = adjFrames;
+            else if (t === "Zarf") frames = advFrames;
 
-            const picked = list[tplIdx % list.length];
+            const fIdx = frameIdx % frames.length;
+            const picked = frames[fIdx];
+            const sig = `${w.toLowerCase()}|${subjIdx % _SENT_SUBJECTS.length}|${fIdx}|${modIdx % _SENT_MODIFIERS.length}`;
+
             return {
                 en: picked.en,
                 tr: picked.tr,
+                sig,
                 breakdown: [
-                    `<strong>1. Hedef Kelime (${escapeHTML(w)}):</strong> ${escapeHTML(tr)} (${escapeHTML(item.level || "C1")} · ${escapeHTML(t || "Kelime")})`,
-                    `<strong>2. Bağlam Analizi:</strong> Akademik YDS/YÖKDİL cümle yapısında özne-yüklem uyumu ve bağlam içi kullanım örneği.`,
+                    `<strong>1. Hedef Kelime (${escapeHTML(w)}):</strong> ${escapeHTML(tr)} (${escapeHTML(item.level || "C1")} · ${escapeHTML(t)})`,
+                    `<strong>2. Bağlam &amp; Disiplin:</strong> ${escapeHTML(subj.tr)} bağlamında "${escapeHTML(mod.tr)}" zarf öbeğiyle akademik kullanım.`,
                     `<strong>3. Not:</strong> ${escapeHTML(item.note || "YDS & YÖKDİL Akademik Kelime Havuzu")}`
                 ]
             };
         }
 
-        function refreshDynamicSentences(initial = false) {
-            if (initial && sentencesPool.length === 0) {
-                _loadSentencePool();
+        async function refreshDynamicSentences(initial = false) {
+            if (!_sentencePoolLoaded) {
+                await _loadSentencePool();
             }
 
             if (initial && sentencesPool.length >= 6) {
@@ -2207,8 +2502,15 @@
                 return;
             }
 
-            // If pool reached 5000 cap, serve 6 random distinct sentences from stored pool
-            if (sentencesPool.length >= MAX_SENTENCE_POOL) {
+            // Pull a quota-friendly random batch (35) from cloud if online
+            if (!initial && navigator.onLine) {
+                await _syncCloudSentencesPool(false, CLOUD_PARTIAL_BATCH_SIZE);
+            }
+
+            const effectivePoolTotal = Math.max(cloudSentenceTotalCount, sentencesPool.length);
+
+            // If shared pool reached 5,000 cap, serve 6 random distinct sentences from pool
+            if (effectivePoolTotal >= MAX_SENTENCE_POOL) {
                 const shuffled = [...sentencesPool].sort(() => Math.random() - 0.5);
                 activeSentences = shuffled.slice(0, 6);
                 renderSentencesList();
@@ -2216,30 +2518,39 @@
                 return;
             }
 
-            const newWords = vocabulary.filter(v => v.group && (v.group.includes("ADD") || v.group.includes("DERS") || v.group.includes("ADMIN")));
-            const pool = [...newWords, ...vocabulary.filter(v => v.level === "C1" || v.level === "C2" || v.level === "B2")];
+            const newWords = vocabulary.filter(v => v.group && (v.group.includes("ADD") || v.group.includes("DERS") || v.group.includes("ADMIN") || v.group.includes("85PLUS")));
+            const pool = [...newWords, ...vocabulary.filter(v => v.level === "C1" || v.level === "C2" || v.level === "B2" || v.level === "B1")];
             const generated = [];
             let attempts = 0;
+            const author = (typeof currentAuthAccount !== "undefined" && currentAuthAccount && currentAuthAccount.username)
+                ? currentAuthAccount.username
+                : "guest";
 
-            while (generated.length < 6 && attempts < 250 && (sentencesPool.length + generated.length) < MAX_SENTENCE_POOL) {
+            while (generated.length < 6 && attempts < 320 && (effectivePoolTotal + generated.length) < MAX_SENTENCE_POOL) {
                 attempts++;
                 const item = pool[Math.floor(Math.random() * pool.length)];
                 if (!item || !item.en) continue;
-                const tplIdx = Math.floor(Math.random() * 12);
-                const ctx = buildDiverseAcademicSentence(item, tplIdx);
 
-                if (_isTooSimilarToPool(ctx.en, item.en, sentencesPool) || _isTooSimilarToPool(ctx.en, item.en, generated)) {
+                const subjIdx = Math.floor(Math.random() * _SENT_SUBJECTS.length);
+                const frameIdx = Math.floor(Math.random() * 6);
+                const modIdx = Math.floor(Math.random() * _SENT_MODIFIERS.length);
+                const ctx = buildDiverseAcademicSentence(item, subjIdx, frameIdx, modIdx);
+
+                if (_isTooSimilarFast(ctx.en, item.en, ctx.sig, generated)) {
                     continue;
                 }
 
                 const obj = {
-                    id: "DS_" + item.en.replace(/\s+/g, "_") + "_" + Date.now().toString(36) + "_" + generated.length,
+                    id: "DS_" + item.en.replace(/[^a-zA-Z0-9]+/g, "_").slice(0, 24) + "_" + Date.now().toString(36) + "_" + generated.length + "_" + Math.random().toString(36).slice(2, 5),
                     word: item.en,
                     trWord: item.tr,
                     level: item.level || "C1",
                     en: ctx.en,
                     tr: ctx.tr,
+                    sig: ctx.sig,
                     breakdown: ctx.breakdown,
+                    createdAt: Date.now(),
+                    createdBy: author,
                     _tokens: _tokenizeForSimilarity(ctx.en)
                 };
                 generated.push(obj);
@@ -2247,7 +2558,7 @@
 
             if (generated.length > 0) {
                 sentencesPool = [...generated, ...sentencesPool].slice(0, MAX_SENTENCE_POOL);
-                _saveSentencePool();
+                await _saveSentencePool(generated);
                 activeSentences = generated;
             } else if (sentencesPool.length > 0) {
                 activeSentences = [...sentencesPool].sort(() => Math.random() - 0.5).slice(0, 6);
@@ -2279,7 +2590,7 @@
             a.click();
             a.remove();
             URL.revokeObjectURL(url);
-            showToast(`📥 ${clean.length} cümlelik cumleler.json indirildi!`);
+            showToast("📥 Cümle arşivi indirildi!");
         }
 
         function renderSentencesList() {
@@ -3747,25 +4058,32 @@
         }
 
         // Admin Panel Functions
-        function updateAdminInventoryCounts() {
+        async function updateAdminInventoryCounts(syncCloud = false) {
+            if (syncCloud && navigator.onLine && typeof _syncCloudSentencesPool === "function") {
+                await _syncCloudSentencesPool(false, CLOUD_PARTIAL_BATCH_SIZE);
+            }
             const elV = document.getElementById("adm-inv-vocab");
             const elVS = document.getElementById("adm-inv-vocab-sub");
             const elS = document.getElementById("adm-inv-sentences");
+            const elSS = document.getElementById("adm-inv-sentences-sub");
             const elN = document.getElementById("adm-inv-news");
             const elA = document.getElementById("adm-inv-articles");
             const elB = document.getElementById("adm-inv-books");
             const elG = document.getElementById("adm-inv-grammar");
+            const totalSent = Math.max(cloudSentenceTotalCount, sentencesPool.length);
             if (elV) elV.textContent = vocabulary.length;
             if (elVS) {
                 const synC = vocabulary.filter(v => Array.isArray(v.synonyms) && v.synonyms.length > 0).length;
                 const antC = vocabulary.filter(v => Array.isArray(v.antonyms) && v.antonyms.length > 0).length;
                 elVS.textContent = `Eş anlamlı: ${synC} · Zıt anlamlı: ${antC}`;
             }
-            if (elS) elS.textContent = `${sentencesPool.length} / ${MAX_SENTENCE_POOL}`;
+            if (elS) elS.textContent = `${totalSent} / ${MAX_SENTENCE_POOL}`;
+            if (elSS) elSS.textContent = `Bulut: ${cloudSentenceTotalCount} · Cihaz: ${sentencesPool.length}`;
             if (elN) elN.textContent = newsItems.length;
             if (elA) elA.textContent = articleItems.length;
             if (elB) elB.textContent = BOOKS_LIBRARY.length;
             if (elG) elG.textContent = YDS_GRAMMAR_TOPICS.length;
+            if (syncCloud) showToast(`✅ Ortak bulut cümle havuzu: ${totalSent} / ${MAX_SENTENCE_POOL}`);
         }
 
         function toggleAdminLock() {
@@ -3781,7 +4099,7 @@
                 document.getElementById("admin-panel-body").classList.remove("hidden");
                 document.getElementById("admin-lock-btn").textContent = "Kilitle";
                 refreshAdminAnalytics(false);
-                updateAdminInventoryCounts();
+                updateAdminInventoryCounts(true);
                 showToast("Yönetici paneli açıldı.");
             } else if (pin !== null) {
                 showToast("Hatalı PIN kodu!");
@@ -3933,7 +4251,30 @@
         // =========================================================================
         // Tüm cihazlar arası otomatik eşitleme ve canlı online takibi için
         // ücretsiz Firebase Realtime Database URL'nizi aşağıya yazabilirsiniz:
-        const DEFAULT_FIREBASE_DB_URL = "";
+        const DEFAULT_FIREBASE_DB_URL = "https://yds-master-323e8-default-rtdb.europe-west1.firebasedatabase.app";
+        const FIREBASE_FALLBACK_URLS = [
+            "https://yds-master-323e8-default-rtdb.europe-west1.firebasedatabase.app",
+            "https://yds-master-323e8-default-rtdb.firebaseio.com"
+        ];
+        let _resolvedFirebaseUrl = "";
+
+        async function _ensureFirebaseUrlResolved() {
+            const custom = (localStorage.getItem(ANALYTICS_KEYS.FIREBASE_URL) || "").trim().replace(/\/$/, "");
+            if (custom) { _resolvedFirebaseUrl = custom; return custom; }
+            if (_resolvedFirebaseUrl) return _resolvedFirebaseUrl;
+            if (!navigator.onLine) return DEFAULT_FIREBASE_DB_URL;
+            for (const cand of FIREBASE_FALLBACK_URLS) {
+                try {
+                    const res = await fetchWithTimeout(`${cand}/ydsmaster_ping.json`, 3500);
+                    if (res && res.ok) {
+                        _resolvedFirebaseUrl = cand;
+                        return cand;
+                    }
+                } catch (e) {}
+            }
+            _resolvedFirebaseUrl = DEFAULT_FIREBASE_DB_URL;
+            return _resolvedFirebaseUrl;
+        }
 
         const ANALYTICS_KEYS = {
             DEVICE_ID: "ydsmaster_device_uid_v1",
@@ -3945,6 +4286,9 @@
 
         let currentAuthAccount = null;
         let _cloudSyncTimer = null;
+        let _initialCloudPullDone = false;
+        let _cachedAdminUsersList = [];
+        let _cachedOnlineUsernameSet = new Set();
 
         let currentVisitorMeta = {
             uid: "",
@@ -3967,7 +4311,7 @@
 
         function getFirebaseDbUrl() {
             const saved = (localStorage.getItem(ANALYTICS_KEYS.FIREBASE_URL) || "").trim().replace(/\/$/, "");
-            return saved || DEFAULT_FIREBASE_DB_URL.trim().replace(/\/$/, "");
+            return saved || _resolvedFirebaseUrl || DEFAULT_FIREBASE_DB_URL.trim().replace(/\/$/, "");
         }
 
         function _normalizeUsername(u) {
@@ -4012,8 +4356,10 @@
             }
         }
 
-        function _applyAccountToApp(acc) {
+        function _applyAccountToApp(acc, mergeWithLocal = false) {
             if (!acc || !acc.username) return;
+            const sameUserLocally = mergeWithLocal && currentAuthAccount && currentAuthAccount.username === acc.username;
+
             currentAuthAccount = {
                 username: acc.username,
                 fullName: acc.fullName || acc.username,
@@ -4024,28 +4370,56 @@
 
             userProfile.name = currentAuthAccount.fullName;
             userProfile.goal = currentAuthAccount.goal;
-            saveUser();
+            localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(userProfile));
 
             if (acc.stats && typeof acc.stats === "object") {
-                stats = {
-                    correct: Number(acc.stats.correct) || 0,
-                    wrong: Number(acc.stats.wrong) || 0,
-                    learnedEn: Array.isArray(acc.stats.learnedEn) ? acc.stats.learnedEn : [],
-                    wrongEn: Array.isArray(acc.stats.wrongEn) ? acc.stats.wrongEn : [],
-                    usageSeconds: Number(acc.stats.usageSeconds) || 60
-                };
+                const cLearned = Array.isArray(acc.stats.learnedEn) ? acc.stats.learnedEn : [];
+                const cWrong = Array.isArray(acc.stats.wrongEn) ? acc.stats.wrongEn : [];
+                if (sameUserLocally) {
+                    const mergedLearned = Array.from(new Set([...cLearned, ...(stats.learnedEn || [])]));
+                    const learnedSet = new Set(mergedLearned.map(x => x.toLowerCase()));
+                    const mergedWrong = Array.from(new Set([...cWrong, ...(stats.wrongEn || [])])).filter(w => !learnedSet.has(w.toLowerCase()));
+                    stats = {
+                        correct: Math.max(Number(acc.stats.correct) || 0, Number(stats.correct) || 0),
+                        wrong: Math.max(Number(acc.stats.wrong) || 0, Number(stats.wrong) || 0),
+                        learnedEn: mergedLearned,
+                        wrongEn: mergedWrong,
+                        usageSeconds: Math.max(Number(acc.stats.usageSeconds) || 60, Number(stats.usageSeconds) || 60)
+                    };
+                } else {
+                    stats = {
+                        correct: Number(acc.stats.correct) || 0,
+                        wrong: Number(acc.stats.wrong) || 0,
+                        learnedEn: cLearned,
+                        wrongEn: cWrong,
+                        usageSeconds: Number(acc.stats.usageSeconds) || 60
+                    };
+                }
                 localStorage.setItem(STORAGE_KEYS.STATS, JSON.stringify(stats));
             }
+
             if (Array.isArray(acc.savedSentenceIds)) {
-                savedSentenceIds = acc.savedSentenceIds;
+                savedSentenceIds = sameUserLocally
+                    ? Array.from(new Set([...acc.savedSentenceIds, ...savedSentenceIds]))
+                    : acc.savedSentenceIds;
                 localStorage.setItem(STORAGE_KEYS.SAVED_SENT, JSON.stringify(savedSentenceIds));
             }
             if (Array.isArray(acc.starredReadingIds)) {
-                starredReadingIds = acc.starredReadingIds;
+                starredReadingIds = sameUserLocally
+                    ? Array.from(new Set([...acc.starredReadingIds, ...starredReadingIds]))
+                    : acc.starredReadingIds;
                 localStorage.setItem(STORAGE_KEYS.STARRED_READ, JSON.stringify(starredReadingIds));
             }
             if (acc.readingProgress && typeof acc.readingProgress === "object") {
-                localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(acc.readingProgress));
+                const mergedProg = sameUserLocally ? { ...getReadingProgressMap() } : {};
+                Object.keys(acc.readingProgress).forEach(k => {
+                    const cRec = acc.readingProgress[k];
+                    const lRec = mergedProg[k];
+                    if (!lRec || (cRec && (cRec.page || 0) >= (lRec.page || 0))) {
+                        mergedProg[k] = cRec;
+                    }
+                });
+                localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(mergedProg));
             }
 
             _refreshProfileAuthUI();
@@ -4064,12 +4438,14 @@
             if (sStatus) {
                 sStatus.textContent = fbUrl
                     ? "☁️ Bulut Senkronizasyonu Aktif (Telefon ↔ PC)"
-                    : "📱 Yerel Hesap (Bulut için Admin Panelden Firebase bağlayın)";
+                    : "📱 Yerel Hesap";
             }
         }
 
         async function syncAccountProgressToCloud(immediate = false) {
             if (!currentAuthAccount || !currentAuthAccount.username) return;
+            if (!_initialCloudPullDone && !immediate) return;
+
             const uname = currentAuthAccount.username;
             const now = Date.now();
             const progressSnap = {
@@ -4087,12 +4463,11 @@
                 readingProgress: getReadingProgressMap()
             };
 
-            // Always update local account store too
             const localMap = _getLocalAccountsMap();
             localMap[uname] = { ...(localMap[uname] || {}), ...progressSnap };
             _saveLocalAccountsMap(localMap);
 
-            const fbUrl = getFirebaseDbUrl();
+            const fbUrl = await _ensureFirebaseUrlResolved();
             if (!fbUrl || !navigator.onLine) return;
 
             const doPush = async () => {
@@ -4109,7 +4484,7 @@
                 await doPush();
             } else {
                 clearTimeout(_cloudSyncTimer);
-                _cloudSyncTimer = setTimeout(doPush, 1800);
+                _cloudSyncTimer = setTimeout(doPush, 1500);
             }
         }
 
@@ -4138,7 +4513,7 @@
             btn.disabled = true;
             btn.textContent = "Kaydediliyor...";
 
-            const fbUrl = getFirebaseDbUrl();
+            const fbUrl = await _ensureFirebaseUrlResolved();
             const pwHash = _hashPassword(password);
             const now = Date.now();
             const newAcc = {
@@ -4187,7 +4562,8 @@
                     _saveLocalAccountsMap(localMap);
                 }
 
-                _applyAccountToApp(newAcc);
+                _initialCloudPullDone = true;
+                _applyAccountToApp(newAcc, false);
                 document.getElementById("auth-overlay").classList.add("hidden");
                 sendVisitorHeartbeat(true);
                 showToast(`🎉 Hoş geldiniz ${fullName}! Hesabınız oluşturuldu.`);
@@ -4215,7 +4591,7 @@
 
             try {
                 let account = null;
-                const fbUrl = getFirebaseDbUrl();
+                const fbUrl = await _ensureFirebaseUrlResolved();
                 if (fbUrl && navigator.onLine) {
                     const res = await fetch(`${fbUrl}/ydsmaster_accounts/${encodeURIComponent(username)}.json`);
                     if (res.ok) account = await res.json();
@@ -4236,7 +4612,8 @@
                     return;
                 }
 
-                _applyAccountToApp(account);
+                _initialCloudPullDone = true;
+                _applyAccountToApp(account, false);
                 document.getElementById("auth-overlay").classList.add("hidden");
                 sendVisitorHeartbeat(true);
                 showToast(`✅ Tekrar hoş geldiniz ${account.fullName}! Tüm istatistikleriniz yüklendi.`);
@@ -4254,6 +4631,7 @@
             syncAccountProgressToCloud(true);
             localStorage.removeItem(ANALYTICS_KEYS.CURRENT_AUTH);
             currentAuthAccount = null;
+            _initialCloudPullDone = false;
             _refreshProfileAuthUI();
             switchAuthTab("login");
             document.getElementById("auth-overlay").classList.remove("hidden");
@@ -4268,22 +4646,25 @@
                     if (parsed && parsed.username) {
                         currentAuthAccount = parsed;
                         _refreshProfileAuthUI();
-                        // Pull latest stats from cloud if Firebase is connected
-                        const fbUrl = getFirebaseDbUrl();
+                        const fbUrl = await _ensureFirebaseUrlResolved();
                         if (fbUrl && navigator.onLine) {
                             try {
                                 const res = await fetch(`${fbUrl}/ydsmaster_accounts/${encodeURIComponent(parsed.username)}.json`);
                                 if (res.ok) {
                                     const cloudAcc = await res.json();
-                                    if (cloudAcc && cloudAcc.username) _applyAccountToApp(cloudAcc);
+                                    if (cloudAcc && cloudAcc.username) {
+                                        _applyAccountToApp(cloudAcc, true);
+                                    }
                                 }
                             } catch (e) {}
                         }
+                        _initialCloudPullDone = true;
+                        syncAccountProgressToCloud(false);
                         return;
                     }
                 }
             } catch (e) {}
-            // First launch -> show register/login modal
+            _initialCloudPullDone = true;
             switchAuthTab("register");
             document.getElementById("auth-overlay").classList.remove("hidden");
         }
@@ -4291,7 +4672,7 @@
         function configureFirebaseAnalytics() {
             const current = getFirebaseDbUrl();
             const input = prompt(
-                "Telefon-PC hesap eşitlemesi ve gerçek zamanlı online/üye takibi için ücretsiz Firebase Realtime Database URL'nizi girin:\n(Örn: https://proje-adi-default-rtdb.firebaseio.com)\n\nBoş bırakırsanız yerel moda dönülür:",
+                "Telefon-PC hesap eşitlemesi ve gerçek zamanlı online/üye takibi için ücretsiz Firebase Realtime Database URL'nizi girin:\n(Örn: https://proje-adi-default-rtdb.firebaseio.com)\n\nVarsayılana dönmek için boş bırakın:",
                 current
             );
             if (input === null) return;
@@ -4301,11 +4682,12 @@
                 return;
             }
             localStorage.setItem(ANALYTICS_KEYS.FIREBASE_URL, cleaned);
+            _resolvedFirebaseUrl = "";
             _refreshProfileAuthUI();
             syncAccountProgressToCloud(true);
             sendVisitorHeartbeat(true);
             refreshAdminAnalytics(true);
-            showToast(cleaned ? "✅ Firebase bulut eşitleme ve canlı takip bağlandı!" : "Yerel moda dönüldü.");
+            showToast(cleaned ? "✅ Özel Firebase bulut bağlantısı kaydedildi!" : "Varsayılan bulut bağlantısına dönüldü.");
         }
 
         async function detectVisitorLocation() {
@@ -4352,7 +4734,7 @@
             }
             if (!navigator.onLine) return;
 
-            const fbUrl = getFirebaseDbUrl();
+            const fbUrl = await _ensureFirebaseUrlResolved();
             const now = Date.now();
             const presenceKey = (currentAuthAccount && currentAuthAccount.username) ? currentAuthAccount.username : currentVisitorMeta.uid;
             const payload = {
@@ -4391,6 +4773,8 @@
         }
 
         async function initVisitorTracking() {
+            await _ensureFirebaseUrlResolved();
+            await _syncCloudSentencesPool(true);
             await detectVisitorLocation();
             await checkInitialAuth();
             await sendVisitorHeartbeat(true);
@@ -4400,28 +4784,104 @@
             }, 25000);
         }
 
-        function _renderRegisteredUsersList(usersArray) {
-            const box = document.getElementById("adm-users-list");
-            const regCountEl = document.getElementById("adm-registered-count");
-            if (regCountEl) regCountEl.textContent = usersArray.length;
-            if (!box) return;
-            if (usersArray.length === 0) {
-                box.innerHTML = `<p class="text-slate-500">Henüz kayıtlı kullanıcı bulunmuyor.</p>`;
+        function filterAdminRegisteredUsers() {
+            const q = (document.getElementById("adm-user-search")?.value || "").trim().toLowerCase();
+            if (!q) {
+                _renderRegisteredUsersList(_cachedAdminUsersList);
                 return;
             }
-            usersArray.sort((a, b) => (b.lastSeen || b.createdAt || 0) - (a.lastSeen || a.createdAt || 0));
-            box.innerHTML = usersArray.map((u, idx) => {
+            const filtered = _cachedAdminUsersList.filter(u =>
+                String(u.fullName || "").toLowerCase().includes(q) ||
+                String(u.username || "").toLowerCase().includes(q) ||
+                String(u.city || "").toLowerCase().includes(q) ||
+                String(u.ip || "").toLowerCase().includes(q)
+            );
+            _renderRegisteredUsersList(filtered, true);
+        }
+
+        function openAdminUserDetailModal(username) {
+            const u = _cachedAdminUsersList.find(x => x.username === username);
+            if (!u) return;
+            const st = u.stats || {};
+            const total = (st.correct || 0) + (st.wrong || 0);
+            const rate = total > 0 ? Math.round(((st.correct || 0) / total) * 100) : 0;
+            const mins = Math.max(1, Math.floor((st.usageSeconds || 60) / 60));
+            const createdStr = u.createdAt ? new Date(u.createdAt).toLocaleString("tr-TR") : "-";
+            const seenStr = u.lastSeen ? new Date(u.lastSeen).toLocaleString("tr-TR") : "-";
+            const loc = [u.city, u.region, u.country].filter(Boolean).join(", ");
+            const learnedList = Array.isArray(st.learnedEn) ? st.learnedEn : [];
+
+            openUniversalModal(`👤 Üye Kimlik & Çalışma Raporu`, `
+                <div class="bg-oled rounded-2xl p-3 border border-slate-800 space-y-1">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm font-extrabold text-white">${escapeHTML(u.fullName || u.username)}</h4>
+                        <span class="font-mono text-xs text-blue-300">@${escapeHTML(u.username)}</span>
+                    </div>
+                    <p class="text-[11px] text-slate-300">🎯 Hedef: ${escapeHTML(u.goal || "-")}</p>
+                    <p class="text-[11px] text-slate-400">📅 Kayıt: ${escapeHTML(createdStr)}</p>
+                    <p class="text-[11px] text-slate-400">🕒 Son Görülme: ${escapeHTML(seenStr)}</p>
+                    <p class="text-[11px] text-cyan-300">📍 ${escapeHTML(loc || "Konum yok")} · ${escapeHTML(u.device || "-")} · IP: ${escapeHTML(u.ip || "-")}</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="bg-oled p-2 rounded-xl border border-slate-800">
+                        <p class="text-[10px] text-slate-400">Doğru / Yanlış</p>
+                        <p class="text-xs font-extrabold text-emerald-400 mt-0.5">${st.correct || 0}D / ${st.wrong || 0}Y</p>
+                    </div>
+                    <div class="bg-oled p-2 rounded-xl border border-slate-800">
+                        <p class="text-[10px] text-slate-400">Başarı Oranı</p>
+                        <p class="text-xs font-extrabold text-blue-400 mt-0.5">%${rate}</p>
+                    </div>
+                    <div class="bg-oled p-2 rounded-xl border border-slate-800">
+                        <p class="text-[10px] text-slate-400">Kullanım Süresi</p>
+                        <p class="text-xs font-extrabold text-amber-300 mt-0.5">${mins} dk</p>
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-[11px] font-bold text-emerald-300">📚 Öğrendiği Kelimeler (${learnedList.length}):</p>
+                    <div class="max-h-40 overflow-y-auto bg-oled rounded-xl p-2.5 border border-slate-800 flex flex-wrap gap-1.5">
+                        ${learnedList.length > 0
+                            ? learnedList.slice(0, 80).map(w => `<span class="px-2 py-0.5 rounded bg-slate-800 text-slate-200 text-[10px] font-semibold">${escapeHTML(w)}</span>`).join("")
+                            : `<span class="text-slate-500 text-[11px]">Henüz öğrenilen kelime kaydı yok.</span>`}
+                    </div>
+                </div>
+            `);
+        }
+
+        function _renderRegisteredUsersList(usersArray, isFiltered = false) {
+            const box = document.getElementById("adm-users-list");
+            const regCountEl = document.getElementById("adm-registered-count");
+            if (!isFiltered) {
+                _cachedAdminUsersList = usersArray;
+                if (regCountEl) regCountEl.textContent = usersArray.length;
+            }
+            if (!box) return;
+            if (usersArray.length === 0) {
+                box.innerHTML = `<p class="text-slate-500">${isFiltered ? "Aramaya uygun kullanıcı bulunamadı." : "Henüz kayıtlı kullanıcı bulunmuyor."}</p>`;
+                return;
+            }
+            const sorted = [...usersArray].sort((a, b) => (b.lastSeen || b.createdAt || 0) - (a.lastSeen || a.createdAt || 0));
+            box.innerHTML = sorted.map((u, idx) => {
                 const st = u.stats || {};
+                const total = (st.correct || 0) + (st.wrong || 0);
+                const rate = total > 0 ? Math.round(((st.correct || 0) / total) * 100) : 0;
                 const mins = Math.max(1, Math.floor((st.usageSeconds || 60) / 60));
                 const seenStr = u.lastSeen ? new Date(u.lastSeen).toLocaleString("tr-TR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "-";
+                const regStr = u.createdAt ? new Date(u.createdAt).toLocaleDateString("tr-TR") : "-";
                 const loc = [u.city, u.country].filter(Boolean).join(", ");
+                const isOnline = _cachedOnlineUsernameSet.has(u.username);
                 return `
-                    <div class="py-1.5 ${idx > 0 ? 'border-t border-slate-800' : ''} space-y-0.5">
+                    <div class="py-2 ${idx > 0 ? 'border-t border-slate-800' : ''} space-y-1">
                         <div class="flex items-center justify-between gap-1">
-                            <span class="font-bold text-white">${escapeHTML(u.fullName || u.username)} <span class="font-mono text-[10px] text-blue-300">@${escapeHTML(u.username)}</span></span>
-                            <span class="text-[9px] text-slate-400">${escapeHTML(u.device || "")} · ${seenStr}</span>
+                            <div class="min-w-0">
+                                <span class="font-bold text-white">${isOnline ? "🟢" : "⚪"} ${escapeHTML(u.fullName || u.username)}</span>
+                                <span class="font-mono text-[10px] text-blue-300">@${escapeHTML(u.username)}</span>
+                            </div>
+                            <button type="button" onclick="openAdminUserDetailModal('${escapeJsAttr(u.username)}')" class="tactile shrink-0 px-2 py-0.5 rounded bg-blue-600/20 border border-blue-500/40 text-blue-300 text-[10px] font-bold">
+                                Detay
+                            </button>
                         </div>
-                        <p class="text-[10px] text-slate-300">✅ ${st.correct || 0}D · ❌ ${st.wrong || 0}Y · 📚 ${(st.learnedEn || []).length} öğrenilen · ⏱ ${mins} dk</p>
+                        <p class="text-[10px] text-slate-300">✅ ${st.correct || 0}D · ❌ ${st.wrong || 0}Y (%${rate}) · 📚 ${(st.learnedEn || []).length} kelime · ⏱ ${mins} dk</p>
+                        <p class="text-[9px] text-slate-400">📅 Kayıt: ${regStr} · 🕒 Son: ${seenStr} · ${escapeHTML(u.device || "-")}</p>
                         ${loc || u.ip ? `<p class="text-[9px] text-slate-500">📍 ${escapeHTML(loc || "-")} · IP: ${escapeHTML(u.ip || "-")}</p>` : ""}
                     </div>
                 `;
@@ -4430,7 +4890,7 @@
 
         async function exportRegisteredUsersJson() {
             let users = Object.values(_getLocalAccountsMap());
-            const fbUrl = getFirebaseDbUrl();
+            const fbUrl = await _ensureFirebaseUrlResolved();
             if (fbUrl && navigator.onLine) {
                 try {
                     const res = await fetch(`${fbUrl}/ydsmaster_accounts.json`);
@@ -4470,7 +4930,7 @@
             const badgeEl = document.getElementById("adm-analytics-mode-badge");
             if (!totalEl || !onlineEl || !listEl) return;
 
-            const fbUrl = getFirebaseDbUrl();
+            const fbUrl = await _ensureFirebaseUrlResolved();
             const now = Date.now();
             const ONLINE_WINDOW_MS = 2 * 60 * 1000;
 
@@ -4493,6 +4953,7 @@
                     const allAccounts = Object.values(accData).filter(u => u && u.username);
                     const onlineUsers = Object.values(presData).filter(u => u && (now - (u.lastSeen || 0)) <= ONLINE_WINDOW_MS);
 
+                    _cachedOnlineUsernameSet = new Set(onlineUsers.map(u => u.username || u.uid).filter(Boolean));
                     totalEl.textContent = Math.max(allVisitors.length, allAccounts.length, onlineUsers.length);
                     onlineEl.textContent = onlineUsers.length;
                     _renderRegisteredUsersList(allAccounts);
@@ -4526,6 +4987,7 @@
             }
 
             const localAccounts = Object.values(_getLocalAccountsMap());
+            _cachedOnlineUsernameSet = new Set(currentAuthAccount ? [currentAuthAccount.username] : []);
             _renderRegisteredUsersList(localAccounts);
 
             let globalVisits = parseInt(localStorage.getItem(ANALYTICS_KEYS.LOCAL_VISITS) || "1", 10);
