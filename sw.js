@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yds-master-v4-6-stage2-v1';
+const CACHE_NAME = 'yds-master-v5-0-pro-v1';
 const ASSETS = [
   './',
   './index.html',

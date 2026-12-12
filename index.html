@@ -98,7 +98,7 @@
                     </div>
                     <p class="text-[11px] text-slate-400">
                         Öğrenilen: <span id="hdr-learned-count" class="text-emerald-400 font-bold">0</span> ·
-                        <span id="hdr-version" class="text-slate-500">v3.5-PRO</span>
+                        <span id="hdr-version" class="text-slate-500">v5.0-PRO</span>
                     </p>
                 </div>
             </div>
@@ -113,7 +113,7 @@
         <!-- OTA UPDATE BANNER (Triggered from Admin Panel) -->
         <div id="ota-update-banner" class="hidden bg-emerald-950/90 border-b border-emerald-500/40 px-3.5 py-2 flex items-center justify-between text-xs">
             <div class="text-emerald-200">
-                <strong class="text-emerald-400">Yeni Güncelleme (<span id="ota-ver-text">v3.5</span>):</strong>
+                <strong class="text-emerald-400">Yeni Güncelleme (<span id="ota-ver-text">v5.0</span>):</strong>
                 <span id="ota-msg-text">Yeni YDS kelimeleri eklendi!</span>
             </div>
             <button onclick="applyOtaUpdate()" class="tactile px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold text-[11px] shrink-0 ml-2">
@@ -585,7 +585,7 @@
                         <div class="bg-oled rounded-xl p-3 border border-slate-800 space-y-2">
                             <p class="text-xs font-bold text-amber-300">3. Google Play / App Store Güncelleme Talebi Yayınla</p>
                             <div class="flex gap-1.5">
-                                <input id="adm-ver" type="text" value="v3.5" class="w-20 bg-surface border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white font-bold">
+                                <input id="adm-ver" type="text" value="v5.0" class="w-20 bg-surface border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white font-bold">
                                 <input id="adm-release-note" type="text" value="Yeni çıkmış YDS kelimeleri ve cümleler eklendi." class="flex-1 bg-surface border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white">
                             </div>
                             <div class="flex gap-2">
@@ -4203,7 +4203,7 @@
         }
 
         function publishStoreUpdate() {
-            const ver = document.getElementById("adm-ver").value.trim() || "v3.5";
+            const ver = document.getElementById("adm-ver").value.trim() || "v5.0";
             const note = document.getElementById("adm-release-note").value.trim() || "Yeni YDS kelimeleri eklendi.";
             localStorage.setItem(STORAGE_KEYS.OTA, JSON.stringify({
                 pending: true,
@@ -4221,7 +4221,7 @@
             const ota = JSON.parse(localStorage.getItem(STORAGE_KEYS.OTA) || "{}");
             ota.pending = false;
             localStorage.setItem(STORAGE_KEYS.OTA, JSON.stringify(ota));
-            document.getElementById("hdr-version").textContent = ota.version || "v3.5";
+            document.getElementById("hdr-version").textContent = ota.version || "v5.0";
             document.getElementById("ota-update-banner").classList.add("hidden");
             generateQuestion();
             refreshDynamicSentences(true);
